@@ -1,0 +1,698 @@
+{
+  "scope": "global",
+  "week_start": "2026-10-28",
+  "week_end": "2026-11-04",
+  "ps_news_items": [
+    {
+      "id": "PS-01",
+      "name": "NATO-Russia Confrontation Arc",
+      "summary": "NATO and Ukraine sustained a high-tempo support posture: NATO said Russia’s aggression and hybrid activity were intensifying, while its PURL mechanism had delivered roughly $10 billion in equipment, with air defense, ammunition, and drones prioritized.[1][8] The United States reportedly approved a potential sale of 500 Patriot PAC-3 MSE interceptors to Ukraine, financed by allies, reinforcing the alliance’s air-defense focus.[5] NATO air chiefs also advanced integrated air-and-missile-defense, drone-response, agile basing, and command-and-control plans at Ramstein, indicating structural adaptation beyond emergency aid.[9] Moscow simultaneously revived demands for a new European security arrangement and issued nuclear warnings linked to a possible Kaliningrad blockade, while Turkey warned over attacks on commercial shipping in the Black Sea.[2][3][6]\n\n8",
+      "activation_score": 8
+    },
+    {
+      "id": "PS-02",
+      "name": "US-China Strategic Rivalry",
+      "summary": "The week showed **simultaneous economic de-escalation and military pressure**. Washington and Beijing advanced a trade framework involving reciprocal tariff reductions of roughly $30 billion in goods and an extension of the tariff truce, but China stressed that the agreement was not yet finalized and core U.S. demands remained unresolved.[1][5][9][10] Strategic tensions sharpened around Taiwan: Taiwan reported 49 Chinese military aircraft and multiple naval and government vessels operating nearby, shortly after U.S., Japanese, and South Korean officials jointly reaffirmed Taiwan Strait stability and criticized Chinese regional coercion.[8] Overall, the period produced meaningful diplomatic and commercial guardrails without changing the underlying rivalry, while PLA activity and tighter U.S.-aligned regional signaling indicated continued security competition.[1][3][8]\n\n7",
+      "activation_score": 7
+    },
+    {
+      "id": "PS-03",
+      "name": "Indo-Pacific Security Architecture Build-Out",
+      "summary": "From October 28 to November 4, Indo-Pacific security cooperation showed **high structural momentum**. The US and Japan agreed to establish a Japanese final-assembly and inspection facility for AMRAAM air-to-air missiles, deepening allied defense-industrial integration and supporting F-35 sustainment.[4][6] Australia, Japan, the US, and the Philippines used the Cebu “Squad” meeting to advance consultations, exercises, maritime-domain awareness, critical technologies, and resilient supply chains, while coordinating alongside Quad engagements.[1][5] Japan and Australia also progressed cooperation on Canberra’s frigate program and Japanese hypersonic-missile testing at Australian ranges, signaling more integrated capabilities and access arrangements.[2] Overall, the week strengthened overlapping minilateral networks and moved cooperation from diplomacy toward production, testing, and operational coordination.\n\n8",
+      "activation_score": 8
+    },
+    {
+      "id": "PS-04",
+      "name": "Semiconductor and Compute Chokepoint Control",
+      "summary": "The week’s clearest structural development was the EU’s movement toward **Chips Act 2.0**, with a proposal focused on reducing dependencies, strengthening domestic design and manufacturing, improving crisis monitoring, and allowing public procurement to demand semiconductor supply-chain disclosures.[1][3][9] The initiative links chip sovereignty more explicitly to Europe’s AI ambitions, including strategic autonomy in AI-semiconductor design and production.[5][9] No comparably significant new TSMC, ASML, EUV-licensing, or U.S. export-control decision was evident in the available results for this seven-day window; the main momentum was therefore institutional rather than a discrete corporate or equipment chokepoint shift.[4][10]\n\n6",
+      "activation_score": 6
+    },
+    {
+      "id": "PS-05",
+      "name": "Frontier AI Power Struggle",
+      "summary": "The week saw an unusually dense escalation in frontier-model competition: Google released Gemini 4 Carbon, OpenAI launched GPT-6.1 Terra, Tencent unveiled the 770-billion-parameter Hy4, and Baidu introduced a world model for robotaxi training.[1][4][9] Compute power became a central battleground as OpenAI reportedly sought Google TPUs to reduce Nvidia dependence, while Meta opened a potential $95 billion equity raise for AI infrastructure and attracted major Nvidia and AMD commitments.[1][5][8] China tightened control over strategic AI exports, proposing restrictions on advanced models, autonomous agents, chip-design tools, and data-center technologies.[2][3] Commercial and geopolitical adoption also deepened through OpenAI’s partnership with Abu Dhabi-backed G42 and ADNOC’s deployment of frontier AI agents across energy operations.[6]\n\n9",
+      "activation_score": 9
+    },
+    {
+      "id": "PS-06",
+      "name": "Global Monetary Order and Financial Architecture Stress",
+      "summary": "The week showed **moderate monetary divergence but limited structural rupture**: the ECB held rates unchanged at 2.50%, while other major central-bank decisions around the period reflected continued restrictive settings and elevated borrowing costs.[4][9] BIS/IMF discussions highlighted rising sovereign yields and debt-service burdens as a growing stress channel for emerging and vulnerable debtor economies.[10] China continued incremental RMB plumbing—targeted PBOC easing, Gulf local-currency cooperation, payment connectivity, and the renewed Qatar swap line—but evidence still points to accumulation rather than a decisive break from dollar dominance.[1][5] Overall, financial-architecture stress intensified, while monetary multipolarity advanced mainly through gradual infrastructure-building rather than major governance or reserve-allocation shifts.[6]\n\n6",
+      "activation_score": 6
+    },
+    {
+      "id": "PS-07",
+      "name": "Energy Market Statecraft and Transition Contestation",
+      "summary": "OPEC+’s core seven-member group kept December oil-production targets unchanged, preserving roughly 2 million barrels per day of remaining cuts and deferring broader quota decisions to its November 29 meeting.[1][4] Elevated oil prices, disrupted exports, and sharply higher shipping and insurance costs pushed maritime energy security to the center of coordination among OPEC, the IEA, and IEF.[3][6] The week also underscored persistent transition vulnerabilities: global LNG capacity is expanding, but lithium and graphite supply remains geographically concentrated, leaving green-industrial supply chains exposed to geopolitical leverage.[10] Overall, fossil-fuel producers retained near-term pricing power while mineral and infrastructure bottlenecks continued to constrain the pace and autonomy of energy transition investment.\n\n7",
+      "activation_score": 7
+    },
+    {
+      "id": "PS-08",
+      "name": "Sanctions, Countersanctions, and Geoeconomic Decoupling",
+      "summary": "Switzerland adopted the EU’s 21st sanctions package against Russia and Belarus, adding 41 companies—including third-country entities—to tighter export controls, alongside restrictions on banks, crypto providers, ports, airports, and 41 shadow-fleet vessels; new LNG-tanker reporting targets circumvention.[3] China and the United States continued tightening technology and trade controls, with Beijing expanding dual-use export licensing and proposing restrictions on 40 technologies, while Washington added tariffs on Canadian automotive lines and imposed sharply higher duties on Russian goods and major Russian-energy importers.[9] Enforcement pressure also intensified: the UK suspended its export-control classification advisory service amid licensing workload, and a U.S. settlement over exports to a blocked Russian defense manufacturer highlighted corporate compliance exposure.[1][6] Overall, the week showed clear momentum toward broader third-country enforcement and supply-chain fragmentation, though the evidence points more to incremental escalation than a single systemic break.\n\n7",
+      "activation_score": 7
+    },
+    {
+      "id": "PS-09",
+      "name": "Information Ecosystem and Narrative Control",
+      "summary": "India’s platform-governance pressure intensified: a government advisory urged intermediaries—especially Meta—to counter “limited” narratives, flag misleading crisis content, and prioritize complaints from authorized agencies, while civil-society tracking recorded 121 censorship-related requests in the month through November 4, overwhelmingly involving Meta and Instagram.[2][6] Turkey’s censorship regime also remained expansive, with authorities and courts ordering the blocking of at least 1,270 X accounts representing 35 million followers; new under-15 restrictions and mandatory ID-based age verification took effect November 1.[3][9] Investigations further linked Germany’s Overton Magazin to Russia’s Doppelgänger influence operation and amplification by Kremlin-aligned media, illustrating the continued exploitation of domestic alternative outlets as narrative nodes.[1] Overall, the week showed meaningful momentum toward state-directed platform governance, identity-based access controls, and increasingly networked influence operations.\n\n8",
+      "activation_score": 8
+    },
+    {
+      "id": "PS-10",
+      "name": "Authoritarian Axis Consolidation",
+      "summary": "Iran intensified high-level coordination with Russia and China on November 2, with parallel meetings and calls reportedly aimed at securing political and military backing amid fears of renewed U.S. action.[4][9] Washington’s sanctions against 34 entities linked to Chinese technology transfers and Russia- and Iran-related procurement underscore the growth of cross-border circumvention networks, though they also indicate stronger external pressure rather than a new institutional breakthrough.[8] Iran, Russia, China, and aligned states including Belarus and Myanmar jointly condemned unilateral sanctions at a Palermo Convention meeting, reinforcing an anti-sanctions diplomatic bloc.[10] Overall, the week showed clear tactical alignment around Iran, but limited evidence of major new treaties, institutions, or exercises.\n\n6",
+      "activation_score": 6
+    },
+    {
+      "id": "PS-11",
+      "name": "Middle-Power and Global South Realignment",
+      "summary": "BRICS parliamentary coordination produced a New Delhi declaration calling for UN reform, deeper digital/AI cooperation, and stronger Global South representation, reinforcing the bloc’s institutional and technological agenda.[1][3][7] India simultaneously intensified outreach to CELAC, pairing political coordination on a more representative global order with proposed trade agreements involving Chile, Peru, and MERCOSUR.[5] The GCC pushed practical economic integration—joint industrial strategies, import substitution, cross-border investment corridors, and expanded intra-Gulf investment—leveraging more than $5 trillion in sovereign-wealth assets.[2][8] Overall, the week showed moderate momentum toward parallel Global South institutions and regional economic self-reliance, but no decisive realignment away from Western or Chinese partners.\n\n6",
+      "activation_score": 6
+    },
+    {
+      "id": "PS-12",
+      "name": "Western Institutional Cohesion and Democratic Strain",
+      "summary": "Europe’s democratic and institutional cohesion came under visible strain as anti-establishment forces gained momentum amid protests, economic grievances, and the collapse of centrist parliamentary support. Spain’s government moved toward a snap election after opposition parties blocked housing reforms, while France faced renewed mass demonstrations and a strengthened far-right polling position.[5][7][9] NATO simultaneously confronted sharper alliance-management pressures: Russian demands to reshape Europe’s security order, escalating Black Sea incidents, and debate over deeper strikes inside Russia are increasing the risk of transatlantic divergence.[3][10] The EU’s cautious Ukraine-accession roadmap also suggested institutional retrenchment, prioritizing limited progress over a clear membership commitment.[3]\n\n8",
+      "activation_score": 8
+    }
+  ],
+  "assembly_news_items": [
+    {
+      "id": "CA-228",
+      "name": "Supermicro Board of Directors",
+      "ps_memberships": [
+        "PS-04",
+        "PS-05"
+      ],
+      "raw_news": "Supermicro’s most significant recent move was the board’s appointment of **Shesha Krishnapura**, a former Intel Fellow and Intel IT chief technology officer, as an independent director effective October 9; Judy Lin retired from the board at the same time.[1][2] The appointment adds senior hyperscale data-center and high-performance-computing expertise to the board, potentially strengthening Supermicro’s position in strategic AI infrastructure supply chains.[2][10] No new board decision, geopolitical initiative, alliance, or public policy position was reported during October 28–November 4; the company’s major contemporaneous move was appointing Mark Long as CFO, not a board action.[6][7]"
+    },
+    {
+      "id": "CA-189",
+      "name": "OpenAI Partnership & Oversight Board",
+      "ps_memberships": [
+        "PS-05"
+      ],
+      "raw_news": "Microsoft’s OpenAI relationship continued shifting from exclusivity toward a looser commercial partnership: OpenAI must share revenue with Microsoft through 2030 while committing to purchase an additional $250 billion in Azure services, and Microsoft’s stake reportedly fell to about 24%.[5] OpenAI’s nonprofit Foundation remains the controlling governance body, retaining sole authority to appoint and remove the operating company’s board, while Microsoft holds significant equity but no formal board control.[3][4] OpenAI also reiterated that any future AGI declaration would require verification by an independent expert panel, reducing the board’s unilateral authority over the threshold that governs the partnership’s strategic rights.[8]"
+    },
+    {
+      "id": "CA-129",
+      "name": "Oracle Board of Directors",
+      "ps_memberships": [
+        "PS-05"
+      ],
+      "raw_news": "Oracle canceled a reported five-year, potentially $7 billion chip-leasing agreement with Tencent, following pressure from the Trump administration, sharply constraining Oracle’s role in supplying advanced AI capacity to Chinese firms.[1]  \n\nOracle also announced plans to raise $20 billion through debt and equity offerings to finance its AI and cloud-infrastructure expansion, strengthening the company’s position in the race for frontier-AI compute.[2]  \n\nAt its October 28 investor event, Oracle highlighted an expanded AI strategy involving enterprise applications, cloud infrastructure, and collaborations with OpenAI and major chip and cloud partners.[5][7][10]  \n\nEllison continued to frame AI as a force that would augment enterprise software and reshape labor markets, while advocating taxation of value created by automation rather than human labor.[6]"
+    },
+    {
+      "id": "CA-019",
+      "name": "NVIDIA Corporation Executive Leadership",
+      "ps_memberships": [
+        "PS-04",
+        "PS-05"
+      ],
+      "raw_news": "NVIDIA CEO Jensen Huang became the focus of a U.S.–China intelligence controversy after reports alleged that a Singapore-based business executive with ties to him had passed information to Beijing; NVIDIA called its dealings with the firm normal, while President Trump said he was reviewing the matter and left Huang’s advisory role conditionally open.[1][3][7]\n\nNVIDIA also instructed cloud and data-center partners to ensure at least 51% of services go to non-Chinese customers, limiting Chinese exposure and tightening the company’s role as a gatekeeper for AI compute.[4][8]\n\nThe moves deepen the conflict between Huang’s push to preserve NVIDIA’s access to China and Washington’s effort to prevent advanced accelerators and related infrastructure from strengthening China’s AI ecosystem.[2][7]"
+    },
+    {
+      "id": "CA-328",
+      "name": "National Security Commission on Artificial Intelligence (NSCAI)",
+      "ps_memberships": [
+        "PS-05"
+      ],
+      "raw_news": "No significant hard-news event involving the **National Security Commission on Artificial Intelligence (NSCAI)** was identified during October 28–November 4, 2026. Recent coverage mainly recirculated the commission’s 2021 recommendations, rather than reporting new decisions, alliances, or organizational moves.[2][5][10] The most consequential related development was the UK National Cyber Security Centre’s warning that AI-enabled malware is highly likely to target critical infrastructure by 2028, underscoring the threat environment the NSCAI’s framework addressed but not a new NSCAI action.[1][7]"
+    },
+    {
+      "id": "CA-268",
+      "name": "Ozero Cooperative",
+      "ps_memberships": [
+        "PS-01",
+        "PS-10"
+      ],
+      "raw_news": "The main reported development is an alleged Kremlin power shift away from traditional Ozero/Bank Rossiya figures toward a clan of Putin’s former bodyguards. The reported dismissal of Sergey Alpatov, head of the FSB Economic Security Service, is presented as evidence of that shift, although the account relies on an intelligence-linked Telegram source and lacks independent confirmation.[1]\n\nSeparately, companies linked to Arkady Rotenberg—an associate of Putin’s Ozero-era network—continue to receive preferential treatment in the redevelopment and planned privatization of Balaklava assets in occupied Crimea, consolidating that network’s economic position.[5] No independently verified Ozero-linked NATO decision, military action, diplomatic move, or new alliance was identified in the October 28–November 4 window."
+    },
+    {
+      "id": "CA-052",
+      "name": "Supreme Headquarters Allied Powers Europe (SHAPE)",
+      "ps_memberships": [
+        "PS-01"
+      ],
+      "raw_news": "NATO expanded Black Sea surveillance and forensic support after the October 28 sinking of the Liberian-flagged *Contship Jet* near Bulgaria; SHAPE said allied maritime patrol aircraft, radar, drones, intelligence personnel, and explosive-exploitation teams were involved.[4] Bulgarian authorities reported that all 18 crew members survived, while allied patrol aircraft coordinated with Bulgarian command centers and exchanged information.[4] No escort mission, asset numbers, locations, or deployment schedule were disclosed, leaving the move focused on attribution and maritime-domain awareness rather than direct protection of commercial shipping.[4]"
+    },
+    {
+      "id": "CA-192",
+      "name": "DPRK–Russia Military-Technical Cooperation Framework",
+      "ps_memberships": [
+        "PS-01",
+        "PS-10"
+      ],
+      "raw_news": "From October 28 to November 4, 2026, Kim Jong Un and Russian Defense Minister Sergei Shoigu agreed to strengthen strategic and tactical military coordination, defense cooperation, and exchanges; Moscow also said it was discussing joint exercises with Pyongyang.[2]  \n\nNorth Korea conducted cluster-warhead tests on ballistic missiles on October 31 and strategic cruise missiles on November 2, signaling a potentially significant expansion of its strike capabilities; Russian technical assistance remains unconfirmed.[1]  \n\nU.S. and South Korean assessments said North Korean forces deployed with Russia are gaining combat experience in drone and electronic warfare, while Russia is reportedly providing advanced systems and related technology, including Pantsir air-defense and electronic-warfare equipment.[4][5]  \n\nThe developments reinforce the DPRK–Russia framework as an operational exchange: North Korean personnel and munitions support Russia’s war effort, while Pyongyang gains battlefield experience, equipment, and deeper defense-industrial cooperation.[4][9]"
+    },
+    {
+      "id": "CA-030",
+      "name": "Office of the Secretary of Defense (OSD)",
+      "ps_memberships": [
+        "PS-01",
+        "PS-02",
+        "PS-03"
+      ],
+      "raw_news": "From October 28 to November 4, OSD pursued a more networked Indo-Pacific posture: at ASEAN defense meetings in Cebu, Hegseth pledged stronger maritime-domain awareness, naval interoperability, and practical cooperation with Southeast Asian partners.[8] The Pentagon also promised additional security-cooperation funding for the Philippines, while China sent a lower-level representative rather than its defense minister, underscoring competing engagement around the regional security architecture.[7] In Europe, Pentagon officials reportedly urged Baltic allies to moderate public warnings about Russia as Washington reviews its European troop presence—a move that could strain perceptions of U.S. deterrence commitments.[4] Hegseth additionally dismissed the Pentagon’s top military planner, marking a significant senior-level organizational change amid broader leadership turnover.[9]"
+    },
+    {
+      "id": "CA-310",
+      "name": "Keidanren (Japan Business Federation)",
+      "ps_memberships": [
+        "PS-03"
+      ],
+      "raw_news": "Keidanren’s most significant move in the period was advancing a fully revised proposal on corporate contributions to nature, climate, and circularity, published October 30 and updated November 3.[1][2] The initiative frames environmental and circular-economy action as an economic and resource-security priority, potentially strengthening business influence over Japan’s industrial policy.[3] No major new Keidanren decision, alliance, or explicit Indo-Pacific security initiative was identified in the available reporting for October 28–November 4."
+    },
+    {
+      "id": "CA-002",
+      "name": "Executive Office of the President of the United States",
+      "ps_memberships": [
+        "PS-01",
+        "PS-02",
+        "PS-03",
+        "PS-08",
+        "PS-12"
+      ],
+      "raw_news": "The White House adjusted Section 232 controls on robotics, industrial machinery, and components, directing Commerce and USTR to negotiate agreements with trading partners on imports deemed a national-security threat.[5] It also revised Section 338 tariffs on selected Canadian goods, with changes taking effect October 30, intensifying bilateral economic pressure while selectively removing and adding product categories.[1] No major new NATO, Indo-Pacific, or China policy decision within the specified period is substantiated by the available results."
+    },
+    {
+      "id": "CA-218",
+      "name": "ByteDance Board of Directors",
+      "ps_memberships": [
+        "PS-09",
+        "PS-02"
+      ],
+      "raw_news": "The most significant development was an emerging U.S.-China agreement to separate TikTok’s U.S. operations from ByteDance, with ByteDance retaining a 19.9% stake while U.S. investors control 80.1%.[2][6] The planned seven-member U.S. board would give Americans six seats, sharply reducing ByteDance’s governance influence over U.S. data, content moderation, cybersecurity, and recommendation systems.[2][8] Oracle would oversee data security and algorithm retraining, while ByteDance would retain only one board-selection right, marking a major shift in control of TikTok’s U.S. information ecosystem.[2][9]"
+    },
+    {
+      "id": "CA-265",
+      "name": "Meta Platforms Board of Directors",
+      "ps_memberships": [
+        "PS-09"
+      ],
+      "raw_news": "Meta’s board approved a proposed Class C share restructuring on October 19, disclosed October 21, that would let Mark Zuckerberg sell billions of dollars in stock while preserving his voting control; a pension fund sued in Delaware to block the plan, alleging it improperly favors Zuckerberg.[1] The dispute adds a direct governance challenge to Meta’s founder-led power structure and could affect how control is maintained during the company’s costly AI expansion.[1] Separate reporting said several directors had considered resigning if Zuckerberg pursued a major stock-based compensation increase, reflecting an unusually sharp board confrontation over executive pay and AI spending.[2]"
+    },
+    {
+      "id": "CA-233",
+      "name": "Fox Corporation Board of Directors",
+      "ps_memberships": [
+        "PS-09",
+        "PS-12"
+      ],
+      "raw_news": "Fox Corporation’s Nov. 4 annual meeting put the board’s existing power structure to a formal shareholder vote: investors were asked to reelect all seven directors, ratify the auditor, approve executive compensation, and consider replacing supermajority voting rules with a simple-majority standard.[8] Lachlan Murdoch remains executive chair and CEO, while the Murdoch family trust retains decisive voting control, limiting other shareholders’ practical influence over governance.[4][7] No major board change, alliance, or new strategic position was reported during Oct. 28–Nov. 4; the period’s central development was the reaffirmation of the board and its control framework through the annual-meeting process.[6][8]"
+    },
+    {
+      "id": "CA-308",
+      "name": "World Economic Forum International Business Council",
+      "ps_memberships": [],
+      "raw_news": "No significant hard-news action by the **World Economic Forum International Business Council** was publicly identified during October 28–November 4, 2026. The most consequential WEF-level development was a reported November 2 board meeting over Christine Lagarde’s possible appointment as the Forum’s next chair, but no decision was confirmed.[1][3] WEF also advanced a policy message urging governments and companies to treat cybersecurity as an economic-resilience investment rather than an operating cost.[4] Separately, WEF leadership promoted deeper cooperation with Ho Chi Minh City and Vietnamese officials and invited them to the 2027 Davos meeting, signaling continued institutional engagement but not a new IBC alliance or decision.[5]",
+      "spontaneous": true
+    },
+    {
+      "id": "CA-053",
+      "name": "Apollo Global Management Founding Partners Network",
+      "ps_memberships": [
+        "PS-06"
+      ],
+      "raw_news": "Apollo reported record quarterly origination of **$114 billion** and **$270 billion in client inflows over the preceding 12 months**, reinforcing its expanding role in private-credit capital allocation.[1] Net income nevertheless swung to a loss as higher interest rates produced unrealized losses at insurer Athene, highlighting stress in the firm’s insurance-linked financing model.[5] Apollo executives said the firm would adopt a more defensive posture toward AI-related lending, citing uncertainty over future pricing and economics despite continued demand for computing infrastructure.[9] Apollo also launched the **European Credit Company**, extending its credit platform into a dedicated European vehicle and strengthening its regional financing network.[2]",
+      "spontaneous": true
+    }
+  ],
+  "news_items": [
+    {
+      "name": "John Doerr",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "- **California wealth-tax opposition:** John Doerr was identified as a major funder of the campaign opposing California’s proposed billionaire tax, contributing about $40 million to the effort during the reporting period.[1][2] **Why it matters:** The campaign gives Doerr an unusually direct role in shaping state fiscal policy and demonstrates his ability to mobilize Silicon Valley capital for political objectives.\n\n- **Campaign influence and fundraising:** Reporting said Doerr or representatives of his political operation participated in fundraising calls for the anti-tax campaign, which had spent more than $304 million by October 30.[2][4] **Why it matters:** His involvement extends beyond passive financing into organized narrative and coalition-building around wealth, taxation, and democratic accountability.\n\n- **AI policy lobbying:** A report published during the period linked Doerr’s political network and TechNet to efforts supporting a federal, risk-based AI framework that would preempt state-level regulation.[6] **Why it matters:** Such a framework could reduce regulatory fragmentation and protect the operating environment of AI companies connected to Doerr’s investment portfolio.\n\n- **Frontier-AI investment:** John Doerr was listed among the backers of Dulo, a newly announced startup that raised a $130 million seed round to develop foundation models for hardware design.[8] **Why it matters:** The investment positions Doerr within the emerging contest to apply frontier AI to industrial engineering, potentially broadening his influence beyond software and consumer technology.\n\n- **Cross-party political infrastructure:** Coverage during the week described Doerr as a longtime architect of Silicon Valley’s political engagement, including his role in co-founding TechNet and supporting high-dollar campaign operations.[1] **Why it matters:** This reinforces his position as a strategic intermediary linking venture capital, technology policy, and electoral power rather than merely as a financial backer."
+    },
+    {
+      "name": "Safra Catz",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "Only **one material development** involving Safra Catz appears in the available results for roughly October 28–November 4, 2026:\n\n- **Oracle expanded its AI-media strategy.** Oracle announced Media Fabric, a planned platform combining generative AI for video and images with streaming delivery and targeted advertising, with availability expected within 12 months.[4] **Why it matters:** The initiative extends Catz’s influence over Oracle’s AI infrastructure and commercial strategy, reinforcing her position as a central architect of the company’s push beyond traditional cloud services.\n\n- **Catz publicly emphasized AI infrastructure constraints.** In an interview, she said Oracle’s principal concern was securing enough supply to support AI expansion—not demand—and highlighted India’s role in the company’s cloud and AI growth.[5] **Why it matters:** The statement underscores her influence over the global build-out of AI capacity and signals that supply chains, data centers, and regional cloud investment remain strategic bottlenecks.\n\n- **Catz received and settled Oracle equity awards.** Regulatory filings show that 8,033 restricted stock units vested, with 2,550 shares withheld for taxes; the transaction was described as routine equity vesting rather than an open-market sale.[2][3] **Why it matters:** The filing provides no major geopolitical or policy signal, but it indicates continued formal alignment with Oracle’s performance and leadership structure.\n\nNo qualifying hard-news events were found in the available results concerning Western institutional cohesion, democratic strain, military action, or diplomatic moves."
+    },
+    {
+      "name": "Eric Schmidt",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "- **China’s AI gap narrows to six months:** On October 28, Schmidt said China is now roughly six months behind the United States in frontier AI, down from his earlier estimate of one to two years, and warned that Chinese developers are compensating for chip restrictions with more energy-efficient systems.[1][7] **Why it matters:** The assessment strengthens Schmidt’s role as a prominent voice shaping U.S. threat perceptions and arguments for faster domestic AI infrastructure investment.\n\n- **AI infrastructure becomes a strategic bottleneck:** Schmidt estimated that the United States will need 60–80 gigawatts of additional power capacity by 2030–31, at an approximate cost of $50 billion per gigawatt, to remain competitive with China.[1][2] **Why it matters:** By tying frontier-AI leadership directly to energy and data-center buildout, he broadens the policy debate from chips and models to national infrastructure and capital allocation.\n\n- **Warning over open and low-cost AI models:** Schmidt argued that freely available Chinese models could undermine Western leadership even if U.S. laboratories remain ahead technically, because near-zero software costs would accelerate global adoption.[6][7] **Why it matters:** This frames open-weight AI as both a competitive and security challenge, reinforcing Schmidt’s influence over debates on export controls, model access, and technology governance.\n\n- **Schmidt predicts eventual government regulation of AI:** In remarks reported from a November 2 discussion, he said AI’s pervasiveness and likely harmful outcomes make government regulation inevitable.[9] **Why it matters:** The statement positions him as advocating managed regulation while preserving industry influence over how future rules are designed.\n\n- **AI rivalry cast as an emerging global dependency system:** A November 4 Foreign Affairs article involving Schmidt described the United States and China as competing “AI empires,” with other countries potentially becoming dependent on their systems and financing.[10] **Why it matters:** The framing elevates commercial AI competition into a geopolitical influence contest, aligning Schmidt’s public narrative with a broader argument for U.S. leadership and strategic control."
+    },
+    {
+      "name": "Sam Altman",
+      "domain": "CEO, OpenAI",
+      "raw_news": "- **OpenAI fired Sam Altman.** The board removed Altman as CEO, citing a lack of candor in his communications, and appointed CTO Mira Murati interim CEO on November 4.[1] **Why it matters:** This is a direct rupture in control of a leading frontier-AI company and sharply weakens Altman’s formal influence over OpenAI’s strategy, capital, and safety decisions.\n\n- **Altman reaffirmed human control over superintelligence.** He said people must not surrender control of the future to advanced AI and argued that this principle should constrain AI progress.[4][6] **Why it matters:** The statement positions Altman in the central frontier-AI governance debate, but its significance is overshadowed by the board’s decision to remove him.\n\n- **OpenAI expanded strategic ties in the UAE.** During an Abu Dhabi visit, OpenAI signed agreements with four major local entities covering energy, investment, and government applications while reportedly seeking additional regional funding.[10] **Why it matters:** The deals link OpenAI’s frontier-AI expansion to Gulf capital and state infrastructure, increasing the geopolitical stakes around Altman’s influence and OpenAI’s international alignment.\n\n- **Altman highlighted energy as the main constraint on AI growth.** At an Abu Dhabi energy conference, he said power availability had become the dominant factor determining how much AI the world can deploy, even as energy use per query falls.[6][7] **Why it matters:** This frames compute and electricity access—not just models—as the decisive battleground in frontier-AI power competition, reinforcing the importance of state and energy-sector partnerships."
+    },
+    {
+      "name": "Vladimir Potanin",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "- **Nornickel advanced a copper-production joint venture with Chinese partners**, potentially relocating processing from Norilsk to China and targeting completion by mid-2027. The plan directly addresses restricted Western equipment and finance, strengthening Potanin’s China-facing strategy and reducing dependence on Western supply chains.[4]\n\n- **Potanin reportedly urged the Russian government to act cautiously over possible seizures of Western corporate assets.** The intervention signals his concern that aggressive countersanctions could damage Russia’s investment climate and expose major business groups to retaliation or value destruction.[3]\n\n- **Potanin’s reported wealth fell by $8.1 billion year-on-year to $21.6 billion**, the largest decline among Russia’s billionaires in the cited Bloomberg-based assessment. The loss reflects pressure on Nornickel and Russian commodity valuations, weakening his financial position even as he retains control of a strategically important metals producer.[2][7]\n\n- **A UK court continued proceedings involving Potanin while noting that UK sanctions and a travel ban restrict his entry.** The litigation illustrates how sanctions now constrain his ability to participate personally in Western legal and financial environments, reinforcing his reliance on remote or non-Western channels.[10]"
+    },
+    {
+      "name": "Marco Rubio",
+      "domain": "United States / Secretary of State",
+      "raw_news": "- **Venezuela transition talks advanced.** Rubio said U.S.-backed negotiations with Venezuelan authorities were meeting agreed timelines, with Washington seeking progress toward democratic elections and new electoral and judicial institutions by mid-December; he also cited sanctions and economic licenses as U.S. leverage.[4] **Why it matters:** This places Rubio at the center of a high-stakes sanctions-for-political-transition strategy and gives him a prominent role in shaping Venezuela’s post-crisis order.\n\n- **Rubio outlined a less coercive China-partner policy.** At the G20 foreign ministers’ meeting, he said the United States would not require partners to isolate themselves from China or pass ideological loyalty tests.[1][7] **Why it matters:** The position signals an effort to build broader coalitions for U.S. strategic competition with Beijing without forcing middle powers into exclusive alignment with Washington.\n\n- **Rubio’s public role in domestic politics expanded.** He joined President Trump at a Texas campaign rally and was expected to accompany him to Ohio, reportedly appearing in his national-security-adviser capacity rather than as secretary of state.[2][3] **Why it matters:** The move increases Rubio’s influence inside the administration and Republican coalition while blurring the boundary between U.S. diplomacy, national-security authority, and partisan politics.\n\n- **Venezuela’s energy policy became part of the administration’s political messaging.** Trump and Rubio appeared alongside a Venezuelan oil tanker carrying roughly one million barrels of crude, linking U.S. policy toward Caracas to energy and sanctions narratives.[3][9] **Why it matters:** The episode highlights Rubio’s role in connecting sanctions relief, Venezuelan oil access, and the administration’s broader geoeconomic strategy."
+    },
+    {
+      "name": "Prabowo Subianto",
+      "domain": "Head Of State, Indonesia",
+      "raw_news": "- **20,000-plus troops deployed to Jakarta amid wiretapping scandal:** Indonesia’s military sent more than 20,000 personnel to the capital after three senior police generals were detained over alleged illegal surveillance targeting President Prabowo, which the palace described as potentially “leading toward treason.”[5][6] **Why it matters:** The move underscores a serious internal-security challenge and could strengthen Prabowo’s reliance on the armed forces while raising concerns about civil-military balance.\n\n- **Indonesia formally demanded an end to Russian recruitment of its citizens for the Ukraine war:** Jakarta requested that Moscow stop recruiting Indonesians as soldiers, with calls for Prabowo to press Vladimir Putin personally and consider public or economic pressure.[4] **Why it matters:** The issue tests Prabowo’s ability to preserve Indonesia’s strategic relationship with Russia while protecting citizens and maintaining a non-aligned foreign-policy posture.\n\n- **Food and fuel self-sufficiency defended as a national-security priority:** Prabowo defended Indonesia’s drive for domestic food and fuel security, citing vulnerability to foreign wars and global market disruptions.[1] **Why it matters:** The policy links economic resilience to geopolitical autonomy, reinforcing his Global South argument that middle powers must reduce dependence on external suppliers.\n\n- **Potential reassessment of Indonesia’s Board of Peace membership:** Indonesian analysts urged the government to reconsider participation if the forum loses credibility after political changes in Israel and the United States, while preserving the country’s *bebas aktif* policy.[8] **Why it matters:** The debate highlights the diplomatic constraints Prabowo faces in joining new peace initiatives without appearing aligned with major-power or partisan agendas."
+    },
+    {
+      "name": "Tadashi Yanai & family",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "- **Bangladesh seeks expanded Uniqlo investment — October 28.** Prime Minister Tarique Rahman met Tadashi Yanai in Tokyo and urged Fast Retailing to invest more in Bangladesh’s man-made-fiber, technical-textile, and sustainable-apparel sectors, offering government support and emphasizing the Bangladesh–Japan economic partnership.[1][2] **Why it matters:** The meeting expands Yanai’s influence as a major Japan-linked economic actor in South Asia, though it is an economic rather than direct security initiative.\n\n- **Fast Retailing board moves toward a final-dividend decision — announced October 26, within the period’s immediate news cycle.** The company said its directors would consider a written resolution on November 5 to approve the final dividend for the fiscal year ended August 31, 2026; Tadashi Yanai and family members Kazumi and Koji Yanai were listed among executive directors.[3] **Why it matters:** The notice confirms the Yanai family’s continuing formal control and governance role over Fast Retailing, the primary vehicle for their regional economic influence.\n\n- **Yanai expected to retain Fast Retailing leadership — company materials published ahead of the November 26 shareholder meeting.** Fast Retailing identified Tadashi Yanai for reappointment as chairman, president, and CEO, subject to shareholder approval.[4] **Why it matters:** Continued leadership preserves the family’s strategic direction and capacity to use the group’s supply-chain and investment footprint as a platform for Japan’s wider Indo-Pacific economic engagement."
+    },
+    {
+      "name": "Jose Roberto Marinho",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "No significant hard-news events involving **José Roberto Marinho** were identified for approximately **October 28–November 4, 2026**.\n\n- **No verified policy, diplomatic, military, or major economic action involving Marinho surfaced during the period.** The available reporting instead identifies him as Grupo Globo’s vice president and Fundação Roberto Marinho president, without reporting a new decision or intervention.[5][6][7]\n- **Globo’s commercial and content strategy was reported during the period, but the event was dated October 15 and centered on CEO Paulo Marinho, not José Roberto Marinho.** It indicates continued expansion of Globo’s reach and use of technology, but cannot be attributed as a new action by José Roberto.[1]\n- **José Roberto Marinho’s reported wealth and ranking were updated on November 3, but this was a financial-profile update rather than a substantive economic initiative or public action.** It provides no evidence of a change in his influence over Globo’s information ecosystem.[4]\n\n**Bottom line:** There is insufficient verified hard news in the specified seven-day window to produce three to five qualifying items without including older, routine, or incorrectly attributed events."
+    },
+    {
+      "name": "Ma Huateng",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "- **Oracle canceled a reported $7 billion Tencent chip-leasing agreement on November 4.** The five-year deal would have provided access to as many as 100,000 advanced AI chips in Southeast Asia, but US officials raised concerns and Chinese authorities reportedly urged Tencent to support domestic chip suppliers.[2][4] **Why it matters:** The reversal directly limits Ma Huateng’s access to frontier compute and shows US-China technology controls constraining Tencent’s AI strategy from both sides.\n\n- **Tencent released its Hy4 foundation model on November 4.** Tencent said Hy4 matched leading Chinese open-weight models in coding, agent, browser-use, and visual-understanding tests, while restricting some cybersecurity and biological capabilities.[1][9] **Why it matters:** The launch strengthens Ma’s position in China’s AI race and gives Tencent a domestically controlled model platform amid tightening access to US hardware.\n\n- **Tencent previewed Hy4 and expanded its enterprise-AI offering at its Global Digital Ecosystem Summit.** The company presented WorkBuddy, an AI productivity agent, and outlined broader international cloud and enterprise partnerships during the October 29–31 event.[3] **Why it matters:** The initiative extends Ma’s influence from consumer platforms into business AI and cloud infrastructure, while testing Tencent’s ability to internationalize under geopolitical scrutiny.\n\nNo other clearly significant hard-news event directly involving Ma Huateng or Tencent was identified in the specified seven-day window."
+    },
+    {
+      "name": "Travis Kalanick",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "The search record shows **two significant hard-news developments** involving Travis Kalanick during approximately October 28–November 4, 2026:\n\n- **Atoms raised $1.7 billion for robotics and industrial automation.** The financing, led by Andreessen Horowitz with participation from Uber and other investors, is intended to expand automation across KitchenBASE sites in Hong Kong, Singapore, Taiwan, Japan, South Korea, and Australia, as well as food, mining, and transport applications.[1][2] **Why it matters:** The deal materially strengthens Kalanick’s influence in physical AI and automation while giving Atoms greater reach across strategically important Asia-Pacific markets.\n\n- **Kalanick’s move to Texas became a prominent tax-policy story.** Reports said he moved his primary residence from California to Austin on December 18, 2025, potentially avoiding an estimated $180 million liability under California’s proposed one-time 5% billionaire tax.[3][4] **Why it matters:** The episode highlights Kalanick’s continuing financial and political visibility and positions him as a high-profile example in the debate over billionaire taxation and interstate wealth migration.\n\nNo other clearly verified hard-news events involving Kalanick in the specified seven-day window were identified in the available results."
+    },
+    {
+      "name": "John Mars",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "No significant hard-news events involving **John Mars** were reported during approximately October 28–November 4, 2026.\n\n- **Forbes updated Mars’s real-time wealth estimate to about $50.3 billion on November 3, ranking him around 36th globally.** This reflects his continuing financial position, but not a new policy, corporate-control, or geopolitical development.[1]\n- **No new acquisition, divestment, public policy intervention, diplomatic event, or major public statement by John Mars appeared in the available coverage for the period.** His influence remains primarily indirect, through his estimated one-third ownership of privately held Mars Inc. and family representation on its board.[2][3]\n\nThe most consequential recent corporate development—the approximately $35.9 billion acquisition of Kellanova—occurred in December 2025, outside the requested window.[1][2]"
+    },
+    {
+      "name": "Uday Kotak",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "- **AI and manufacturing push (Nov. 4):** Uday Kotak urged India to accelerate investment in artificial intelligence, technology, production and manufacturing while using global uncertainty as a window to build resilience.[1] **Why it matters:** The intervention reinforces his influence as a prominent private-sector voice on India’s industrial and technology strategy.\n\n- **FCNR(B) repayment warning (Oct. 28):** Kotak described foreign-currency deposit mobilisation as a useful buffer against geopolitical shocks but warned that principal and interest repayments could reach $160–170 billion over the next three to five years.[2][3] **Why it matters:** The warning places him among influential financial figures pressing policymakers to convert short-term external financing relief into deeper structural reforms.\n\n- **Corporate financing reform proposal (Oct. 28):** Kotak argued that large Indian companies should rely more on equity and debt capital markets rather than bank loans, with banks increasingly acting as distributors of corporate debt.[4] **Why it matters:** The proposal challenges the traditional bank-centred financing model and signals his continued influence over debates on India’s financial-sector architecture.\n\nOnly three qualifying developments were identified in the specified seven-day window; the other search results concerned statements made before Oct. 28 or routine coverage."
+    },
+    {
+      "name": "Jeff Bezos",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "- **Blue Origin lunar and space-data ambitions:** Bezos said Blue Origin plans to return New Glenn to flight in December, pursue lunar cargo missions and a sustained lunar base, and seek approval for more than 50,000 satellites that could function as space-based data centers.[5] **Why it matters:** The plans would extend Bezos’s influence from commercial launch into strategic U.S. space infrastructure and competition with China, including a possible American crewed lunar landing in 2028.[5]\n\n- **AI investment warning:** Bezos said the AI boom may be an industrial bubble, although the technology is real and the underlying inventions could benefit society even if investors lose money.[1][8] **Why it matters:** His assessment is a significant intervention by a major technology investor in the AI capital cycle, reinforcing his authority in debates over frontier-AI expectations and economic disruption.\n\n- **Bob Woodward’s rebuke of Bezos:** Woodward accused Bezos of compromising the *Washington Post*’s public trust through staff cuts, editorial-page changes and perceived deference to President Trump, while not alleging direct interference in individual news stories.[2][6] **Why it matters:** The criticism from the paper’s most prominent veteran journalist intensifies scrutiny of Bezos’s control over a major information institution and his relationship with political power.\n\n- **Washington Post leadership crisis:** CEO and publisher Will Lewis departed amid newsroom distrust and following major layoffs, while journalists appealed directly to Bezos for financial stability and protection from further cuts.[10] **Why it matters:** The episode increases Bezos’s direct responsibility for the paper’s institutional direction and raises questions about whether his ownership strengthens or weakens its democratic influence."
+    },
+    {
+      "name": "William Alexander of the Netherlands",
+      "domain": "Head Of State, Kingdom of the Netherlands",
+      "raw_news": "- **Ukraine support and diplomacy:** On 28 October, King Willem-Alexander met President Volodymyr Zelenskyy, who pressed for continued Dutch assistance—especially air defense—and briefed him on preparations for Ukraine-U.S.-Russia technical talks.[9] **Why it matters:** The meeting reinforced the king’s role as a channel for Dutch solidarity with Ukraine and aligned the Netherlands with efforts to sustain Western support while pursuing diplomacy.\n\n- **UK–Netherlands defense cooperation:** During a 3 November working visit to Liverpool, the king promoted closer bilateral cooperation in defense, shipbuilding and aviation, including engagement aboard the Dutch amphibious ship *Johan de Witt*.[3][7][10] **Why it matters:** The initiative strengthens a key NATO bilateral relationship and supports greater European defense capacity amid the confrontation with Russia.\n\n- **European security and NATO posture:** In Liverpool, Willem-Alexander stated that Europe needs greater responsibility for its own security within a strong NATO and linked defense resilience to a robust industrial base.[3] **Why it matters:** The intervention supports the Netherlands’ influence in debates over European strategic autonomy, transatlantic cohesion and defense-industrial cooperation.\n\n- **Dutch–British industrial and climate cooperation:** The visit also advanced cooperation in maritime innovation, skills and shipbuilding, alongside work toward a zero-emission aviation corridor.[7][8] **Why it matters:** Combining security-related industrial ties with economic and technological cooperation broadens the Netherlands’ bilateral influence beyond ceremonial diplomacy.\n\n- **Asylum integration and social cohesion:** On 28 October, the king visited a long-running asylum center in Leersum and publicly highlighted examples of refugee integration while acknowledging local challenges.[1] **Why it matters:** The intervention positions the head of state as a stabilizing voice amid asylum-related polarization, an issue linked to democratic strain and social cohesion in the Netherlands."
+    },
+    {
+      "name": "Larry Page",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "No 3–5 items meet the **hard-news** threshold for Larry Page personally during October 28–November 4, 2026. The available reporting identifies one substantial development involving Alphabet and one legal action naming Page:\n\n- **Alphabet expanded its AI investment drive.** On November 4, Alphabet reported quarterly revenue growth and projected **$175–185 billion in 2026 capital expenditure**, roughly double 2025 levels, to expand AI and cloud capacity.[1] This strengthens the strategic position of Page’s controlling Alphabet stake in the frontier-AI competition, although the decision was made by current management rather than Page publicly.\n\n- **Page was named in an Alphabet shareholder lawsuit over AI training practices.** A shareholder filed suit on October 30 against Alphabet directors and executives, including Page, alleging that Google improperly trained AI systems on copyrighted works and that related disclosures and buybacks harmed shareholders.[5] The case creates legal and governance exposure around Alphabet’s AI expansion and could constrain the influence of its major shareholders if litigation prompts oversight or policy changes.\n\n- **Alphabet’s market decline reduced Page’s estimated fortune.** Forbes estimated that Page’s wealth fell by about **$53 billion** over the preceding month as Alphabet shares declined more than 18%, placing his fortune near $233 billion.[2] This is a market-value development rather than a new policy or strategic move, but it signals investor concern about Alphabet’s heavy AI spending and may affect the financial leverage associated with Page’s position.\n\nNo verified hard-news event in the period showed Page taking a direct public position on energy statecraft, energy markets, military affairs, or information-policy decisions."
+    },
+    {
+      "name": "Len Blavatnik",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "- **$10 million Yale medical-research grant (Oct. 28):** The Blavatnik Family Foundation funded a Yale School of Medicine initiative on inflammation science, including graduate and postdoctoral fellowships.[2][3] **Why it matters:** It expands Blavatnik’s institutional influence in U.S. biomedical research and strengthens his philanthropic ties to Yale.\n\n- **Access Industries reportedly won control of Warner Music Group (reported Nov. 1):** Access reportedly secured the music company through an $8.25-per-share offer.[6] **Why it matters:** If confirmed, the deal would significantly increase Blavatnik’s influence over a major global entertainment and media business.\n\n- **Miami Beach approved Aman hotel and residences project (reported Nov. 3):** Miami Beach commissioners approved a development involving Blavatnik and Vladislav Doronin in the Faena District.[7] **Why it matters:** The approval extends Blavatnik’s influence into high-value luxury real estate and reinforces his position among international property investors.\n\nNo other clearly substantiated hard-news developments involving Blavatnik were identified in the supplied results for Oct. 28–Nov. 4."
+    },
+    {
+      "name": "Euisun Chung",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "- **Meeting with Türkiye’s President Erdoğan (Nov. 4):** Euisun Chung met Recep Tayyip Erdoğan in Seoul to discuss expanding bilateral economic cooperation, reportedly centered on electric vehicles and Hyundai’s Turkish manufacturing base.[1][2] **Why it matters:** The meeting strengthens Chung’s role as Hyundai’s chief diplomatic and industrial interlocutor and could position Türkiye as an EV production and export hub connecting Europe and the Middle East.[4]\n\n- **South Korean EV policy talks (Nov. 2):** Chung met Deputy Prime Minister and Finance Minister Lee Hyeong-il to discuss tax incentives for domestically produced EVs and broader measures to improve the industry’s competitiveness.[5][8] **Why it matters:** Direct engagement with the finance minister gives Chung influence over policies affecting Hyundai’s domestic investment, EV pricing, and competitive position.\n\n- **Government EV competitiveness plan announced:** Following the Chung–Lee meeting, the government said it would announce measures later in November after consulting lawmakers and industry.[5] **Why it matters:** Chung’s participation places Hyundai at the center of South Korea’s pending industrial-policy response to intensifying EV competition.\n\n- **India investment plan reiterated in the reporting period:** Hyundai Motor Group’s planned investment of $15.5 billion in India through 2032 was highlighted after Chung’s October meeting with Prime Minister Narendra Modi, covering manufacturing, R&D, supply chains, and future mobility.[9] **Why it matters:** The commitment expands Chung’s strategic influence in one of the world’s fastest-growing auto markets and diversifies Hyundai’s production and technology footprint."
+    },
+    {
+      "name": "Leon Black",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "No verified hard-news developments tied to Leon Black’s stated focus areas—US-China rivalry or the global monetary and financial architecture—were identified during October 28–November 4, 2026.\n\n- **House Oversight contempt proceedings:** Reporting in the period continued to center on Black’s refusal to comply with subpoenas and a deposition concerning Jeffrey Epstein-related records; the committee had already voted 41–0 to recommend contempt. [2]  \n  **Why it matters:** This increases legal and reputational pressure on Black but does not represent a new geopolitical or financial-policy initiative.\n\n- **MoMA pressure campaign:** Protesters and Epstein survivors demonstrated outside the Museum of Modern Art on November 3–4, demanding that the institution sever ties with Black, who remains a trustee. [1][8]  \n  **Why it matters:** The campaign threatens his institutional standing and philanthropic influence, rather than changing his role in global finance.\n\n- **Dartmouth naming review:** Dartmouth trustees were reported to be reviewing names associated with Black, including the Black Visual Arts Center and a Shakespeare professorship, under a new naming policy. [3]  \n  **Why it matters:** The review signals broader erosion of his civic and academic influence, with no direct implications for US-China strategy or the international monetary order."
+    },
+    {
+      "name": "Jonathan Gray",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "No significant hard-news events involving Jonathan Gray were identified in the specified 28 October–4 November 2026 window. The available reporting shows **one relevant development**:\n\n- **Blackstone outlined plans to double its India investments to $100 billion within five years.** Gray said the capital would target private equity, infrastructure, credit, growth equity, real estate and other sectors, despite broader foreign-investor caution.[1]  \n  **Why it matters:** The plan would expand Gray’s influence over a major emerging-market capital allocation decision and deepen Western institutional investment ties with India.\n\n- **Gray warned that geopolitical conflict, technology disruption and unsustainable Western government debt pose major risks to the global economy.** He specifically said governments with debt above 100% of GDP could have less capacity to respond to future shocks.[2]  \n  **Why it matters:** The remarks position Gray as a prominent private-capital voice on Western fiscal resilience and institutional capacity, but they were warnings rather than a new policy decision.\n\nThe other results were company biographies, routine media appearances, or events outside the requested date range and do not meet the hard-news threshold."
+    },
+    {
+      "name": "Cindy McCain",
+      "domain": "USA / Executive Director, World Food Programme (WFP)",
+      "raw_news": "No qualifying hard-news events involving Cindy McCain were identified during **October 28–November 4, 2026**.\n\n- **WFP leadership formally shifted to Luke J. Lindberg.** Lindberg assumed the executive-director role on October 26, succeeding McCain, who had led WFP until earlier in 2026.[1] **Why it matters:** This confirms McCain no longer holds the position specified in the request, substantially limiting her current institutional influence.\n\n- **McCain discussed WFP’s funding crisis and humanitarian legacy in a public interview.** She said WFP faces severe funding pressure amid global crises and that international aid covers less than half of assessed needs.[2] **Why it matters:** The statement preserves her influence as a prominent former humanitarian leader, but it was commentary rather than a new policy decision or diplomatic move.\n\n- **New WFP leadership inherited major crises associated with McCain’s tenure.** Coverage of Lindberg’s transition highlighted conflicts, funding cuts and detained UN food workers, while identifying McCain as his predecessor.[3][4] **Why it matters:** These developments frame McCain’s recent institutional legacy but do not represent a new action or position taken by her."
+    },
+    {
+      "name": "Paul Kagame",
+      "domain": "Head Of State, Rwanda",
+      "raw_news": "- **U.S. sanctions on Rwanda’s defence apparatus:** Washington imposed financial sanctions on Rwanda’s Ministry of Defence and Zigama Credit and Savings Society over alleged support for the M23 movement in eastern Congo.[3] This deepens Kigali’s confrontation with the United States and increases pressure on Kagame’s regional security strategy.\n\n- **Kagame pursued Caribbean defence and economic ties:** On November 2, Kagame and Jamaican Prime Minister Andrew Holness discussed cooperation in defence, health, tourism, trade and investment.[2] The outreach expands Rwanda’s Global South partnerships beyond Africa and strengthens its profile as a middle-power partner.\n\n- **Kagame promoted Global South investment cooperation at CHOGM:** At the Commonwealth summit in Antigua and Barbuda, he argued that developing-country markets should not be treated as inherently riskier and advocated pooled resources and regional integration to attract investment.[4] The message positions Rwanda as an advocate for stronger South-South economic coordination and reform of prevailing investment perceptions.\n\n- **Rwanda offered itself as a model for international AI governance:** In a virtual October 28 meeting of the International Commission on AI for Good, Kagame said Rwanda wanted to develop public-interest AI solutions that other countries could adopt.[1] This supports Kigali’s effort to build influence through technology diplomacy and practical governance models rather than military or economic weight alone.\n\n- **Kagame held multiple bilateral meetings with Commonwealth leaders:** During CHOGM, he met prime ministers including those of Antigua and Barbuda, the Bahamas and Sri Lanka, alongside broader discussions on trade and investment.[6][9] The engagements reinforce Rwanda’s diplomatic network across Africa, the Caribbean and Asia amid worsening relations with Washington."
+    },
+    {
+      "name": "Stefano Pessina",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "The only significant hard-news development identified in the period was:\n\n- **Boots sale agreed for $8.9 billion:** Wittington Investments, the Weston family’s holding company, agreed to acquire Boots and related businesses from Sycamore Partners, Stefano Pessina and his family; completion is expected in the first quarter of 2027, subject to approvals.[1][3]  \n  **Why it matters:** The transaction marks Pessina’s exit from roughly two decades of involvement with Boots, converting his retained stake and influence in the pharmacy chain into a major liquidity and strategic-positioning event.[5][8]\n\nNo other material policy, geopolitical, military, diplomatic or major public-statement events involving Pessina were identified in the available coverage for approximately October 28–November 4, 2026."
+    },
+    {
+      "name": "Phil Knight & family",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "The most significant developments were philanthropic and institutional, not geopolitical or military. The available reporting identifies three relevant events:\n\n- **$1.1 billion Providence healthcare commitment:** Phil and Penny Knight pledged $1.1 billion to build Oregon’s first hospital dedicated to women’s health and expand cardiovascular care across Providence’s network.[3] This strengthens the family’s influence over Oregon’s healthcare priorities and expands their role as the state’s dominant private philanthropic force.\n\n- **$1 billion University of Oregon engineering gift:** The Knights committed $1 billion to establish a full undergraduate engineering college, reportedly the largest known gift to a U.S. public university.[5] The initiative gives the family substantial influence over Oregon’s technology and workforce-development agenda while positioning the university as a regional engineering hub.\n\n- **Reported withdrawal of Oregon football NIL funding:** Phil Knight was reportedly withdrawing all NIL support from Oregon football, previously estimated at about $30 million annually.[10] If confirmed, the move would materially reduce his direct influence over the program and signal a significant change in how the Knight family uses its wealth in college athletics.\n\n- **Laika’s $100 million film underperformed relative to its budget:** The Knight-backed animation studio’s *Wildwood*, directed by Phil Knight’s son Travis, opened to roughly $11.8 million domestically and ranked third at the box office.[1] The result highlights the family’s continuing cultural influence through Laika but also exposes the financial risks of its unusually independent, high-budget creative strategy."
+    },
+    {
+      "name": "Xiang Guangda",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "- **Indonesia–Tsingshan talks on deeper nickel downstreaming:** Investment Minister Rosan Roeslani met Xiang Guangda to discuss expanding nickel and stainless-steel processing at Tsingshan’s Morowali and Weda Bay operations, including further downstream industries.[1] This reinforces Xiang’s role as a central Chinese partner in Indonesia’s effort to build domestic processing capacity and strengthen its position in global nickel supply chains.\n\n- **Continuation of Tsingshan’s Weda Bay expansion:** Indonesian officials also discussed the continuation of Tsingshan’s strategic investment, particularly expansion of the Indonesia Weda Bay Industrial Park in North Maluku.[10] The move could deepen Xiang’s control over an integrated nickel-to-battery industrial base tied to Indonesia’s resource-nationalist development strategy.\n\n- **Potential participation in Indonesia’s 100-GW solar program:** Tsingshan was reported as prepared to participate in Danantara’s proposed 100-GW solar-power program, alongside efforts to develop “green nickel” at Morowali and Weda Bay with UNIDO.[3] If implemented, this would extend Xiang’s influence from nickel processing into Indonesia’s energy transition and help address the carbon intensity of Tsingshan-linked production.\n\n- **Nickel producers weigh coordinated Indonesian output cuts:** Tsingshan and other major producers reportedly considered reducing Indonesian mixed hydroxide precipitate output by 50% and nickel pig iron by about 20% amid weak prices and high operating costs.[2] Such coordinated supply restraint would give Xiang greater leverage over global nickel-market conditions, although the report did not establish a final formal decision during the period."
+    },
+    {
+      "name": "Salman bin Abdulaziz Al Saud",
+      "domain": "Head Of State, Saudi Arabia",
+      "raw_news": "- **Cabinet warned against threats to maritime navigation and global energy supplies (Nov. 3).** Saudi Arabia called for urgent international action to protect shipping, enforce international law, and preserve energy flows, while emphasizing its continued reliability as a global energy supplier.[1][2] **Why it matters:** The statement reinforces Riyadh’s use of energy reliability and maritime security as instruments of strategic influence amid regional instability.\n\n- **King Salman invited Syrian President Ahmad al-Sharaa to Riyadh for talks (Nov. 4).** The Saudi-Syrian meeting produced calls for de-escalation and agreements spanning defense, industry, agriculture, environmental protection, and development.[3] **Why it matters:** It demonstrates Saudi efforts to shape Syria’s reintegration and expand its regional leadership through political and economic engagement rather than military escalation.\n\n- **Saudi Arabia coordinated with the United States, France, and Greece on regional security (Nov. 2–3).** Defense Minister Khalid bin Salman discussed Houthi attacks, strategic defense cooperation, maritime security, and de-escalation with counterparts from the three countries.[4][6][9] **Why it matters:** The outreach strengthens Saudi Arabia’s external security partnerships while positioning it as a central intermediary between Gulf security, Red Sea shipping, and wider Western strategic interests.\n\n- **Riyadh sustained pressure for international protection of trade routes.** Saudi officials highlighted threats to shipping through the Red Sea, Bab al-Mandab, and Strait of Hormuz and linked maritime stability directly to energy and global economic security.[2][3] **Why it matters:** Framing regional security as a global economic issue broadens Saudi diplomatic leverage with major powers and strengthens its claim to leadership among energy-producing and Global South states."
+    },
+    {
+      "name": "Yoweri Museveni",
+      "domain": "Head Of State, Uganda",
+      "raw_news": "- **Great Lakes diplomacy:** On October 28, Museveni met the EU’s special representative for the Great Lakes to discuss eastern Democratic Republic of Congo, reiterating that dialogue is the only viable solution to the conflict.[1] **Why it matters:** It reinforces Uganda’s role as a regional interlocutor and keeps Kampala positioned between African mediation efforts and European diplomacy.\n\n- **Somalia and counterterrorism:** Museveni urged Somali leaders and citizens to unite against al-Shabaab, arguing that ideological divisions have obstructed lasting peace and stability.[3] **Why it matters:** The statement supports Uganda’s broader security influence in the Horn of Africa and its standing as a major African contributor to regional counterterrorism efforts.\n\n- **Russia ties:** Uganda and Russia agreed to waive visa requirements for diplomatic and service-passport holders, a measure intended to facilitate official travel and strengthen bilateral cooperation.[6][7] **Why it matters:** The move signals continued diversification of Uganda’s external partnerships beyond Western institutions, consistent with a broader Global South and middle-power alignment strategy.\n\n- **African economic integration:** On November 4, Museveni called on cultural leaders to support African unity, wealth creation and integration through the EAC, COMESA and AfCFTA.[4] **Why it matters:** It links domestic institution-building to continental integration and presents Uganda as an advocate of African-led economic cooperation.\n\n- **Succession politics:** Museveni’s ruling NRM reportedly held its first substantive succession discussions, with debate focusing on leadership requirements; separate claims that he endorsed his son, General Muhoozi Kainerugaba, were not formally confirmed.[5][10] **Why it matters:** Even without a confirmed endorsement, the succession debate affects regime stability, civil-military relations and Uganda’s credibility as a regional political actor."
+    },
+    {
+      "name": "Robin Zeng",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "No verified hard-news events directly involving Robin Zeng were found in the specified period, aside from CATL-related corporate and technology developments:\n\n- **CATL reaffirmed its all-solid-state battery program.** The company said it remains committed to research and expects small-scale production by 2027.[5] **Why it matters:** The program supports Zeng’s influence over a strategically important technology that could shape China’s competitiveness in next-generation electric vehicles and energy storage.\n\n- **Zeng called for faster battery innovation through scientific and AI collaboration.** Speaking at the World Laureates Forum on October 31, he urged closer cooperation between battery researchers and the scientific community.[1] **Why it matters:** The statement reinforces CATL’s positioning as a central Chinese platform for advanced energy technology rather than merely a mass-market cell supplier.\n\n- **CATL’s strategic expansion and product moves drew attention.** Reporting highlighted Zeng’s bets on battery swapping, home charging, public charging, and broader energy-storage applications.[2] **Why it matters:** These initiatives extend his potential influence from EV batteries into infrastructure and grid services, areas with direct implications for energy-transition competition.\n\n- **CATL faced growing fiscal and margin pressure.** China’s battery consumption tax and reduced export-tax rebates were identified as constraints, while slower-than-expected profit growth had already weakened CATL’s market valuation.[7] **Why it matters:** The pressure could limit Zeng’s financial and strategic room to pursue overseas expansion and technology investment, although the cited financial shock predates the requested seven-day window."
+    }
+  ],
+  "ps_assemblies_fired": {
+    "PS-05": [
+      "CA-228",
+      "CA-189",
+      "CA-129",
+      "CA-019",
+      "CA-328"
+    ],
+    "PS-01": [
+      "CA-268",
+      "CA-052",
+      "CA-192"
+    ],
+    "PS-03": [
+      "CA-030",
+      "CA-310",
+      "CA-002"
+    ],
+    "PS-09": [
+      "CA-218",
+      "CA-265",
+      "CA-233"
+    ]
+  },
+  "assemblies_spontaneous": [
+    "CA-308",
+    "CA-053"
+  ],
+  "neurons_conscious": [
+    "John Doerr",
+    "Safra Catz",
+    "Eric Schmidt",
+    "Sam Altman",
+    "Vladimir Potanin",
+    "Marco Rubio",
+    "Prabowo Subianto",
+    "Tadashi Yanai & family",
+    "Jose Roberto Marinho",
+    "Ma Huateng"
+  ],
+  "neurons_spontaneous": [
+    "Travis Kalanick",
+    "John Mars",
+    "Uday Kotak",
+    "Jeff Bezos",
+    "William Alexander of the Netherlands",
+    "Larry Page",
+    "Len Blavatnik",
+    "Euisun Chung",
+    "Leon Black",
+    "Jonathan Gray",
+    "Cindy McCain",
+    "Paul Kagame",
+    "Stefano Pessina",
+    "Phil Knight & family",
+    "Xiang Guangda",
+    "Salman bin Abdulaziz Al Saud",
+    "Yoweri Museveni",
+    "Robin Zeng"
+  ],
+  "neurons_skipped": [
+    "Xi Jinping",
+    "Donald Trump",
+    "Vladimir Putin",
+    "Li Qiang",
+    "Ali Khamenei",
+    "Scott Bessent",
+    "Mark Rutte",
+    "Cai Qi",
+    "Kazuo Ueda",
+    "Ursula von der Leyen",
+    "Mohammed Bin Zayed Al Nahyan",
+    "Jerome Powell",
+    "Tahnoun bin Zayed Al Nahyan",
+    "Zhang Youxia",
+    "Mohan Bhagwat",
+    "Mark Zuckerberg",
+    "Amancio Ortega",
+    "Pan Gongsheng",
+    "Johann Rupert & family",
+    "Elon Musk",
+    "Volodymyr Zelenskyy",
+    "Subrahmanyam Jaishankar",
+    "Claudia Sheinbaum",
+    "Christopher Cavoli",
+    "Wang Yi",
+    "Satya Nadella",
+    "C.C. Wei",
+    "Pete Hegseth",
+    "Sundar Pichai",
+    "Igor Sechin",
+    "Pony Ma (Ma Huateng)",
+    "Christophe Fouquet",
+    "Ren Zhengfei",
+    "Hibatullah Akhundzada",
+    "Alexander Lukashenko",
+    "Pope Francis (Jorge Mario Bergoglio)",
+    "Ivan Glasenberg",
+    "Larry Fink",
+    "Luiz Inácio Lula da Silva",
+    "Tamim bin Hamad Al",
+    "Valery Gerasimov",
+    "Recep Tayyip Erdoğan",
+    "Abigail Johnson",
+    "Jay Y. Lee",
+    "Stanley Druckenmiller",
+    "Rupert Murdoch & family",
+    "Ayatollah Ali Khamenei",
+    "Kim Jong-un",
+    "Mathias Cormann",
+    "Ajay Banga",
+    "Christine Lagarde",
+    "Shavkat Mirziyoyev",
+    "Charles Koch & family",
+    "Yuri Kovalchuk",
+    "Kristalina Georgieva",
+    "Henry Kravis",
+    "Khaldoon Khalifa Al Mubarak",
+    "António Guterres",
+    "Andrei Belousov",
+    "Bill Gates",
+    "Lisa Su",
+    "Tim Cook",
+    "Yuri Kovalchuk & family",
+    "Sergei Lavrov",
+    "Nikolai Patrushev",
+    "Droupadi Murmu",
+    "Jensen Huang",
+    "Bernard Arnault & family",
+    "Ilham Aliyev",
+    "Gautam Adani",
+    "Abdel Fattah el-Sisi",
+    "Cristiano Amon",
+    "Mustafa Suleyman",
+    "Demis Hassabis",
+    "Joseph Tsai",
+    "Frank-Walter Steinmeier",
+    "Larry Ellison",
+    "Frederik X of Denmark",
+    "Rupert Johnson, Jr.",
+    "Cyrus Poonawalla",
+    "Vladimir Bogdanov",
+    "Richard Liu",
+    "Klaus-Michael Kuehne",
+    "Thomas Pritzker",
+    "Bongbong Marcos",
+    "Félix Tshisekedi",
+    "Eric Yuan & family",
+    "Ken Griffin",
+    "Kumar Birla",
+    "Rafaela Aponte-Diamant",
+    "Bola Ahmed Tinubu",
+    "Alisher Usmanov",
+    "Alessandra Galloni",
+    "Wang Chuanfu",
+    "Jim Walton & family",
+    "Olivier Bouygues",
+    "Patrick Collison",
+    "Hakainde Hichilema",
+    "Francoise Bettencourt Meyers & family",
+    "Elvira Nabiullina",
+    "Warren Buffett",
+    "João Lourenço",
+    "Tô Lâm",
+    "Jamie Dimon",
+    "Andrew Bailey",
+    "Leonid Mikhelson & family",
+    "Zhang Yiming",
+    "Ray Dalio",
+    "Morris Chang",
+    "Mukesh Ambani",
+    "Marc Andreessen",
+    "Paul Singer",
+    "David Rubenstein",
+    "Li Ka-shing",
+    "Vincent Bolloré & family",
+    "Ilya Sutskever",
+    "Ismail Omar Guelleh",
+    "Sunil Mittal",
+    "Taye Atske Selassie",
+    "Petr Pavel",
+    "Luis Abinader",
+    "Edward Johnson, IV.",
+    "Marc Benioff",
+    "Savitri Jindal & family",
+    "David Bonderman",
+    "Stephen Feinberg",
+    "Hamad bin Jassim bin Jaber Al Thani",
+    "Sergey Brin",
+    "Grand Ayatollah Ali al-Sistani",
+    "Robin Li",
+    "Shen Haixiong",
+    "Tedros Adhanom Ghebreyesus",
+    "Russell M. Nelson",
+    "Martin Lau",
+    "Mohammed VI of Morocco",
+    "William Ackman",
+    "Charles III",
+    "Gennady Timchenko",
+    "Lai Ching-te",
+    "William Ruto",
+    "Edir Macedo & family",
+    "Pavel Durov",
+    "Melinda French Gates",
+    "Charles Schwab",
+    "Jorge Paulo Lemann & family",
+    "Serdar Berdimuhamedow",
+    "Masayoshi Son",
+    "Michael Dell",
+    "Margarita Louis-Dreyfus & family",
+    "George Roberts",
+    "Salva Kiir Mayardit",
+    "Anthony Bamford & family",
+    "Theo Albrecht, Jr. & family",
+    "François Pinault & family",
+    "Rodolphe Saadé",
+    "Vladimir Lisin",
+    "Karl Albrecht Jr. & family",
+    "MacKenzie Scott",
+    "Sheikh Abdulaziz bin Abdullah Al ash-Sheikh",
+    "Miriam Adelson & family",
+    "Michael Froman",
+    "Leo XIV",
+    "Stephen Schwarzman",
+    "Germán Larrea Mota Velasco & family",
+    "Daniela Amodei",
+    "Terry Gou",
+    "Fred Smith",
+    "Shah Karim al-Husayni (Aga Khan IV)",
+    "John Malone",
+    "Evan Spiegel",
+    "Dhanin Chearavanont",
+    "Hamad II of Bahrain",
+    "Hasso Plattner & family",
+    "Alassane Ouattara",
+    "Laurene Powell Jobs & family",
+    "Thomas Frist, Jr. & family",
+    "Dieter Schwarz",
+    "Gianluigi Aponte",
+    "Abdullah II of Jordan",
+    "Donald Horton & family",
+    "Vajiralongkorn",
+    "Alexander Karp",
+    "Paul Tudor Jones, II.",
+    "Arkady Rotenberg",
+    "Abdelmadjid Tebboune",
+    "Emmerson Mnangagwa",
+    "Rob Walton & family",
+    "Hassanal Bolkiah I of Brunei",
+    "Asif Ali Zardari",
+    "Aziz Akhannouch & family",
+    "Sergio Mattarella",
+    "Brian Roberts",
+    "Michael Bloomberg",
+    "Naruhito",
+    "Samia Suluhu Hassan",
+    "Ngozi Okonjo-Iweala",
+    "Grand Imam Ahmed el-Tayeb",
+    "Javier Milei",
+    "Iris Fontbona & family",
+    "Esmail Qaani",
+    "Emmanuel Macron",
+    "Haitham bin Tarik Al Said",
+    "Carlos Slim Helu & family",
+    "Bidzina Ivanishvili & family",
+    "Patriarch Kirill (Vladimir Gundyayev)",
+    "Gustavo Petro",
+    "Daniel Noboa",
+    "Charlene de Carvalho-Heineken & family",
+    "Gabriel Boric",
+    "Julia Koch & family",
+    "Ricardo Salinas Pliego & family",
+    "Dario Amodei",
+    "Alain Wertheimer",
+    "Oleg Deripaska",
+    "Pierre Omidyar",
+    "Gina Rinehart",
+    "Andrew Forrest & family",
+    "Hiroshi Mikitani",
+    "Onkar Kanwar",
+    "Isaias Afwerki",
+    "Anthony Wood",
+    "Patrick Drahi",
+    "Antonio Del Valle Ruiz & family",
+    "Susanne Klatten",
+    "Reed Hastings",
+    "Marijke Mars",
+    "Kim Kardashian",
+    "Gong Hongjia & family",
+    "Jayshree Ullal",
+    "Miuccia Prada",
+    "Antony Ressler",
+    "Andrei Guryev & family",
+    "Ronald Lauder",
+    "Howard Marks",
+    "Mochtar Riady & family",
+    "Micky Arison",
+    "Reinhold Wuerth & family",
+    "Wang Jianlin",
+    "Bassirou Diomaye Faye",
+    "William Ding",
+    "Aneel Bhusri",
+    "Nandan Nilekani",
+    "Mark Suzman",
+    "Fang Hongbo",
+    "Lim Kok Thay",
+    "Wang Xing",
+    "Alfredo Harp Helu & family",
+    "Adi Godrej",
+    "Liu Hanyuan",
+    "William Lauder",
+    "Nassef Sawiris",
+    "Steve Ballmer",
+    "Cyril Ramaphosa",
+    "Riley Bechtel & family",
+    "Brice Clotaire Oligui Nguema",
+    "Kais Saied",
+    "Yuri Milner",
+    "Karol Nawrocki",
+    "Prajogo Pangestu",
+    "Daniel Ortega",
+    "Thaksin Shinawatra",
+    "Andrej Babis",
+    "Lei Jun",
+    "Sheryl Sandberg",
+    "Faisal Bin Qassim Al Thani",
+    "Jeff T. Green",
+    "Charles Liang",
+    "Jiang Rensheng & family",
+    "Liu Yongxing",
+    "Hansjoerg Wyss",
+    "Aliko Dangote",
+    "Changpeng Zhao"
+  ],
+  "spontaneous_cap": 18
+}

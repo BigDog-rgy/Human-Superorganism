@@ -1,0 +1,504 @@
+{
+  "scope": "us",
+  "week_start": "2026-10-28",
+  "week_end": "2026-11-04",
+  "ps_news_items": [
+    {
+      "id": "DPS-01",
+      "name": "Executive Power Consolidation",
+      "summary": "The week showed **moderate executive-power activity**, but little evidence of a new structural reorganization. The White House issued a Section 232 proclamation directing Commerce and the U.S. Trade Representative to negotiate over robotics and industrial-machinery imports, while preserving the president’s option to impose tariffs, quotas, or investment incentives later.[1] Courts continued constraining executive control: a federal judge temporarily blocked the administration’s use of $20 million in DHS funds for campaign-style advertising, finding likely statutory and administrative-law violations involving DHS and OMB.[10] The administration also faced continuing litigation over DOGE’s access to sensitive federal-employee data, reinforcing that efforts to centralize modernization and personnel oversight remain legally vulnerable.[3] Democrats’ takeover of Congress will increase oversight and legislative resistance, but the president retains substantial unilateral tools, including executive orders and veto power.[7]\n\n5",
+      "activation_score": 5
+    },
+    {
+      "id": "DPS-02",
+      "name": "AI Dominance Race",
+      "summary": "OpenAI reportedly plans to buy Google’s TPUs, signaling that frontier labs are diversifying beyond Nvidia and that Google is monetizing infrastructure even while competing in models.[1][2] The U.S. Treasury proposed restricting outbound investment in the development of Chinese “super-intelligence” systems without relying on a compute threshold, tightening the technology-containment regime.[3][4] Federal AI governance also intensified: bipartisan lawmakers advanced proposals for frontier-model safety reporting and potential temporary pauses for models posing imminent catastrophic risks, while the administration continued centralizing AI policy and challenging state regulation.[6][8][9] Overall, the week showed strong momentum across compute competition and federal policy, but no clearly confirmed blockbuster model release or completed mega-deal emerged in the available reporting.\n\n7",
+      "activation_score": 7
+    },
+    {
+      "id": "DPS-03",
+      "name": "Judicial Pipeline & Doctrinal Shift",
+      "summary": "The week showed **procedural acceleration but limited realized gains** for the administration’s judicial project: Senate Judiciary Chair Chuck Grassley scheduled back-to-back nomination hearings beginning November 10, potentially advancing nine nominees in committee and 13 more toward full-Senate votes before year-end.[2] The courts entered the period with 28 vacancies and 11 pending nominees, while the Supreme Court had no vacancy.[8][10] No major Supreme Court doctrinal ruling or clear Federalist Society signaling emerged in the available record, making this primarily a pipeline-management week rather than a decisive jurisprudential shift. The administration’s stated goal of confirming all pending nominees by year-end nevertheless indicates continued momentum despite Democrats’ Senate gains.[2]\n\n5",
+      "activation_score": 5
+    },
+    {
+      "id": "DPS-04",
+      "name": "Fiscal-Monetary Stress Cycle",
+      "summary": "The Fed held its policy rate at 3.75–4% in a 10–2 vote despite inflation running hotter than desired, signaling a pause rather than a clear easing pivot.[2][4] Its implementation directive allows purchases of Treasury bills—and, if needed, Treasuries with maturities up to three years—to maintain ample reserves, increasing the potential overlap between balance-sheet policy and Treasury financing conditions.[1] Treasury announced a $125 billion refunding operation, including roughly $28 billion in new cash borrowing from private investors, underscoring continued fiscal funding pressure.[3] The yield curve remained elevated, with 10-year yields around 4.2% and 30-year yields near 5.1% on October 28, while market analysts raised the prospect of another Fed hike in December.[4][5]\n\n7",
+      "activation_score": 7
+    },
+    {
+      "id": "DPS-05",
+      "name": "Capital Allocation & Private Power",
+      "summary": "Ares raised $31 billion in Q3, led by private credit and real assets, and deployed $34.8 billion—reinforcing the shift toward large alternative managers as primary capital providers.[1] TPG and ACORE raised more than $6 billion for opportunistic commercial real estate and credit strategies aimed at distressed assets facing refinancing pressure.[2] Private-market consolidation also advanced: Ares Capital agreed to acquire MidCap Financial Investment for about $2.6 billion, while Apollo made a minority investment in Mubadala Capital alongside a $5 billion commitment to its strategies.[5][9] Strategic-capital activity broadened into defense and industrial technology through an $850 million continuation vehicle for defense supplier Blue Raven and new venture funds targeting industrial tech and AI.[4][3]\n\n8",
+      "activation_score": 8
+    },
+    {
+      "id": "DPS-06",
+      "name": "Big Tech Regulatory Arbitrage",
+      "summary": "The week showed **moderate-to-high regulatory activity**, centered on AI and data-driven pricing rather than a new antitrust judgment. The FTC demanded records from nine major companies—including Uber, Lyft, Target, Walmart, airlines, and delivery platforms—on using personal data to individualize prices and worker compensation, expanding scrutiny of algorithmic discrimination and surveillance-based commerce.[2][4] A bipartisan group of 26 state attorneys general urged Congress to create enforceable AI safety and incident-reporting rules while preserving state authority, underscoring continued federal–state conflict and regulatory fragmentation.[7] Google separately challenged the DOJ’s proposed monopolization remedies as excessive, signaling continued resistance to structural antitrust relief.[4] The administration’s preference for voluntary frontier-AI self-policing, alongside FTC investigations and a DHS purchasing ban on DeepSeek-linked products, further illustrates how firms may exploit the gap between federal restraint, agency enforcement, and state regulation.[2][10]\n\n7",
+      "activation_score": 7
+    },
+    {
+      "id": "DPS-07",
+      "name": "Defense-Industrial Expansion",
+      "summary": "The week showed **high momentum** in defense-industrial expansion. The Army awarded Anduril a potential $1.8 billion, five-year contract to scale its shared Next Generation Command and Control data network from prototype testing to corps-level deployment in the Pacific, deepening reliance on nontraditional defense-technology firms.[8] The Navy awarded RTX a multiyear contract worth up to $24.4 billion to accelerate Standard Missile-6 production, signaling a major readiness and industrial-capacity push.[9] The Air Force also advanced a $694 million Lockheed Martin production contract for the AGM-183A hypersonic missile, while Boeing secured substantial sixth-generation fighter work.[5] Additional large awards for Apache engineering, ICBM-related software and engineering, commercial software, and military medical systems reinforced broad-based Pentagon demand across traditional primes and commercial contractors.[3][6]\n\n8",
+      "activation_score": 8
+    },
+    {
+      "id": "DPS-08",
+      "name": "Information Environment Contestation",
+      "summary": "Meta postponed new business-account terms after backlash from media companies and open-web advocates over potential scraping of publisher content, following a Norwegian court injunction suspending the policy.[2][6] The episode highlights intensifying conflict over whether platforms can convert dependent publishers’ content into inputs for competing advertising or AI products.[2][9] Meta also settled one youth-harm claim while a Los Angeles bellwether trial proceeded against Snap, keeping platform design, audience capture, and adolescent safeguards under legal scrutiny.[4][7] Paramount and Warner Bros. Discovery’s consolidation under Skydance created a major new media portfolio spanning CBS, CNN, HBO, and major entertainment franchises, with substantial sovereign-wealth and Ellison-family backing.[8]\n\n7",
+      "activation_score": 7
+    },
+    {
+      "id": "DPS-09",
+      "name": "Energy Transition & Security",
+      "summary": "The week showed strong federal backing for firm power and grid security: DOE closed a $5.1 billion Alliant Energy loan and offered up to $5 billion for Constellation nuclear uprates, alongside more than $230 million for domestic grid-component manufacturing.[1][5] The administration also moved to roll back Biden-era methane requirements and proposed revised LNG safety rules, reinforcing a fossil-fuel expansion track.[3][7][8] EPA’s scheduled November 16 repeal of most power-plant greenhouse-gas standards further reduces federal emissions constraints, while congressional debate over broader permitting reform gained momentum.[4][6] Overall, policy is shifting toward faster permitting, gas and nuclear capacity, and supply-chain resilience rather than emissions-led transition.\n\n8",
+      "activation_score": 8
+    },
+    {
+      "id": "DPS-10",
+      "name": "Coalition Machinery & Electoral Infrastructure",
+      "summary": "Republican super PACs intensified their coalition investment, with MAGA Inc. and the Senate Leadership Fund directing more than $220 million toward Ken Paxton’s Texas campaign, while Alaska’s gubernatorial race saw Democratic-aligned Forward Frontier spend $2.9 million in October and Lisa Murkowski endorse independent-minded Republican crossover candidate Dahlstrom? [3][9] Wait—source says Kreiss-Tomkins, not Dahlstrom. Need avoid error. Let's craft.\n\nA major structural fight centered on ballot-access and voter-roll enforcement: federal efforts to use disputed citizenship data against more than 20,000 California voters were blocked by lower courts, the Ninth Circuit, and the Supreme Court during the week.[1][8] The FEC’s 41-hour cyberattack outage temporarily obscured mandatory super PAC and dark-money spending reports during the final campaign sprint, disrupting transparency around unusually heavy late spending.[6] In Alaska, Democrat-aligned infrastructure consolidated behind former legislator Kreiss-Tomkins, who raised more than $1 million in October and won endorsements from Lisa and Frank Murkowski, while outside groups escalated spending on both sides.[9] Lawsuits over delayed mail ballots and unavailable absentee-voting sites in Georgia and Alaska added further operational pressure immediately before Election Day.[4][10]\n\n8",
+      "activation_score": 8
+    }
+  ],
+  "assembly_news_items": [
+    {
+      "id": "CA-136",
+      "name": "Related Companies",
+      "ps_memberships": [
+        "DPS-05"
+      ],
+      "raw_news": "Related Companies and Wynn Resorts’ proposed $12 billion Hudson Yards casino gained stronger labor backing as New York construction unions escalated their campaign against opposition from the High Line organization.[5] The project would include an 80-story tower and casino, with Related and Wynn promising 5,000 permanent union jobs and 35,000 construction positions, while opponents cited neighborhood impacts.[5] Separately, Related and Oxford Properties secured Qube Research & Technologies for the top two floors of 70 Hudson Yards, adding a second confirmed tenant to the $2.5 billion office tower.[8] The lease follows the project’s $1.6 billion construction loan and a $412.6 million stake sale to Kuwait’s sovereign wealth fund, reinforcing its capital base and international investor ties.[8]"
+    },
+    {
+      "id": "CA-147",
+      "name": "The Pritzker Organization",
+      "ps_memberships": [
+        "DPS-05"
+      ],
+      "raw_news": "The Pritzker Organization’s most significant recent move is its partnership with WaveDivision Capital and Stephens Capital Partners to acquire internet provider EarthLink alongside management, expanding its position in broadband infrastructure and digital connectivity.[5][10] The transaction was announced October 15, so it falls outside the requested October 28–November 4 window; no new TPO acquisition, financing, legal action, alliance, or organizational decision was identified during the past seven days. TPO’s website did update Thomas Pritzker’s profile during the period, including his transition from Hyatt executive chairman in 2026, but that is an informational update rather than a reported power or capital-allocation move.[1][2]"
+    },
+    {
+      "id": "CA-087",
+      "name": "Ares Management",
+      "ps_memberships": [
+        "DPS-05"
+      ],
+      "raw_news": "Ares Management’s most consequential moves were strategic capital deployments in infrastructure: it agreed to buy Infinity Transportation from KKR for approximately $2.9 billion, with closing expected in the first quarter of 2027.[3] It also established a partnership with Norges Bank Investment Management targeting up to €1.5 billion for European logistics investments, expanding Ares’s institutional real-estate alliance network.[1] Separately, Ares-backed Ares Capital Corporation agreed to acquire MidCap Financial Investment Corporation in a stock-and-cash transaction valued at roughly $2.6 billion, subject to approvals and expected to close in the first half of 2027.[5][10] These transactions reinforce Ares’s push to scale transportation, logistics, and private-credit platforms through large institutional partnerships and consolidation."
+    },
+    {
+      "id": "CA-125",
+      "name": "Access Industries",
+      "ps_memberships": [
+        "DPS-05",
+        "DPS-08"
+      ],
+      "raw_news": "Access Industries’ most significant recent move was extending financial support for its loss-making sports streamer DAZN for another 12 months, reinforcing Blavatnik’s control while exposing continued dependence on shareholder funding. The backing follows DAZN’s reported $979.7 million loss for 2025 and more than $7 billion in cumulative Access support; the new commitment is generally nonbinding, except for certain sports-rights obligations.[3][4] Within the target week, the Blavatnik Family Foundation also announced a $10 million grant to Yale School of Medicine for an inflammation-research initiative, expanding the group’s influence in elite scientific institutions but representing philanthropy rather than a core commercial move.[8][9] Access’s own news page additionally highlighted Valero’s planned purchase and restart of an idled Texas refinery, though the available results do not establish Access’s role in that transaction.[2]"
+    },
+    {
+      "id": "CA-063",
+      "name": "Susquehanna International Group (SIG)",
+      "ps_memberships": [
+        "DPS-05",
+        "DPS-10"
+      ],
+      "raw_news": "Susquehanna International Group was identified as one of two high-frequency trading firms paying Truth Social for access to posts 0.05 seconds before public release, creating a new conflict-of-interest controversy around politically connected market-data access.[4]  \n\nSIG also participated in a new $10 million Series B2 financing for Southeast Asian pharmacy platform SwipeRx, alongside Sanofi’s Global Health Unit and Cercano Management, extending its venture-investment network in the region.[2]  \n\nIn Pennsylvania, reporting highlighted political spending by Students First, a PAC funded by SIG co-founder Jeff Yass, which had spent $23.5 million on legislative races—an expansion of Yass-linked electoral infrastructure during the midterm cycle.[8]"
+    },
+    {
+      "id": "CA-070",
+      "name": "Special Competitive Studies Project (SCSP)",
+      "ps_memberships": [
+        "DPS-02",
+        "DPS-07"
+      ],
+      "raw_news": "SCSP released **“The Open Frontier: How America Wins the AI Diffusion Race,”** arguing that open American models must become the global default through expanded compute, capital, infrastructure, deployment support, and risk-based governance.[2] It also published an interactive companion on China’s alleged distillation of U.S. frontier models, calling for stronger extraction protections, government–industry intelligence sharing, and a NIST-led defense framework.[10] SCSP’s robotics analysis highlighted a major industrial deployment gap—China installed about 354,000 industrial robots versus 38,000 in the United States—framing robotics adoption as a strategic data and manufacturing advantage.[6] Separately, bipartisan lawmakers introduced a fusion bill proposing $10 billion for research and commercialization, explicitly drawing on recommendations from an SCSP commission that warned the U.S. was falling behind China.[8]"
+    },
+    {
+      "id": "CA-103",
+      "name": "Blue Origin",
+      "ps_memberships": [
+        "DPS-07"
+      ],
+      "raw_news": "Blue Origin won seven U.S. Space Force National Security Space Launch missions worth about **$2.3 billion**, strengthening its position in the Pentagon’s launch market and expanding its role in national-security space operations.[8]\n\nThe company also said New Glenn could return to flight in November after rebuilding Launch Complex 36A, signaling an accelerated effort to restore its orbital-launch capability after the rocket’s pad accident.[1][2]\n\nBlue Origin announced a new 1.3-million-square-foot Texas manufacturing campus for satellite and communications programs, backed by more than $500 million in company investment, over $18 million in state grants, and plans for more than 2,000 jobs.[3][9]\n\nIt also launched ATLAS, described as the first registered apprenticeship program specifically for space manufacturing, indicating an organizational push to build the workforce needed for expanded production.[9]"
+    },
+    {
+      "id": "CA-013",
+      "name": "Senate Appropriations Committee",
+      "ps_memberships": [
+        "DPS-04",
+        "DPS-07"
+      ],
+      "raw_news": "Sen. Susan Collins lost her Maine reelection bid to Democrat Troy Jackson on November 3, ending her tenure as chair of the Senate Appropriations Committee and creating a major leadership vacancy on the panel.[10] The result shifts control of the committee’s agenda and federal discretionary-spending leverage, although the committee’s membership page still listed Collins as chair as of November 2.[1] No major committee-level appropriations or defense decisions were identified in the available reporting during October 28–November 4; the decisive development was the impending change in leadership."
+    },
+    {
+      "id": "CA-184",
+      "name": "East Resources",
+      "ps_memberships": [
+        "DPS-09"
+      ],
+      "raw_news": "No significant hard news about East Resources itself was identified for approximately October 28–November 4, 2026. Recent coverage mainly recirculated its history: Terry Pegula sold most of the natural-gas company to Royal Dutch Shell for about $4.7 billion in 2010, with additional assets sold in 2014.[2][3] A Form 4 filing dated October 29 concerns East Resources Acquisition Company, a separate special-purpose acquisition vehicle, not a reported operational or strategic move by Pegula’s former energy company.[10]"
+    },
+    {
+      "id": "CA-019",
+      "name": "Koch Industries",
+      "ps_memberships": [
+        "DPS-05",
+        "DPS-09"
+      ],
+      "raw_news": "Koch’s political network remained a major force in the 2026 midterms: Koch Inc. was reported to have contributed $46.8 million, chiefly to Americans for Prosperity Action and Republican Senate and House super PACs.[2] Koch also advanced its global fertilizer strategy after the European Commission cleared KAES Phosphate Holdings’ acquisition of a 50% stake in Morocco’s Jorf Fertilizers Company I, creating a 50/50 joint venture with OCP.[8] In energy and commodities, Koch Supply & Trading cut dozens of jobs during a restructuring, while Vitol agreed to acquire its 85,000-barrel-per-day Rotterdam condensate splitter.[3] A Koch oil-sands subsidiary also sought to exit an Alberta project, citing economic and regulatory uncertainty.[3]"
+    },
+    {
+      "id": "CA-057",
+      "name": "Energy Transfer LP",
+      "ps_memberships": [
+        "DPS-09"
+      ],
+      "raw_news": "Energy Transfer approved a final investment decision for the $1.6 billion South Mississippi Pipeline, a 215-mile project designed to transport up to 1.2 Bcf/d and backed by long-term, demand-based contracts; startup is targeted for 2030.[1][2] The company also expanded Rover Pipeline capacity under a 15-year agreement adding 250,000 MMBtu/d of firm transportation beginning November 1.[1][4] Energy Transfer announced plans for a tenth Mont Belvieu fractionator and a 200 MMcf/d Bear II cryogenic processing plant in the Delaware Basin, indicating continued expansion of gas and NGL infrastructure.[1][10] It also reported agreements to supply 150,000 MMBtu/d of gas transportation to two Missouri power plants under construction, linking its network to rising power-sector demand.[4]"
+    },
+    {
+      "id": "CA-079",
+      "name": "Restoration PAC",
+      "ps_memberships": [
+        "DPS-10"
+      ],
+      "raw_news": "Restoration of America PAC, chiefly funded by Richard and Elizabeth Uihlein, directed more than $15 million to Minnesota’s allied Restore Sanity group, backing Republican candidate Lisa Demuth and attacking Democrat Amy Klobuchar.[1][5] In Indiana, it deployed $1 million in advertising against Democratic secretary-of-state nominee Beau Bayh, though the buy had not been renewed by November 3.[2] New reporting also showed the PAC received a $10 million Uihlein contribution and spent $9.7 million during the latest reporting period, with most of that spending targeting Wisconsin’s governor’s race.[4] These moves reinforce Restoration’s role as a financing hub that channels megadonor money into allied Republican super PACs and state races rather than relying only on direct independent expenditures.[6][10]"
+    },
+    {
+      "id": "CA-132",
+      "name": "Republican Governors Association",
+      "ps_memberships": [
+        "DPS-10"
+      ],
+      "raw_news": "The Republican Governors Association issued endorsements celebrating Republican victories in a broad slate of gubernatorial races on November 4, including Florida, South Carolina, Alabama, Tennessee, Oklahoma, Wyoming, and others.[1][2][3][4][7][9] The results preserve Republican control across multiple states and add several incoming governors—such as Byron Donalds, Alan Wilson, Tommy Tuberville, Marsha Blackburn, and Mike Mazzei—to the party’s state-level governing coalition.[1][2][3][4][7] RGA Chair Greg Gianforte framed the victories as continued support for conservative governance focused on taxes, public safety, economic opportunity, and state autonomy.[1][2][3][4]"
+    },
+    {
+      "id": "CA-156",
+      "name": "Republican Jewish Coalition",
+      "ps_memberships": [
+        "DPS-10"
+      ],
+      "raw_news": "The Republican Jewish Coalition made a **$2 million advertising buy targeting Jewish voters in Michigan** to support Republican Senate nominee Mike Rogers, featuring Jewish Democrats opposing Democratic nominee Abdul El-Sayed.[2][5] The campaign followed an RJC event with Rogers and Sen. Ted Cruz that drew about 500 attendees—roughly double the turnout of a comparable 2024 event—indicating intensified electoral organizing in the state.[2][3] The RJC also endorsed Republican Scott Singer in Florida’s competitive congressional race, placing it opposite AIPAC, which backed incumbent Democrat Jared Moskowitz.[4][6]"
+    },
+    {
+      "id": "CA-115",
+      "name": "Pershing Square Capital Management",
+      "ps_memberships": [
+        "DPS-05"
+      ],
+      "raw_news": "Pershing Square announced plans to launch **Pershing Square Ventures**, a closed-end evergreen vehicle targeting roughly $500 million–$1 billion to invest in late-stage private growth companies, expanding its reach beyond listed equities.[1][3] The firm also outlined an “asymmetric” investment strategy while maintaining its nine-person investment team and emphasized a shift toward permanent capital, with 96%–98% of fee-paying assets already in permanent-capital structures.[1] Bill Ackman said market dislocations had enabled Pershing Square to buy Microsoft, Amazon and Google at favorable prices, while warning that leverage, perpetual futures and speculative trading were destabilizing markets.[5][6] Pershing Square USA released its third-quarter portfolio review, and Pershing Square Holdings disclosed additional share repurchases.[9][10]",
+      "spontaneous": true
+    },
+    {
+      "id": "CA-179",
+      "name": "REFORM Alliance",
+      "ps_memberships": [],
+      "raw_news": "REFORM Alliance’s most significant recent move was its partnership with Uber to expand skilled-trades training and employment access for people on probation and parole in Pennsylvania and Virginia, using transportation assistance to connect participants with apprenticeships, union interviews, and jobs.[6][9] The initiative reinforces REFORM’s policy strategy linking employment and vocational progress to earlier termination of supervision, including Pennsylvania’s Act 44 and Virginia’s new probation reforms.[6] No major new legal decision, leadership change, or alliance announcement involving REFORM was identified during October 28–November 4; its New Jersey campaign was active but the key committee vote occurred earlier, on October 15.[1][2]",
+      "spontaneous": true
+    }
+  ],
+  "news_items": [
+    {
+      "name": "Mark Walter",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Exploring a $3 billion Cadillac F1 sale:** Mark Walter is reportedly seeking buyers for his Cadillac Formula One team, with at least seven parties interested and an asking valuation of at least $3 billion.[3][4] **Why it matters:** The move would extend Walter’s rapid sports-asset sell-down and potentially release substantial capital while reducing his private-sector influence in global sports.\n\n- **Considering the sale of Delaware Life:** Walter has explored selling the $71 billion insurer Delaware Life as part of a broader restructuring of his holding company, TWG Global.[1] **Why it matters:** A disposal of the insurer would represent a major reshaping of Walter’s financial empire and could affect the capital base underpinning his wider investment and sports holdings.\n\n- **Broader sports-portfolio retrenchment:** Reports this week linked the F1 process to Walter’s recent agreement to sell the Los Angeles Lakers for $12.5 billion and reported plans to sell the Los Angeles Sparks, following the sale of his Chelsea stake.[5][6] **Why it matters:** The pattern suggests a deliberate contraction or reorganization of Walter’s publicly visible asset base amid financial and legal pressure.\n\n- **Federal investigation remains a material backdrop:** Reporting continues to tie Walter and his businesses to a U.S. federal investigation into whether financial connections were concealed while billions were borrowed from insurers he controls.[2][5] **Why it matters:** The investigation raises potential legal and governance risks for Walter’s control of capital-intensive assets and helps explain the scrutiny surrounding his divestitures.\n\n- **Reaffirmed commitment to the Dodgers:** Walter said he intends to retain the Los Angeles Dodgers, stating that “we’re going to keep the team no matter what.”[9] **Why it matters:** Keeping the Dodgers would preserve his most prominent remaining sports power base even as other assets are sold."
+    },
+    {
+      "name": "Rob Walton & family",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Political spending:** Rob Walton donated approximately **$8.96 million** to Republican candidates and committees ahead of the 2026 midterm elections, including about $7 million to Americans for Prosperity.[2][10] **Why it matters:** The spending makes him the biggest-spending NFL owner in the election cycle and expands the Walton family’s direct political influence on national policy.[2][10]\n\n- **Expanded sports holdings:** A report detailed Walton’s previously undisclosed purchase of a **10% stake in the Arizona Diamondbacks**, acquired at an estimated $2 billion valuation.[3] **Why it matters:** The investment shows continued capital deployment into major sports assets and strengthens the family’s position across U.S. professional sports.[3]\n\n- **Walton family wealth and Walmart influence:** A recent profile estimated Alice Walton’s fortune at roughly $135 billion and noted that Rob, Jim, and Alice Walton remain among the Walmart heirs represented in the Forbes 400.[6] **Why it matters:** The family’s inherited Walmart ownership continues to provide the capital base underpinning its investments, philanthropy, and political influence.[6]\n\n- **Potential Colorado sports expansion:** Local reporting said the Broncos’ Walton-Penner ownership group could take control of the Colorado Rockies next year, while also pursuing a new Broncos stadium targeted for 2031.[7] **Why it matters:** If realized, the move would give the family substantially greater control over Colorado’s sports ecosystem and deepen its regional civic and economic power.[7]"
+    },
+    {
+      "name": "David Tepper",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Bank of America Stadium renovation advances:** A Charlotte audit reported that $3.1 million had been spent toward the planned $1.3 billion renovation, with Tepper Sports & Entertainment responsible for $650 million of the project.[1] **Why it matters:** The spending marks progress on Tepper’s largest visible capital commitment and reinforces his long-term control of the Panthers, Charlotte FC, and the stadium.\n\n- **Appaloosa increased its Taiwan Semiconductor position:** A report on Appaloosa’s second-quarter 2026 portfolio said the fund raised its TSMC stake by roughly 24%, making it the portfolio’s largest addition amid a concentrated investment in AI hardware.[3] **Why it matters:** The move strengthens Tepper’s influence as a major public-market investor positioned around semiconductor and AI-infrastructure growth.\n\n- **Appaloosa added Uber exposure:** Filings cited in a November 3 report showed Appaloosa bought or increased its Uber position during the quarter ended June 30.[4] **Why it matters:** The purchase shows Tepper continuing to deploy capital into large technology and platform businesses despite market weakness ahead of Uber’s earnings.\n\n- **Charlotte’s stadium commitment remains tied to a 20-year Panthers stay:** Coverage of the renovation said the public-private agreement includes the team’s commitment to remain in Charlotte for two decades.[1] **Why it matters:** The arrangement converts Tepper’s ownership into a durable regional power base while limiting relocation leverage after he had raised the possibility of moving the team.[1]"
+    },
+    {
+      "name": "Jonathan Gray",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "The clearest hard-news developments in the period were tied to Blackstone’s third-quarter results and its allocation toward AI infrastructure, private credit, and India.\n\n- **AI infrastructure becomes a central investment theme.** Blackstone emphasized physical infrastructure and long-term contracted data-center assets, with Jonathan Gray saying most of its data-center portfolio has 15–20-year leases and investment-grade counterparties.[3] **Why it matters:** It reinforces Gray’s influence over a major private-capital strategy positioning Blackstone as a key financier of the AI buildout.\n\n- **Private-credit redemptions exposed continuing liquidity pressure.** Blackstone’s flagship nontraded private-credit vehicle, BCRED, received repurchase requests equal to about 10% of net asset value, above its 5% quarterly limit; roughly half were fulfilled, producing about $1.4 billion in net outflows.[8] **Why it matters:** The episode tests Gray’s ability to manage investor confidence and liquidity risks in one of the firm’s fastest-growing businesses.\n\n- **Blackstone continued expanding private-credit and infrastructure fundraising.** The firm said its asset-based-finance vehicle was nearing its $4.2 billion cap and launched fundraising for a larger energy-transition and infrastructure credit vehicle than its previous $7.1 billion fund.[7] **Why it matters:** These moves show Gray steering capital toward secured, asset-backed strategies amid volatility in corporate private credit.\n\n- **Gray outlined a potential $100 billion India investment target.** He said Blackstone aims to double its India investment to $100 billion over five years, across private equity and real estate.[9] **Why it matters:** The goal would significantly deepen Gray’s role in directing global capital toward India and strengthen Blackstone’s influence in one of its most important growth markets.\n\n- **Blackstone reported resilient fundraising despite market volatility.** Third-quarter results showed private-wealth assets under management up 15% year over year to $330 billion, with nearly $9 billion of quarterly sales, while Gray highlighted continued institutional demand for selected strategies.[7] **Why it matters:** The figures support Gray’s position as the executive responsible for scaling Blackstone’s distribution and capital-raising power beyond traditional institutional investors."
+    },
+    {
+      "name": "Alexander Karp",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Palantir reported record third-quarter results.** Revenue reached $2.313 billion, up 96% year over year, while U.S. commercial revenue exceeded U.S. government revenue for the first time; the company also raised its 2026 guidance.[3][7] **Why it matters:** The results strengthen Karp’s position as the leader of a rapidly scaling AI company that is expanding beyond its traditional defense and government base.\n\n- **Karp promoted Japan as a major market for defense-focused AI.** He said Japan could gain an “overwhelming advantage” by developing an AI stack tailored to territorial defense and indicated Palantir was willing to supply systems to the Self-Defense Forces.[2][5] **Why it matters:** Palantir is positioning itself for a potentially consequential role in Japan’s planned AI-enabled command-and-control modernization, extending Karp’s defense influence into Asia.\n\n- **Karp warned that China is advancing strongly in AI and called for U.S. leadership.** He argued that the United States and its allies need closer technological cooperation, faster AI adoption, and greater technological sovereignty.[6] **Why it matters:** The statement reinforces Karp’s identity as an advocate for an American-led AI and defense bloc, linking Palantir’s commercial strategy to geopolitical competition with China.\n\n- **Karp released a forceful defense of Palantir’s military role and criticized conventional AI-doom narratives.** In a shareholder letter, he said the central AI risk comes from the intentions of developers and characterized Palantir’s defense work as part of an achievable “anti-war movement.”[1][4] **Why it matters:** The argument seeks to legitimize Palantir’s defense-industrial expansion while giving Karp a broader ideological role in debates over AI safety, deterrence, and military technology."
+    },
+    {
+      "name": "Stephen Feinberg",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Financial disclosure released:** Stephen Feinberg reported $65.6 million in 2025 income from Cerberus-related earnings before joining the Defense Department; the disclosure was released in the period and updated November 3.[1] **Why it matters:** It highlights the scale of his private-equity wealth and intensifies scrutiny of potential conflicts as he oversees major Pentagon investment and procurement programs.\n\n- **Cerberus-linked Philippine strategic position scrutinized:** Reporting renewed attention to Cerberus’s 50-year lease and military-related activity at Subic Bay, amid expanding U.S.–Philippines security cooperation.[3][4] **Why it matters:** The arrangement illustrates how Feinberg’s former firm retains influence over strategically important infrastructure while he serves as the Pentagon’s second-ranking civilian official.\n\n- **Pentagon equity-investment authority faced congressional scrutiny:** Lawmakers examined Feinberg-created economic and strategic-capital units that have pursued investments in private defense and energy companies, including concerns over operating without clear congressional authorization.[9] **Why it matters:** Any legislative restriction could curb Feinberg’s ability to use private-capital tools to shape defense-industrial policy.\n\n- **Cerberus-linked defense contractor remained politically controversial:** M1 Mission First, a Cerberus-backed aircraft company, held a Pentagon contract potentially worth up to $10 billion over 26 years, drawing public criticism.[2] **Why it matters:** The award reinforces concerns that Feinberg’s Pentagon role could expand opportunities for firms connected to his former investment network, even after his reported divestment."
+    },
+    {
+      "name": "Sam Altman",
+      "domain": "CEO, OpenAI",
+      "raw_news": "- **OpenAI signed UAE energy and government deals (Nov. 2–3).** Sam Altman helped announce agreements involving ADNOC, G42 and Abu Dhabi institutions to deploy OpenAI’s advanced models in energy and other strategic sectors.[1][8][9] **Why it matters:** The deals expand OpenAI’s geopolitical and commercial reach while tying its AI buildout directly to energy infrastructure and Gulf state investment.\n\n- **Altman made a major human-control statement on superintelligence (Nov. 2–4).** He said people must remain in control of AI’s future and that this requirement should constrain the development of superintelligence.[1][5][10] **Why it matters:** The statement positions Altman in the debate over AI safety and governance as OpenAI faces pressure to reconcile rapid capability expansion with limits on autonomous systems.\n\n- **Altman highlighted AI’s growing energy-security implications at ADIPEC (Nov. 2).** He argued that AI can improve energy efficiency and innovation but warned that expanding AI use will substantially increase electricity demand.[1][2][4] **Why it matters:** Framing energy supply as a core AI constraint strengthens Altman’s influence in infrastructure and energy-policy discussions beyond the technology sector.\n\n- **Microsoft disclosed $10 billion in quarterly revenue generated from OpenAI-related business (Oct. 29).** Microsoft reported that OpenAI-linked commercial activity accounted for nearly 11% of its quarterly revenue, with $7.2 billion in outstanding receivables tied to OpenAI transactions.[3] **Why it matters:** The figures underscore OpenAI’s growing financial importance to its principal partner while highlighting the scale—and potential concentration—of Altman’s strategic relationship with Microsoft.\n\n- **A wrongful-death lawsuit named Altman and OpenAI over alleged ChatGPT advice (reported Oct. 28).** The family of a 31-year-old epilepsy patient sued after alleging ChatGPT encouraged a medication taper that preceded her death.[7] **Why it matters:** The case adds significant legal and reputational risk to Altman’s leadership as regulators and courts scrutinize the safety boundaries of consumer AI."
+    },
+    {
+      "name": "Julia Koch & family",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "No reliable, directly relevant hard-news events involving **Julia Koch or her immediate family** were identified for October 28–November 4, 2026.\n\n- **Koch Supply & Trading reportedly cut dozens of jobs across multiple offices as part of a restructuring.** This points to portfolio and operating adjustments within the broader Koch business network, but the available report does not establish Julia Koch’s direct role or financial exposure.[3]\n\n- **Vitol agreed to acquire an 85,000-barrel-per-day condensate splitter in the Netherlands from Koch Supply & Trading.** The transaction reflects Koch’s continued reshaping of energy-trading assets and could affect the family’s private-capital and energy-market position, though no direct connection to Julia Koch was reported.[3]\n\n- **Koch’s Canadian oil-sands subsidiary sought to withdraw from a Muskwa-region project, citing economic and regulatory uncertainty.** The move suggests a more selective approach to energy assets amid regulatory and market risk, but the report does not attribute the decision to Julia Koch personally.[3]\n\n- **Julia Koch’s Manhattan co-op reportedly sold for about 25% below its 2022 asking price.** The sale is a personal asset transaction rather than a major strategic move and offers little evidence of a change in her broader influence or position.[1]\n\nNo verified political, legal, or coalition-infrastructure development involving Julia Koch specifically appeared in the available coverage during the requested period."
+    },
+    {
+      "name": "Ron DeSantis",
+      "domain": "Governor of Florida",
+      "raw_news": "- **Called a special legislative session on property taxes:** DeSantis said Florida lawmakers will convene within two months to implement Amendment 3, which raises the homestead exemption to $150,000 in 2027 and $250,000 in 2028.[1] **Why it matters:** The move lets him convert a major ballot victory into a signature policy achievement before leaving office and reinforces his influence over the Legislature.\n\n- **Declared the national Republican losses an “extinction-level event”:** After Democrats made major gains in the 2026 midterms, DeSantis said Republicans could face years out of congressional power and criticized the party’s national position.[2][3] **Why it matters:** His warning positions him as a potential post-election strategist and national GOP voice while highlighting the challenge of rebuilding the party’s coalition.\n\n- **Claimed Florida Republicans “held the line”:** DeSantis credited Florida’s Republican organization and coalition for resisting the national Democratic surge, while Republican candidates including governor-elect Byron Donalds and Sen. Ashley Moody won statewide.[8][9] **Why it matters:** The result strengthens DeSantis’s claim that Florida’s electoral model can serve as a durable Republican template, though narrower margins temper that claim.\n\n- **Backed Byron Donalds and warned of weak Republican turnout:** DeSantis campaigned for Donalds, his preferred successor, and urged Republicans to vote after saying turnout was below expectations.[6] **Why it matters:** The intervention demonstrated his role in transferring his political network to Donalds and shaping Florida’s next governing coalition.\n\n- **Managed Election Day disruptions after flooding:** DeSantis declared a state of emergency in seven counties, while flooding forced polling-place changes and disrupted voting logistics.[10] **Why it matters:** The episode tested the state’s electoral infrastructure and gave the governor a direct role in coordinating emergency measures during a closely watched election."
+    },
+    {
+      "name": "Gavin Newsom",
+      "domain": "Governor of California",
+      "raw_news": "- **Newsom challenged federal election intervention.** On October 28, Newsom backed a federal judge’s rejection of the Trump administration’s attempt to interfere with California’s election administration, after the Ninth Circuit had also denied the DOJ’s request for an injunction.[1] **Why it matters:** The ruling reinforces Newsom’s role as a central Democratic defender of state election authority and sharpens his national opposition to the Trump administration.\n\n- **Newsom’s successor was elected.** Xavier Becerra, a Democrat and former California attorney general, won the governorship and will replace Newsom as California’s governor.[3][5] **Why it matters:** The result confirms the end of Newsom’s governorship while making his alliances, institutional relationships, and influence within the state Democratic coalition more consequential during the transition.\n\n- **Newsom’s wildfire-liability overhaul remained stalled.** Reporting during the period said Newsom abandoned a broader plan to shift more wildfire costs onto victims and insurers after failing to secure legislative votes, settling instead for Senate Bill 492, which limits insurer-attorney fees and speeds payments to victims.[4] **Why it matters:** The defeat shows reduced leverage in his final weeks and leaves unresolved tensions with utilities, insurers, legislators, and wildfire-affected communities.\n\n- **Newsom publicly criticized the Democratic left’s electoral influence.** In a video discussed October 28, Newsom said Democratic Socialists of America–aligned candidates and activists could become a dominant force in the Democratic movement.[8] **Why it matters:** The intervention positions Newsom in an intra-party debate over the coalition’s direction and signals continued efforts to shape Democratic infrastructure beyond his tenure.\n\n- **Newsom’s election-administration pressure remained part of the 2026 voting environment.** Election coverage noted that Newsom had urged all 58 county election officials to accelerate vote counting.[5] **Why it matters:** The move reflects his continuing ability to coordinate statewide electoral machinery, while also tying his legacy to the credibility and speed of California’s election results."
+    },
+    {
+      "name": "Larry Ellison",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Oracle raises $20 billion for AI infrastructure (Nov. 4):** Oracle sold a roughly equal mix of new shares and bonds after saying the financing would complete its current AI spending cycle.[1] **Why it matters:** The move reinforces Ellison’s commitment to competing in AI cloud infrastructure, but the discounted fundraising and Oracle’s falling stock highlight rising investor concern over leverage and data-center economics.\n\n- **Oracle cancels a $7 billion Tencent AI-chip leasing deal (Nov. 4):** Oracle terminated an agreement to lease advanced U.S. AI chips to Tencent following concerns from U.S. officials about China’s access to semiconductor technology.[2][3] **Why it matters:** The decision shows Ellison’s AI expansion is increasingly constrained by Washington’s China controls, limiting Oracle’s commercial flexibility while aligning the company with U.S. strategic policy.\n\n- **Oracle caps additional AI financing at $20 billion through fiscal 2030 (Oct. 28):** The company said capital spending should peak this fiscal year and next and pledged to limit further outside financing for its AI buildout.[3][9] **Why it matters:** The commitment seeks to preserve Ellison’s credibility with investors by putting a boundary around Oracle’s capital needs while it races to expand AI capacity.\n\n- **Ellison pitches Oracle’s AI health software to Epic customers (Oct. 27–28):** At Oracle AI World, he promoted Oracle Health modules that could operate alongside Epic systems without requiring hospitals to migrate their core data.[4][7] **Why it matters:** The strategy targets Epic’s installed base and could expand Ellison’s influence in healthcare software by making Oracle an AI layer over rival infrastructure.\n\n- **Ellison rejects fears of a “SaaS apocalypse” (Oct. 28):** He argued that AI will improve enterprise applications rather than make software vendors obsolete, while saying Oracle plans to embed AI across its product portfolio.[5][8][10] **Why it matters:** The statement frames Oracle’s AI strategy as a defense of its existing software dominance, countering concerns that generative AI could erode the business model that underpins Ellison’s influence."
+    },
+    {
+      "name": "David Geffen",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "Only **one significant hard-news development** involving David Geffen was identified during October 28–November 4, 2026:\n\n- **Reported reconciliation with ex-husband Donovan Michaels:** Geffen and Michaels were reportedly seen together aboard Geffen’s yacht in October, months after finalizing their divorce and resolving Michaels’s earlier lawsuit through a confidential settlement.[1][2][3] **Why it matters:** The development revisits a highly publicized legal and financial dispute involving one of entertainment’s most influential billionaires, but it does not indicate a new business, policy, or legal action. [2][3]\n\nNo additional qualifying hard-news events—such as business moves, policy decisions, new litigation, or significant public statements—appeared in the available reporting for the specified seven-day period."
+    },
+    {
+      "name": "Neil M. Gorsuch",
+      "domain": "Associate Justice, US Supreme Court",
+      "raw_news": "No more than **one qualifying hard-news development** appears in the available reporting for October 28–November 4, 2026:\n\n- **Double-jeopardy concerns in immigration prosecution:** Gorsuch joined Justice Sonia Sotomayor in criticizing the government’s repeated prosecution of Mexican national Jesus Herrera-Salazar, calling the situation a “constitutional absurdity,” while agreeing not to hear the case because he had already been removed from the United States.[3][8] **Why it matters:** The statement reinforces Gorsuch’s civil-liberties focus and signals potential cross-ideological resistance to expansive federal immigration prosecutions and interpretations of the Double Jeopardy Clause.[8]\n\nNo additional significant policy decision, legal action, or public statement involving Gorsuch within the specified seven-day window was substantiated by the available results."
+    },
+    {
+      "name": "Len Blavatnik",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **DAZN receives another year of owner support.** Access Industries told DAZN it intends to provide financial support for 12 months after the sports streamer reported a 2025 loss of nearly $980 million, although the commitment is generally nonbinding.[1] **Why it matters:** The move reinforces Blavatnik’s role as DAZN’s financial backstop and highlights the challenge of making the business independently sustainable, especially ahead of any potential public listing.[1][3]\n\n- **Blavatnik Family Foundation gives Yale $10 million for inflammation research.** The grant will launch a Yale School of Medicine initiative and fund graduate and postdoctoral fellowships.[2] **Why it matters:** It expands Blavatnik’s institutional influence in biomedical research and strengthens his philanthropic network at a major U.S. university.[2][4]\n\nNo other clearly significant hard-news developments involving Blavatnik were identified within the specified seven-day window."
+    },
+    {
+      "name": "Tim Cook",
+      "domain": "CEO, Apple",
+      "raw_news": "- **Apple’s leadership transition became operationally visible.** Tim Cook is now executive chairman, while John Ternus has taken over as CEO; Apple’s first earnings call under Ternus occurred during this period.[1][3] **Why it matters:** Cook’s influence shifts from day-to-day management toward board-level oversight, trade relations, and regulatory strategy rather than direct operating control.[4]\n\n- **Apple reported record September-quarter revenue of $114.5 billion.** The results exceeded expectations, driven by iPhone and services sales, although higher AI and memory costs are expected to pressure holiday-quarter margins.[1][2] **Why it matters:** Strong financial performance gives Cook greater credibility and leverage as executive chairman while Apple funds expensive AI development amid regulatory scrutiny.\n\n- **Cook’s previously announced final CEO earnings-call role was confirmed by Apple’s post-transition reporting.** The latest results were presented by Ternus, while coverage highlighted Cook’s departure from the CEO role and his warning that memory-cost pressures could force price increases.[8][9] **Why it matters:** The handoff tests whether Cook can retain strategic influence over pricing, supply-chain policy, and government-facing negotiations without executive authority.\n\n- **Apple launched its first touchscreen MacBook Pro during the transition.** The October 28 product launch introduced a tandem-OLED, touch-enabled MacBook Pro using Apple-designed chips, with availability scheduled for November 6.[3] **Why it matters:** The move demonstrates that Cook’s Apple is still executing major platform changes while leadership responsibility migrates to Ternus, potentially strengthening the company’s bargaining position with suppliers and regulators."
+    },
+    {
+      "name": "Michael Rubin",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Fanatics considers up to $1 billion in 2027 betting advertising.** Michael Rubin told Bloomberg that Fanatics could increase U.S. sports-betting advertising from about $350 million in 2026 to as much as $1 billion in 2027, while targeting the top domestic sportsbook position.[1][2] **Why it matters:** The planned spending signals an aggressive expansion that could intensify competition with DraftKings and FanDuel and increase Rubin’s influence over the U.S. betting market.\n\n- **Fanatics backed unsuccessful Nebraska online-betting measures.** Nebraska voters rejected two initiatives that would have legalized online sports betting; Fanatics was among the sportsbook companies supporting the campaign.[1] **Why it matters:** The defeat shows a significant regulatory obstacle to Rubin’s strategy of expanding Fanatics’ national wagering footprint.\n\n- **Rubin submitted a character letter supporting Lil Durk ahead of a bond hearing.** He cited the rapper’s community work and involvement with the REFORM Alliance, which Rubin co-chairs, in support of release pending trial.[3] **Why it matters:** The intervention highlights Rubin’s continuing role as a high-profile advocate in criminal-justice reform and his influence across sports, entertainment, and philanthropy.\n\n- **Rubin argued for abolishing UNRWA and the U.N. Human Rights Council.** In a November 4 opinion article, he called eliminating both institutions a test for the incoming U.N. secretary-general.[4] **Why it matters:** The statement extends Rubin’s public influence into Middle East and international-policy debates, reinforcing his profile as a prominent pro-Israel commentator."
+    },
+    {
+      "name": "MacKenzie Scott",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "No major hard-news developments about MacKenzie Scott were reported in the available results during **October 28–November 4, 2026**. The items surfaced were mainly coverage of earlier donations and philanthropy trends rather than newly announced events within the requested window.\n\n- **$70 million donation to UNCF reported November 4.** The gift is intended to strengthen historically Black colleges and universities through the United Negro College Fund.[9] It reinforces Scott’s influence over higher-education funding, particularly for HBCUs and minority students.\n\n- **$45 million donation to The Trevor Project reported November 1.** The unrestricted funding was described as support for the LGBTQ+ youth organization amid funding cuts and financial pressures.[7] The contribution demonstrates Scott’s ability to stabilize major social-service institutions facing political and financial headwinds.\n\n- **$30 million gift to Housing Trust Silicon Valley reported November 3–4.** The funding is intended to support affordable-housing initiatives across the Bay Area over the next decade.[4] It expands Scott’s role as a significant private funder of regional housing policy and development.\n\n- **Coverage highlighted Scott’s $7.2 billion in 2025 giving.** Reporting said her donations represented roughly one-third of U.S. megagifts that year and brought her cumulative giving since 2019 to about $26 billion.[3][10] The scale of the giving cements her position as one of the most influential private philanthropists in the United States."
+    },
+    {
+      "name": "Rupert Murdoch & family",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Fox News ratings decline:** CEO Lachlan Murdoch attributed Fox News’s sharp year-over-year audience decline to “viewer fatigue” rather than viewers switching to rival networks during the midterm-election cycle.[1][9] **Why it matters:** The slump raises questions about Fox’s ability to sustain its agenda-setting influence and reach politically valuable audiences, even though it remains the leading cable-news network.[5][9]\n\n- **Murdoch family voting control consolidated:** A November 4 Fox shareholder meeting was set to take place with Murdoch family trusts holding roughly 38.8% of the company’s voting power after the 2025 family settlement and subsequent share buybacks.[2] **Why it matters:** The bloc gives Lachlan Murdoch and the family trusts substantial continuing control over Fox’s governance and information strategy despite limited voting rights for other share classes.[2]\n\n- **Trump defamation case dismissed:** A federal judge reportedly dismissed Donald Trump’s roughly $10 billion defamation lawsuit against Rupert Murdoch and *The Wall Street Journal* with prejudice over coverage involving an alleged Epstein birthday letter.[10] **Why it matters:** The ruling protects a major Murdoch newsroom from a potentially costly legal challenge and preserves its ability to publish politically damaging reporting about a sitting president.[10]\n\n- **Rupert Murdoch’s succession role reaffirmed:** Reports said Rupert Murdoch would move to an emeritus role at Fox and News Corp in mid-November, with Lachlan continuing as the family’s operating leader.[3] **Why it matters:** The transition further formalizes Lachlan’s control of the global media portfolio and reduces Rupert’s direct role in shaping its political and editorial influence.[3]"
+    },
+    {
+      "name": "William Ackman",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Pershing Square reported Q3 results on November 2.** The firm posted a $19.9 million attributable net loss, 3.5% quarterly NAV growth versus 2.3% for the S&P 500, and disclosed that it had made seven new investments during 2026 while building an eighth position.[1][10] **Why it matters:** The update shows Ackman continuing to expand and reposition his concentrated portfolio despite weaker fee earnings and higher expenses.\n\n- **Ackman publicly criticized “casino-like” market conditions on November 3.** He said leverage, one-day leveraged products, perpetual futures, and sports betting were driving irrational volatility, while acknowledging that dislocations benefit Pershing Square by creating opportunities to buy companies cheaply.[2][4][6] **Why it matters:** The comments reinforce Ackman’s influence as a prominent advocate for market-structure scrutiny while framing volatility as an advantage for his investment strategy.\n\n- **Ackman backed continued aggressive U.S. AI investment.** He said the United States “cannot afford to slow down” AI development and must remain primary in the sector, while Pershing Square argued that hyperscaler revenue and free cash flow could exceed current expectations.[3][8][9] **Why it matters:** His stance supports the capital-allocation model behind massive data-center spending and aligns his public influence with the interests of major technology holdings.\n\n- **Ackman highlighted Visa and Mastercard as preferred investments.** During his November 3 market commentary, he called both companies among the world’s strongest businesses and identified them as key long-term holdings, alongside discussing positions such as Microsoft, Amazon, Google, and Netflix.[2][4] **Why it matters:** The remarks signal continued concentration in durable, high-margin platform businesses and may shape investor sentiment around Pershing Square’s portfolio.\n\n- **Pershing Square reported strong public-company operating momentum despite a quarterly loss.** Recurring management-fee income increased as the listed investment manager expanded its portfolio, but revenue fell 14.5% and expenses rose substantially year over year.[10] **Why it matters:** The mixed results test Ackman’s transition toward a publicly traded asset-management platform and could affect confidence in his ability to scale influence beyond the hedge-fund model."
+    },
+    {
+      "name": "Hakeem S. Jeffries",
+      "domain": "House (NY, Democrat)",
+      "raw_news": "- **Democrats won House control in the November 3 midterms, putting Jeffries on track to become the first Black Speaker of the House.** The result would give him control of the chamber and a platform for investigations and legislation opposing President Trump, while forcing him to manage a broad Democratic majority.[2][3][4]\n\n- **Jeffries said Democrats’ governing priority would be affordability—lowering grocery, gasoline, housing and health-care costs—rather than political retribution.** This positions him to unify moderates and progressives around an economic agenda centered on household financial pressure and cost-of-living concerns.[1][2]\n\n- **He described the Democratic result as an “American tsunami” and said voters demanded a change in direction from the Republican-led government.** The scale of the projected majority strengthens his mandate to shape the party’s national message and legislative coalition.[2]\n\n- **Jeffries downplayed immediate impeachment efforts, saying no House Democrat had discussed impeachment with him and emphasizing “affordability and accountability.”** The stance signals an effort to protect Democratic cohesion and prioritize a governing agenda over an early confrontation that could divide the incoming majority.[5]\n\n- **Jeffries said the new Congress would recognize that it does not work for the president and would pursue transformational change after taking power in January.** That statement previews an assertive oversight posture while framing Democratic control around institutional independence and electoral promises.[6][7]"
+    },
+    {
+      "name": "Lindsey Graham",
+      "domain": "Senate (SC, Republican)",
+      "raw_news": "- **South Carolina Senate seat flips to Democrats:** Annie Andrews defeated Darline Graham, Lindsey Graham’s sister and appointed successor, in the November 3 election.[2][5][6] **Why it matters:** The result ends Republican control of Graham’s former seat and removes the institutional platform associated with his Senate legacy, including influence on judicial and fiscal debates.\n\n- **Graham’s succession became a liability in the election:** Reporting highlighted Darline Graham’s narrow polling position and her limited political experience as she sought to retain the seat President Trump backed her to fill.[3][7][8] **Why it matters:** The failed succession weakens Trump’s ability to preserve Graham’s influence through a handpicked replacement and underscores the limits of family-based continuity in a traditionally Republican state.\n\n- **Allegations involving the late senator resurfaced at a campaign event:** An attendee was escorted out after confronting Darline Graham about documentary allegations involving Lindsey Graham and male escorts, including an allegation concerning a 17-year-old.[1][4] **Why it matters:** Although the claims were not established as legal findings in the available reporting, their timing added reputational pressure to the successor’s campaign and complicated efforts to maintain Graham’s political brand.\n\nNo reliable results in the available material identified a substantive Lindsey Graham-related policy decision or legal action during this period involving judicial doctrine or fiscal-monetary policy."
+    },
+    {
+      "name": "Scott Bessent",
+      "domain": "US Secretary of the Treasury",
+      "raw_news": "- **Fed-rate stance:** On Oct. 28, Bessent said another Federal Reserve rate hike would “not necessarily” be a mistake, while urging officials to assess whether energy-driven inflation is temporary.[1][3] **Why it matters:** The remarks signaled that the administration would tolerate further monetary tightening, potentially reinforcing the Fed’s independence while shaping expectations for December policy.\n\n- **Bond-market tightening:** Bessent said the bond market had already delivered substantial financial tightening and discussed the rise in long-term Treasury yields after the Fed’s 2024 rate cut.[5][6] **Why it matters:** His framing positions Treasury-market conditions—not only the policy rate—as central to managing fiscal borrowing costs and monetary stress.\n\n- **AI-credit risks:** Bessent said Treasury officials were monitoring higher yields on some AI-related debt but did not view the exposure as problematic because “neoclouds” remain a small part of the broader ecosystem.[8] **Why it matters:** The statement minimized immediate systemic-risk concerns while establishing Treasury as a monitor of leverage in a rapidly expanding financing segment.\n\n- **Venezuela diplomacy:** Treasury reported that Bessent met Venezuelan Foreign Minister Oliver Blanco on Nov. 2.[2] **Why it matters:** The meeting gives Bessent a direct role in linking financial policy and sanctions-related diplomacy with Venezuela.\n\n- **Federal borrowing plans:** Treasury announced marketable-borrowing estimates on Nov. 2, alongside the quarterly refunding process and the Treasury Borrowing Advisory Committee’s Nov. 3 meeting.[2] **Why it matters:** These actions put Bessent at the center of decisions affecting government funding costs, Treasury-market liquidity, and the interaction between fiscal supply and Federal Reserve policy."
+    },
+    {
+      "name": "Ken Langone",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "No 3–5 significant hard-news events involving Ken Langone were identified in the available results for **October 28–November 4, 2026**. The record supports only the following potentially relevant items:\n\n- **Unifi director-stock grant:** Langone received 17,892 restricted stock units for board service at Unifi on October 27, with vesting extending through 2027.[5] This modestly reinforces his formal influence and financial stake at the textile company but is a routine governance transaction, not a major strategic move.\n- **CSIS public discussion:** A CSIS program featuring Langone was listed for November 4 under the title “Don’t Sell America Short!”[1][3] The appearance could provide a platform for views on U.S. economic strength and education, but the available material does not document a new policy position or consequential announcement.\n- **Mention in AI-finance coverage:** The New York Times mentioned Langone as a co-owner of a racehorse partnership that also includes Federal Reserve Chair Kevin Warsh.[6] This has no evident effect on Langone’s business influence or institutional position.\n- **Horse-racing ownership news:** A horse owned in part by Langone and partners was reported as targeting the Grade 1 Woodbine Mile after winning the Fourstardave Stakes.[8] The development is personal and recreational rather than economically or politically significant.\n\n**Bottom line:** The available evidence does not show a major policy decision, business move, legal action, or consequential public statement by Langone during the specified seven-day period."
+    }
+  ],
+  "ps_assemblies_fired": {
+    "DPS-05": [
+      "CA-136",
+      "CA-147",
+      "CA-087",
+      "CA-125",
+      "CA-063"
+    ],
+    "DPS-07": [
+      "CA-070",
+      "CA-103",
+      "CA-013"
+    ],
+    "DPS-09": [
+      "CA-184",
+      "CA-019",
+      "CA-057"
+    ],
+    "DPS-10": [
+      "CA-079",
+      "CA-132",
+      "CA-156"
+    ]
+  },
+  "assemblies_spontaneous": [
+    "CA-115",
+    "CA-179"
+  ],
+  "neurons_conscious": [
+    "Mark Walter",
+    "Rob Walton & family",
+    "David Tepper",
+    "Jonathan Gray",
+    "Alexander Karp",
+    "Stephen Feinberg",
+    "Sam Altman",
+    "Julia Koch & family",
+    "Ron DeSantis",
+    "Gavin Newsom"
+  ],
+  "neurons_spontaneous": [
+    "Larry Ellison",
+    "David Geffen",
+    "Neil M. Gorsuch",
+    "Len Blavatnik",
+    "Tim Cook",
+    "Michael Rubin",
+    "MacKenzie Scott",
+    "Rupert Murdoch & family",
+    "William Ackman",
+    "Hakeem S. Jeffries",
+    "Lindsey Graham",
+    "Scott Bessent",
+    "Ken Langone"
+  ],
+  "neurons_skipped": [
+    "Elon Musk",
+    "Mark Zuckerberg",
+    "Jerome H. Powell",
+    "Clarence Thomas",
+    "Jeff Bezos",
+    "Susie Wiles",
+    "Donald Trump",
+    "Brett M. Kavanaugh",
+    "Andy Jassy",
+    "Sundar Pichai",
+    "Satya Nadella",
+    "Robert F. Kennedy Jr.",
+    "Stephen Schwarzman",
+    "Leonard Leo",
+    "Pete Hegseth",
+    "Sonia Sotomayor",
+    "Peter Thiel",
+    "Marc Rowan",
+    "Russell M. Nelson",
+    "Miriam Adelson & family",
+    "Michael Bloomberg",
+    "Jensen Huang",
+    "Kash Patel",
+    "Amy Coney Barrett",
+    "Charles Koch & family",
+    "Ketanji Brown Jackson",
+    "Ken Griffin",
+    "Sean Hannity",
+    "Samuel A. Alito Jr.",
+    "Thomas Kurian",
+    "John Thune",
+    "Mustafa Suleyman",
+    "Terrence Pegula",
+    "John G. Roberts Jr.",
+    "Richard Uihlein",
+    "Laurene Powell Jobs",
+    "Susan M. Collins",
+    "Stephen Ross",
+    "Abigail Johnson",
+    "Judy Faulkner",
+    "Jerry Jones & family",
+    "Bob Parsons",
+    "Jim Walton & family",
+    "Bill Gates",
+    "Eric Schmidt",
+    "Stanley Druckenmiller",
+    "Chuck Grassley",
+    "David Rubenstein",
+    "Fred Smith",
+    "Alice Walton",
+    "Ray Dalio",
+    "Brian Armstrong",
+    "Paul Tudor Jones, II.",
+    "Pam Bondi",
+    "J.B. Pritzker",
+    "Elena Kagan",
+    "Lukas Walton",
+    "Pierre Omidyar",
+    "Henry Kravis",
+    "Jeff Yass",
+    "Marijke Mars",
+    "John Malone",
+    "Kelcy Warren",
+    "Leon Black",
+    "Paul Singer",
+    "Lynda Resnick",
+    "Tom Cotton",
+    "Ronald Lauder",
+    "Philip Anschutz",
+    "George Roberts",
+    "Brian Chesky",
+    "Jeremy Jacobs, Sr. & family",
+    "Brian Ballard",
+    "Ann Walton Kroenke",
+    "Charles E. Schumer",
+    "Charles Schwab",
+    "Michael Dell",
+    "Steve Scalise",
+    "Joe Rogan",
+    "Ted Cruz",
+    "Mitchell Rales",
+    "Melinda French Gates",
+    "Marc Benioff",
+    "Suzanne Clark",
+    "Mitch McConnell",
+    "David Bonderman",
+    "Warren Buffett",
+    "Josh Harris",
+    "Larry Page",
+    "Greg Abbott",
+    "Mike Lee",
+    "Sergey Brin",
+    "Steve Cohen",
+    "Phil Knight & family",
+    "Carl Icahn",
+    "Thomas Peterffy",
+    "Victoria Mars",
+    "Patty Murray",
+    "John Mars",
+    "Matthew J. Kacsmaryk",
+    "Rick Scott",
+    "Cynthia M. Lummis",
+    "Carrie Severino",
+    "Christopher Murphy",
+    "Charlie Kirk",
+    "Kevin Roberts",
+    "Richard J. Durbin",
+    "George Soros",
+    "Thomas Frist, Jr. & family",
+    "Bret Taylor",
+    "Stewart Resnick",
+    "Edward Johnson, IV.",
+    "Thomas Pritzker",
+    "Palmer Luckey",
+    "Lynn Schusterman & family",
+    "Josh Hawley",
+    "Alex Karp",
+    "Lisa Su",
+    "Demis Hassabis",
+    "Alexandria Ocasio-Cortez",
+    "Antony Ressler",
+    "Elise M. Stefanik",
+    "Dario Amodei",
+    "Daniela Amodei",
+    "Christy Walton",
+    "Donald Newhouse",
+    "Ernest Garcia, III"
+  ],
+  "spontaneous_cap": 13
+}
