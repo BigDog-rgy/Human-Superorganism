@@ -1,0 +1,506 @@
+{
+  "scope": "us",
+  "week_start": "2026-11-04",
+  "week_end": "2026-11-11",
+  "ps_news_items": [
+    {
+      "id": "DPS-01",
+      "name": "Executive Power Consolidation",
+      "summary": "The week showed **continued, high-level consolidation through litigation-backed policy implementation**, rather than a new standalone reorganization. A Fourth Circuit ruling cleared the way for the administration’s DEI crackdown, allowing agencies to cancel related grants and contracts and pursue broader compliance actions.[6] The administration’s wider model—centralizing regulatory review through OIRA, aligning agency legal positions with the president and attorney general, and using OMB-backed rescissions—remains active but heavily contested in court.[3] Litigation pressure stayed intense, with more than 220 lawsuits challenging executive orders and related initiatives, while courts continued to determine which personnel and restructuring actions can proceed.[1][7]\n\n8",
+      "activation_score": 8
+    },
+    {
+      "id": "DPS-02",
+      "name": "AI Dominance Race",
+      "summary": "The week saw a major **capital-and-compute intensification**: seven chip and cloud companies reportedly planned a $26 billion private placement tied to Anthropic’s IPO, though Anthropic had not confirmed the figure and no SEC filing supported it.[2] Google broadened its custom-chip push against Nvidia, while Anthropic reportedly holds an option for up to $150 billion of Google TPUs and OpenAI is also planning TPU purchases, signaling continued diversification away from Nvidia dependence.[10] In Washington, Democratic control of both chambers is expected to accelerate frontier-AI oversight, including mandatory incident reporting, independent pre-release audits, and enforceable NIST-based safety standards.[1] California’s frontier-AI regime also points toward compute-based thresholds, transparency reports, incident reporting, and whistleblower protections for large developers.[3]\n\n8",
+      "activation_score": 8
+    },
+    {
+      "id": "DPS-03",
+      "name": "Judicial Pipeline & Doctrinal Shift",
+      "summary": "The week showed a clear **confirmation push before Republicans lose Senate control**, with the Judiciary Committee advancing four nominees, scheduling additional votes, and holding hearings; Trump publicly urged action on 25 pending federal judges.[6][7] The White House nevertheless withdrew Arkansas appellate nominee Lee Rudofsky after opposition from Republican senators and substituted Arkansas Supreme Court Justice J. Cody Hiland, revealing intra-party constraints on reshaping the Eighth Circuit.[4][8][10] The Senate had confirmed 57 Trump judicial nominees by Nov. 11, while 11 nominees remained pending in the courts’ vacancy records.[1][3] Overall, the pipeline generated substantial short-term momentum, but Republican defections and the looming change in Senate control limited its reliability.\n\n7",
+      "activation_score": 7
+    },
+    {
+      "id": "DPS-04",
+      "name": "Fiscal-Monetary Stress Cycle",
+      "summary": "Hotter-than-expected October inflation intensified pressure on the Federal Reserve to raise rates again in December: headline CPI rose 0.4% month over month and core CPI 0.3%, above consensus.[9] Fed Governor Christopher Waller endorsed at least a 25-basis-point hike and said a 50-basis-point move could be warranted if inflation worsens.[2] Treasury markets repriced sharply, with the two-year yield rising roughly 19 basis points and the 10-year yield moving back above 5%, increasing the fiscal cost of federal borrowing and signaling renewed stress between inflation control and debt-service pressures.[1][2] No major new Treasury issuance or congressional fiscal decision emerged in the available results, but the combination of persistent inflation, hawkish Fed guidance, and elevated long-term yields marked clear momentum in the cycle.\n\n8",
+      "activation_score": 8
+    },
+    {
+      "id": "DPS-05",
+      "name": "Capital Allocation & Private Power",
+      "summary": "AI remained the dominant destination for private capital: Fal raised $1.3 billion at a $16 billion valuation, while Applied Compute raised $350 million and Nooks $500 million, with participation from major funds and strategic investors including Blackstone and Nvidia.[1] Private-credit consolidation also advanced as Ares Capital agreed to acquire Apollo’s MidCap Financial in a $2.6 billion transaction, expanding direct-lending scale.[6] Public pension capital reinforced private-market demand, with New Jersey approving up to $400 million for American Industrial Partners and TPG real estate funds.[6] Strategic-industry investment broadened into semiconductors, defense, and infrastructure, including Ardian’s €1 billion semiconductor platform and KKR/Diamondback’s planned acquisition of a majority stake in an oil-and-gas water-infrastructure business.[10]\n\n8",
+      "activation_score": 8
+    },
+    {
+      "id": "DPS-06",
+      "name": "Big Tech Regulatory Arbitrage",
+      "summary": "Democratic control of Congress after the November 3 midterms points to substantially more antitrust oversight and renewed efforts to constrain Big Tech, though new federal legislation remains difficult under the administration’s veto posture.[1][2] The clearest immediate structural shift is state and local resistance to AI infrastructure: voters backed restrictions on data-center expansion, with major platforms increasingly expected to bear their own power and grid costs.[3] Federal AI governance otherwise remains permissive; a voluntary White House framework lacks penalties or a government enforcement role, while HHS is removing model-card and risk-management requirements from health-IT certification.[4][5] The week therefore showed stronger political pressure on infrastructure and investigations, but continued regulatory arbitrage around substantive AI, privacy, and liability rules.\n\n7",
+      "activation_score": 7
+    },
+    {
+      "id": "DPS-07",
+      "name": "Defense-Industrial Expansion",
+      "summary": "The week showed **high momentum** in defense-industrial expansion, led by the Army’s $4.17 billion multiple-award contract to expand production capacity at government-owned, contractor-operated ammunition plants through 2031.[9] The Pentagon also backed commercial space-industrial scaling with a $150 million conditional loan commitment to LeoLabs for expanded space-domain-awareness radar production.[6] Procurement accelerated in counter-drone and autonomous systems, including a $6.9 million CENTCOM radar contract to CHAOS 1 and a second Army OTA for Mountain Horse Solutions’ compact FD-1 interceptor.[6][2] Major-prime activity remained strong through Lockheed Martin’s $122.4 million Trident support award and Boeing’s $119.7 million P-8A upgrade modification, including Australian aircraft.[1][7]\n\n8",
+      "activation_score": 8
+    },
+    {
+      "id": "DPS-08",
+      "name": "Information Environment Contestation",
+      "summary": "Fox completed its $22 billion acquisition of Roku, extending the Murdoch family’s media reach into a platform used in more than 100 million homes and deepening vertical control over content distribution.[1][8] Byron Allen’s BuzzFeed reported a 44% quarterly revenue decline amid restructuring and a strategy to reposition the company as a global free-streaming platform, signaling continued financial pressure on digitally native media.[2] Meta faced renewed scrutiny over automated moderation failures affecting election-related content, while YouTube reportedly broadened “public interest” exceptions for potentially rule-breaking videos.[5][6][9] India also intensified discussions over platform accountability, recommendation systems, and possible revisions to intermediary safe-harbor protections, though no final policy change was announced.[3][4]\n\n8",
+      "activation_score": 8
+    },
+    {
+      "id": "DPS-09",
+      "name": "Energy Transition & Security",
+      "summary": "The Senate advanced the bipartisan American Affordability and Jobs Act by 73–25, marking the week’s clearest structural development. The bill would shorten NEPA reviews and litigation windows, facilitate transmission and both fossil-fuel and clean-energy projects, protect existing permits, and require data centers to cover the power-system costs they create.[4][8][9] Its progress reflects an emerging political bargain around surging AI electricity demand, though disputes over environmental safeguards and President Trump’s opposition to new wind projects remain unresolved.[2][3] DOE also highlighted nuclear uprates, new reactor construction, and compact nuclear-powered microgrids as tools for supplying data centers and strengthening grid reliability.[1][10]\n\n8",
+      "activation_score": 8
+    },
+    {
+      "id": "DPS-10",
+      "name": "Coalition Machinery & Electoral Infrastructure",
+      "summary": "The clearest development was the emergence of **United Futures Inc.**, a newly formed Democratic-aligned nonprofit that routed at least $26 million to super PACs supporting Senate candidates and independent candidate Dan Osborn, prompting an FEC complaint alleging a straw-donor scheme.[1][3] More broadly, late-forming super PACs surged: 22 groups registered in the final 10 weeks before Election Day and spent roughly $637 million, often delaying donor disclosure until after voting.[4] Alaska Democrat Mary Peltola’s campaign also escalated a post-election legal fight by suing state election officials over records identifying rejected absentee ballots, extending coalition and ballot-administration conflict beyond Election Day.[2] Taken together, the week showed continued expansion of opaque, late-cycle funding vehicles and aggressive legal contestation over electoral infrastructure.\n\n8",
+      "activation_score": 8
+    }
+  ],
+  "assembly_news_items": [
+    {
+      "id": "CA-030",
+      "name": "US Department of Justice",
+      "ps_memberships": [
+        "DPS-01",
+        "DPS-03"
+      ],
+      "raw_news": "The Justice Department created a **Super Intelligence Task Force** on November 5, consolidating its existing AI litigation unit and centralizing oversight of criminal, national-security, infrastructure, and corporate AI investigations; prosecutors must notify the task force before opening relevant cases.[2][6]  \n\nCivil Rights Division chief Harmeet Dhillon submitted her resignation on November 5, saying the White House asked her to delay it until after the midterm elections—an organizational change at a division central to the administration’s enforcement priorities.[4]  \n\nA federal jury convicted a Minnesota man of transmitting an interstate threat against then-Attorney General Pam Bondi, involving a purported $45,000 “dead or alive” bounty.[1]  \n\nHouse Oversight Republicans’ final Epstein report criticized DOJ’s handling of the files and recommended a formal process for survivor access and renewed witness interviews, increasing congressional pressure on the department.[3]"
+    },
+    {
+      "id": "CA-018",
+      "name": "Department of Government Efficiency (DOGE)",
+      "ps_memberships": [
+        "DPS-01"
+      ],
+      "raw_news": "DOGE Acting Administrator Amy Gleason outlined plans for an AI-driven federal services platform, including authenticated citizen dashboards and automated assistance across agencies—an expansion of DOGE’s technology role in service delivery.[1]\n\nA Government Accountability Office review found DOGE overstated or could not substantiate billions in Pentagon contract savings, including a claimed $1.7 billion reduction that produced no savings.[3]\n\nFormer DOGE official Sam Corcos, now leading GSA’s Technology Transformation Services, ordered more than 200 employees to submit daily work reports, reviving a controversial DOGE management practice and extending its influence within a successor agency.[5][10]\n\nDemocrats are preparing oversight investigations into DOGE’s workforce cuts and access to sensitive personnel and taxpayer data, while a federal judge has found that OPM violated privacy law by allowing DOGE to bypass cybersecurity protocols.[8]"
+    },
+    {
+      "id": "CA-049",
+      "name": "The Heritage Foundation",
+      "ps_memberships": [
+        "DPS-01",
+        "DPS-10"
+      ],
+      "raw_news": "The Heritage Foundation ousted longtime welfare-policy scholar Robert Rector on November 5, reportedly citing a change in organizational priorities—an internal move that could further consolidate President Kevin Roberts’ control over the think tank’s direction.[1]\n\nAfter Democrats’ midterm sweep, Roberts urged conservatives to unite, recruit a new generation of leaders, and rebuild the Republican coalition rather than engage in internal “circular firing squads.”[2] He also blamed Republican leadership and communication failures for the losses, calling Senate leader John Thune “feckless” and pressing conservatives to reject moderated positions on issues including immigration.[3]\n\nHeritage separately urged the outgoing Republican majority to move quickly to abolish the Education Department before Democrats assume congressional control, seeking to turn Trump-era administrative changes into a permanent statutory reorganization.[4]"
+    },
+    {
+      "id": "CA-001",
+      "name": "Trump White House",
+      "ps_memberships": [
+        "DPS-01"
+      ],
+      "raw_news": "The Trump White House is preparing an aggressive post-midterm expansion of executive power, with Stephen Miller taking over as chief of staff and working with Russ Vought and White House lawyers on executive actions covering tariffs, immigration, and spending.[6] The administration is also expected to intensify efforts to remove or control officials across independent agencies after a Supreme Court ruling broadened presidential removal authority.[6] Following Democrats’ takeover of Congress, the White House warned House Democrats against “harassing” staff through oversight investigations, signaling an effort to deter congressional scrutiny.[9] Trump simultaneously promoted the White House ballroom project and distanced himself from the Republican midterm losses, claiming he would have won if he had been on the ballot.[2][8]"
+    },
+    {
+      "id": "CA-006",
+      "name": "Department of Health and Human Services",
+      "ps_memberships": [
+        "DPS-01"
+      ],
+      "raw_news": "HHS announced $10 billion in second-year Rural Health Transformation awards to all 50 states, extending the administration’s five-year, $50 billion initiative and giving states substantial new federal implementation resources.[1] The department also expanded its TOPx program to $3.8 million, awarding $3.7 million for AI tools targeting Lyme disease and “invisible illnesses,” reinforcing HHS’s role in directing health-technology priorities.[6] HHS opened a $1 million Women’s Initiative for Screening and Health funding opportunity, aligning federal preventive-care grants with the administration’s women’s-health executive agenda.[5] These moves consolidate executive influence through large state-directed grants, targeted innovation funding, and agency implementation of presidential priorities."
+    },
+    {
+      "id": "CA-055",
+      "name": "Google DeepMind",
+      "ps_memberships": [
+        "DPS-02"
+      ],
+      "raw_news": "Google DeepMind made several high-impact model releases, including Gemini Robotics 2.5, positioned as a more capable vision-language-action system for deploying robots in unstructured environments.[1][2] It also released AlphaGenome 2 for non-commercial research and commercial private preview, expanding DeepMind’s influence over AI-enabled genomics and drug-discovery research.[3] Separately, DeepMind researchers and collaborators reported methods that reduce the cost of attacking obsolete RSA-1024 cryptography, while saying modern 2048-bit-and-larger systems remain secure.[4] The division also faced internal pressure over lifelong non-disparagement clauses; Google said newer contracts removed the post-employment provision, but employees are demanding broader changes to existing agreements.[5]"
+    },
+    {
+      "id": "CA-183",
+      "name": "Sierra",
+      "ps_memberships": [
+        "DPS-02"
+      ],
+      "raw_news": "Sierra acquired enterprise-agent startup Anon on November 5, adding technology for securely navigating websites and taking actions where APIs are unavailable—expanding its agents’ operational reach.[1]  \n\nSierra also announced a strategic partnership with Guardian Life to automate high-volume insurance-service interactions, including roughly 1 million annual dental-benefit verification calls, payment processing, and claim-status inquiries.[4]  \n\nCo-founder and CEO Bret Taylor publicly argued that the United States must lead across AI infrastructure—including power, compute, chips, models, and applied AI—while co-founder Clay Bavor acknowledged legitimate concerns over data-center impacts.[9]"
+    },
+    {
+      "id": "CA-060",
+      "name": "Oracle Corporation",
+      "ps_memberships": [
+        "DPS-02",
+        "DPS-06"
+      ],
+      "raw_news": "Oracle’s most consequential development was Microsoft’s decision to wind down and not renew its arrangement to rent Oracle AI-computing capacity, part of a broader reassessment of multibillion-dollar cloud partnerships.[5][9] The move weakens Oracle’s position as an overflow AI-infrastructure provider and contributed to a reported 4% drop in its shares.[8] Oracle simultaneously deepened its AI platform strategy by announcing an OpenAI collaboration linking ChatGPT and Codex with Oracle applications, databases, and OCI infrastructure.[2][3] It also announced plans to pursue FedRAMP Class D certification for its multicloud AI Database services on AWS, Azure, and Google Cloud, targeting expanded government workloads.[3][7]"
+    },
+    {
+      "id": "CA-008",
+      "name": "US Treasury",
+      "ps_memberships": [
+        "DPS-04"
+      ],
+      "raw_news": "Treasury Secretary Scott Bessent relocated to a U.S. military base after Iranian threats, underscoring the personal-security stakes of his campaign to sever Iran’s remaining global financial ties and enforce a blockade.[2][4]\n\nBessent also announced that U.S.-China talks in Shenzhen on “superintelligence” would address AI risks while preserving strategic competition, adding a new channel to the bilateral relationship.[1]\n\nAhead of Trump-Xi talks, he called for a more balanced U.S.-China economic relationship, arguing that the United States must reduce import dependence while China increases domestic consumption.[8][10]"
+    },
+    {
+      "id": "CA-002",
+      "name": "Federal Reserve",
+      "ps_memberships": [
+        "DPS-04"
+      ],
+      "raw_news": "The Federal Reserve’s October policy meeting kept the federal funds rate at 3.75%–4.00% amid elevated inflation and a resilient labor market.[4] Chair Kevin Warsh also announced that one 2027 FOMC meeting will focus on broad monetary-policy strategy rather than a rate decision, with two such meetings planned for 2028—an institutional shift that could influence the Fed’s future policy framework.[4] The Board is separately preparing regulations implementing the GENIUS Act for stablecoin issuers under its jurisdiction, expanding its role in digital-asset oversight.[5]"
+    },
+    {
+      "id": "CA-032",
+      "name": "US House of Representatives",
+      "ps_memberships": [
+        "DPS-04",
+        "DPS-10"
+      ],
+      "raw_news": "Democrats’ sweeping 2026 midterm gains gave them control of the House, with at least 254 seats reported by Nov. 10—an electoral realignment that will let them chair committees, block Republican legislation, and investigate the Trump administration when the new Congress convenes.[2][5][6] Hakeem Jeffries is positioned to become speaker, while Speaker Mike Johnson reportedly plans to step down as House Republican leader, triggering a GOP succession contest between Steve Scalise and Jim Jordan.[4][5] The lame-duck Republican majority still must negotiate government funding by Dec. 11 and pass the defense authorization bill, leaving shutdown risk and fiscal bargaining as immediate tests of the outgoing coalition.[4][5] Jeffries has identified lowering costs, reversing Trump tariffs, and restoring health-care cuts as early priorities for the incoming Democratic majority.[5]"
+    },
+    {
+      "id": "CA-121",
+      "name": "Icahn Enterprises",
+      "ps_memberships": [
+        "DPS-05"
+      ],
+      "raw_news": "Icahn Enterprises’ most consequential move was backing CVR Energy’s approximately $4.2 billion acquisition of two Marathon Petroleum refineries, pipeline interests, and related marketing assets—an expansion of its energy platform.[3] CVR also launched an equity offering intended to fund the transaction and potentially eliminate IEP’s commitment to purchase shares under the deal’s related arrangements.[3] IEP reported third-quarter net asset value of roughly $3.5 billion, up $865 million from the prior quarter, while declaring a $0.50 quarterly distribution.[1] On November 6, an IEP-related entity filed a Schedule 13D/A, and affiliated entities agreed to 30-day lock-ups tied to CVR’s equity offering, indicating continued coordination around the financing and ownership structure.[6][7]"
+    },
+    {
+      "id": "CA-122",
+      "name": "TPG Inc.",
+      "ps_memberships": [
+        "DPS-05"
+      ],
+      "raw_news": "TPG made its most significant move by investing in Kirloskar-backed Arka Fincap on Nov. 9, supporting the lender’s growth and retail transformation strategy.[1]  \n\nTPG also became the sole lead investor in a continuation vehicle for Sumer Group, valuing the UK business at approximately £1 billion, while existing backer Penta Capital Partners remained involved.[1][8]  \n\nThe moves extend TPG’s control and capital deployment across financial services and private-equity-backed operating assets; no major legal or policy action involving TPG was identified in the available coverage."
+    },
+    {
+      "id": "CA-098",
+      "name": "Breakthrough Energy Ventures",
+      "ps_memberships": [
+        "DPS-09",
+        "DPS-05"
+      ],
+      "raw_news": "Breakthrough Energy Ventures led GALY’s oversubscribed $33 million Series B on November 11, with H&M Group and Inditex joining as new investors; the financing strengthens BEV’s position in lower-emissions textile production.[7]\n\nBEV also participated in Mantle8’s €31 million Series A, alongside France’s Bpifrance and other investors, funding expansion of natural-hydrogen exploration and drilling.[5]\n\nThe firm remains a co-lead in Type One Energy’s $200 million Series B for commercial stellarator fusion, including development of a proposed plant at the Tennessee Valley Authority’s Bull Run site.[4]"
+    },
+    {
+      "id": "CA-036",
+      "name": "Federalist Society",
+      "ps_memberships": [
+        "DPS-03"
+      ],
+      "raw_news": "The Federalist Society’s most consequential move was to convene its 2026 National Lawyers Convention, bringing together senior conservative legal figures and government officials around a program emphasizing constitutional limits on government power.[2] Secretary of State Marco Rubio was scheduled to headline the convention, giving the network an unusually prominent platform for a senior administration official amid reports about his future.[6] The organization also released Federalist Society interviews with Justices Neil Gorsuch, Brett Kavanaugh, and Amy Coney Barrett urging civic education, reinforcing its role in shaping conservative judicial messaging.[3] At the institutional level, a Yale Federalist Society event featuring DHS General Counsel James Percival highlighted the network’s alignment with the administration’s aggressive immigration agenda and drew opposition from liberal student groups.[5]",
+      "spontaneous": true
+    },
+    {
+      "id": "CA-065",
+      "name": "Anthropic",
+      "ps_memberships": [
+        "DPS-02"
+      ],
+      "raw_news": "Anthropic unveiled Claude Fable 5.2 and Mythos 5.2, claiming up to 30% faster performance and 20% lower costs, strengthening its competitive position in frontier AI ahead of its expected IPO.[1][2] It also launched workplace products including Claude Meetings, Whiteboards, and Sheets to expand beyond coding and broaden its enterprise customer base.[3] Anthropic’s planned IPO could raise up to $64.4 billion at a valuation of as much as $1.4 trillion, with Google, Nvidia, and AMD reportedly committing another $26 billion through a private placement—major capital moves that could intensify the AI infrastructure race.[5]",
+      "spontaneous": true
+    }
+  ],
+  "news_items": [
+    {
+      "name": "Robert F. Kennedy Jr.",
+      "domain": "Secretary of Health and Human Services",
+      "raw_news": "- **Senate inquiry into donor gifts:** Senators Ron Wyden and Angela Alsobrooks opened an inquiry into roughly $250,000 in luxury travel, lodging, and other benefits allegedly provided to Kennedy by donor Gavin de Becker.[2] **Why it matters:** The investigation creates an ethics and credibility threat that could weaken Kennedy’s position and give congressional opponents leverage over his tenure.\n\n- **HHS announced $10 billion in rural-health awards:** The department said it would distribute the second installment of a $50 billion rural-health fund to all 50 states, with Kennedy framing the spending as part of President Trump’s agenda.[3][7] **Why it matters:** Control over a large nationwide funding stream strengthens HHS’s administrative influence and gives Kennedy a major vehicle for building state-level political support.\n\n- **House Democrats challenged HHS’s new legal division:** Twenty-two House Democrats opposed Kennedy’s plan to create an HHS Office of General Counsel unit providing direct legal services to unaccompanied migrant children.[9] **Why it matters:** The proposal expands HHS’s operational and legal footprint into immigration-related services, intensifying disputes over the department’s authority and Kennedy’s use of executive power.\n\n- **Conflict-of-interest concerns surfaced over Kennedy’s USPSTF appointments:** Reporting said four of eight new members appointed by Kennedy hold stocks in pharmaceutical companies or other firms affected by the task force’s recommendations.[5] **Why it matters:** The disclosures undermine Kennedy’s information-environment campaign against entrenched health institutions by exposing potential conflicts within a panel he reshaped.\n\n- **Impeachment talk gained prominence:** Senator Bernie Sanders said he was open to impeaching Kennedy, while South Carolina senator-elect Annie Andrews called for his removal.[6] **Why it matters:** Although not a formal impeachment action, the public escalation signals that opposition to Kennedy may become a central congressional accountability campaign after the midterm elections."
+    },
+    {
+      "name": "Kash Patel",
+      "domain": "Director, Federal Bureau of Investigation",
+      "raw_news": "- **Senate hearing dispute (Nov. 4):** Patel declined to say whether the FBI had investigated a senator and accused her of participating in a “smear campaign.” The exchange matters because it highlighted Patel’s willingness to confront congressional scrutiny while resisting disclosure about politically sensitive FBI activity.[5]\n\n- **Technology and AI modernization (Nov. 10–11):** Patel said the FBI had upgraded its technology capabilities, including IT modernization and artificial intelligence. The initiative could expand his influence by centralizing operational and investigative capacity around bureau-wide technology priorities.[1]\n\n- **Former Chicago FBI chief lawsuit (Nov. 6):** Former Chicago FBI chief Douglas DePodesta sued Patel, the Justice Department, and a U.S. attorney, alleging he was scapegoated and forced into retirement over failed prosecutions. The case creates legal and reputational exposure for Patel’s management of politically sensitive investigations and personnel decisions.[10]\n\n- **Child-exploitation prosecution announcement (Nov. 6):** Patel publicly said the FBI would use “every single resource” to prosecute Thomas Markle Sr. after his arrest on child-pornography charges. The statement reinforced Patel’s direct public role in major criminal cases and his emphasis on aggressive, high-profile federal enforcement.[8]\n\n- **Expanded multi-agency security coordination:** An FBI-led Wyoming briefing involving federal, state, local, and tribal officials focused on expanding task forces, drug-trafficking enforcement, drones, and tribal public safety. The event reflected Patel’s effort to strengthen the FBI’s coordinating role across law-enforcement levels, though it was held Nov. 3 and only falls partly within the requested window.[3]"
+    },
+    {
+      "name": "Donald Trump",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Democrats won control of both chambers of Congress in the midterm elections.** Trump retains veto authority and broad control over trade, immigration, foreign policy, and the federal bureaucracy, but faces a major shift toward congressional investigations.[1][5] **Why it matters:** His legislative leverage is weakened, increasing reliance on unilateral executive action and vetoes while exposing his administration and business interests to scrutiny.\n\n- **Trump ordered the Justice Department to examine Democratic threats to impeach administration officials.** He characterized the potential investigations as “extortion,” while Attorney General Todd Blanche pledged to defend Trump and senior aides.[1] **Why it matters:** The move signals an effort to use executive-branch legal power defensively against the incoming congressional oversight apparatus.\n\n- **The White House is preparing new executive actions on tariffs, immigration, housing, and federal spending.** Officials including Stephen Miller and Russell Vought have reportedly developed plans to advance these priorities without Congress, including possible tariffs on critical minerals and wind turbines and tighter visa rules.[3][9][10] **Why it matters:** The strategy would preserve core policy momentum despite divided government and test the courts’ willingness to restrain expanded presidential authority.\n\n- **Trump said he expects to issue “tremendous numbers” of pardons during the remainder of his term.** He said he has the power to pardon himself but does not expect to do so.[8] **Why it matters:** A broad pardon strategy could protect allies, shape loyalty within Trump’s coalition, and intensify conflict with congressional investigators and courts.\n\n- **The Supreme Court allowed the administration to restart construction of a border wall through Big Bend National Park.** The Court found that the lower-court judge who halted the project likely lacked authority to block it.[7] **Why it matters:** The ruling strengthens Trump’s ability to advance immigration infrastructure over legal objections and reinforces border policy as a central mobilizing issue for his coalition."
+    },
+    {
+      "name": "Elon Musk",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Midterm spending backfires:** Musk’s roughly $446–474 million in Republican campaign spending failed to deliver key victories, including losses by Ken Paxton in Texas and Vivek Ramaswamy in Ohio.[1][2][7] **Why it matters:** The defeats weaken Musk’s demonstrated ability to shape elections and may reduce his leverage over Republican officials, while Democratic control of Congress could increase scrutiny of his companies and federal contracts.[7][9]\n\n- **Texas political influence takes a major hit:** Musk reportedly spent about $180 million in Texas, but his preferred candidates—including Gov. Greg Abbott and Paxton—lost to Democrats.[3] **Why it matters:** The outcome threatens the political environment supporting SpaceX expansion and Musk’s proposed Texas data-center buildout.[7]\n\n- **Musk signals a more aggressive space-AI strategy:** At the Baron Investment Conference, he said SpaceX’s combined business with xAI was targeting more than $100 billion in annualized revenue by December 2026 and discussed producing up to one terawatt of AI chips annually.[5] **Why it matters:** The plans would deepen Musk’s control across launch infrastructure, AI models, computing hardware, and satellite systems, increasing both his commercial reach and strategic importance.\n\n- **SpaceX raises prospect of entering wireless telecom:** Musk said SpaceX could acquire a legacy wireless carrier to use its licensed spectrum more efficiently, though he named no target and made no formal commitment.[8] **Why it matters:** Such a move would extend his influence from satellite connectivity into terrestrial communications and could trigger significant regulatory and competitive scrutiny.\n\n- **Election setback prompts information pushback:** After the Republican losses, Musk posted sarcastic comments about “data centers in space” and “election-interfering space lasers,” while also amplifying conservative election and immigration messaging.[10] **Why it matters:** His continued use of X to frame political outcomes shows that, despite electoral losses, he remains an influential participant in the information environment."
+    },
+    {
+      "name": "Daniela Amodei",
+      "domain": "Co-Founder & President, Anthropic",
+      "raw_news": "- **Anthropic disclosed IPO plans targeting a valuation of roughly $1.2–$1.4 trillion, with Daniela Amodei identified as president and chair and an estimated stake worth about $17.7 billion.** The filing would position her as a central executive in one of the largest prospective technology listings and give Anthropic substantial capital to compete in the AI market.[5][9]\n\n- **Anthropic’s seven co-founders, including Daniela Amodei, plan to sell about 3.38 million shares each in the IPO, representing roughly 1.4% of their holdings.** The planned sale formalizes her financial stake while preserving overwhelming continued ownership, reinforcing her long-term influence over the company.[8][10]\n\n- **Anthropic committed $50 million through the San Francisco Foundation to Bay Area nonprofits through 2027, with initial grants starting immediately.** Daniela Amodei’s public rationale framed the move as sharing Anthropic’s growth with its home region, strengthening her civic profile as the company scales its political and economic influence.[1]\n\n- **Anthropic published an updated usage policy effective November 12, covering Claude, Claude Code, APIs, cloud providers, resellers, and integrated products.** Although the policy is an Anthropic-wide decision rather than a personal initiative attributed to Amodei, it expands the governance framework associated with the company’s safety-focused leadership during the AI competition.[4]"
+    },
+    {
+      "name": "Sergey Brin",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **California rejects billionaire wealth tax:** Voters rejected Proposition 40, a proposed one-time 5% tax on California billionaires, after Sergey Brin contributed roughly $102 million to the opposition campaign.[2][8] **Why it matters:** The result gives Brin a major political win and demonstrates that his personal wealth can materially shape state-level tax policy.\n\n- **Brin’s political operation expands:** His group, Building a Better California, raised more than $300 million and funded campaigns on multiple California ballot measures beyond the wealth-tax fight.[1][4] **Why it matters:** Brin is emerging as a durable political power broker with infrastructure capable of influencing California policy after the immediate tax battle.\n\n- **Silicon Valley billionaires consolidate around the campaign:** Brin’s effort helped lead a broader business and billionaire coalition that reportedly spent more than $300 million opposing Proposition 40 and related measures.[5][6] **Why it matters:** The campaign strengthens Brin’s influence among wealthy technology backers and establishes a model for coordinated opposition to future redistribution policies.\n\n- **Victory draws public support from tech figures:** Prominent technology and venture-capital figures publicly praised Brin after Proposition 40’s defeat.[9] **Why it matters:** The endorsements reinforce Brin’s standing as a leading political representative of the technology elite, potentially increasing his leverage in future regulatory and policy disputes."
+    },
+    {
+      "name": "Hakeem S. Jeffries",
+      "domain": "House (NY, Democrat)",
+      "raw_news": "- **Announced his candidacy for House speaker on Nov. 4.** Jeffries formally sought colleagues’ support after Democrats’ midterm victory positioned him to lead the chamber in January.[3] **Why it matters:** This converts his post-election momentum into an explicit leadership bid and makes coalition-building within the incoming Democratic majority his central political task.\n\n- **Democrats claimed control of both chambers, with Jeffries set to become speaker.** Jeffries said Democrats would prioritize lowering the costs of groceries, gas, housing and health care rather than pursuing political retribution.[6][9] **Why it matters:** The result gives him agenda-setting power over fiscal and affordability policy while tying his influence to delivering on the party’s cost-of-living mandate.\n\n- **Outlined an affordability-and-accountability agenda on Nov. 8–10.** Jeffries emphasized lowering living costs and investigating or holding accountable people he said were “ripping off” Americans.[1][4][5] **Why it matters:** The message establishes the governing frame he intends to use to unify House Democrats and connect economic stress to oversight and legislative action.\n\n- **Backed impeaching Defense Secretary Pete Hegseth.** Jeffries said he was a “hard yes” on impeachment in an ABC interview.[7] **Why it matters:** The position signals that the incoming majority may use congressional oversight aggressively, potentially testing Jeffries’ ability to maintain coalition discipline around high-stakes accountability measures."
+    },
+    {
+      "name": "John Thune",
+      "domain": "Senate (SD, Republican)",
+      "raw_news": "- **Thune reelected Senate Republican leader.** Senate Republicans chose Thune on November 10 to lead the conference in the 120th Congress, despite the party’s midterm losses and objections from 15 senators who sought to delay the vote.[1][2] **Why it matters:** The uncontested outcome preserves his control of the GOP’s Senate strategy, even as he shifts from majority leader to minority leader.\n\n- **Conservative senators demanded a forward plan before the leadership vote.** GOP senators temporarily paused the leadership meeting while critics pressed Thune for a strategy covering the lame-duck session and the Democrats’ return to the majority.[3] **Why it matters:** The episode exposed internal pressure on Thune and signals that his influence will depend on managing a more skeptical, ideologically demanding conference.\n\n- **Thune pledged to extend the lame-duck session.** After his reelection, Thune said Republicans would use additional time in November and December to confirm nominees and pass legislation before Democrats take power in January.[4] **Why it matters:** The timetable gives him a final opportunity to advance judicial and executive confirmations and shape the incoming majority’s starting position.\n\n- **Thune introduced the incoming Senate Republican leadership team.** On November 10, he presented the leadership lineup for the 120th Congress after being reelected.[5] **Why it matters:** The move formalizes his coalition machinery for the minority and provides the organizational base for coordinating opposition, negotiations, and future electoral priorities."
+    },
+    {
+      "name": "Leon Black",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "The only significant hard-news event identified for **Nov. 4–11, 2026** was:\n\n- **Black filed a $7.25 million federal defamation lawsuit against Rep. Robert Garcia.** Black alleges Garcia falsely linked him to Jeffrey Epstein’s crimes and seeks compensatory and punitive damages in a jury trial.[1][2]  \n  **Why it matters:** The suit escalates Black’s public and legal defense as the House Oversight Committee investigates Epstein and follows the House’s vote to hold Black in contempt over subpoena noncompliance.[4][5]\n\nNo additional independently reported policy, capital-allocation, business, geopolitical, or major public-statement developments involving Leon Black were identified in the available results during this period."
+    },
+    {
+      "name": "Rob Walton & family",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Walton family wealth surged by roughly $100 billion in 2026 as Walmart shares rose.** Rob Walton and his siblings were each reported to have gained about $28 billion, with Walmart’s market value reaching approximately $1 trillion.[1][7] **Why it matters:** The rally materially strengthens the family’s capital base and preserves its position as one of America’s most powerful concentrated shareholder groups.\n\n- **Reports put Rob Walton and his immediate family’s wealth at about $148 billion as of November 4–11.** The estimate reflects the value of their inherited Walmart holdings and broader family assets.[2][4][9] **Why it matters:** The scale of the fortune gives the family substantial capacity for private investment, philanthropy, sports ownership, and regional development.\n\n- **The Walton family’s control structure remained centered on the next generation of trustees.** Reporting reiterated that eight Walton grandchildren now oversee family Walmart holdings after voting authority shifted to descendants and grandchildren became trustees of the Walton Family Holdings Trust.[2][4] **Why it matters:** Influence is becoming institutionalized beyond Rob’s generation, helping preserve coordinated family power even after Rob’s 2024 departure from Walmart’s board.\n\n- **Walmart and Sam’s Club began offering Base Power home-battery systems, initially in Texas.** The rollout places privately developed residential energy-storage products inside Walmart’s retail network.[6] **Why it matters:** Although not identified as a Rob Walton transaction, it connects the family-controlled retailer to the expanding private-power and distributed-energy market.\n\n- **No clearly reported new legal action, policy decision, major acquisition, or geopolitical development directly involving Rob Walton was identified in the available coverage for November 4–11, 2026.** The period’s strongest hard-news signal was the family’s wealth appreciation and continuing governance structure rather than a new transaction.[1][2][4] **Why it matters:** The absence of a fresh control move suggests the family’s influence is currently being reinforced primarily through asset appreciation and succession arrangements."
+    },
+    {
+      "name": "Amy Coney Barrett",
+      "domain": "Associate Justice, US Supreme Court",
+      "raw_news": "- **Colorado preschool religious-freedom case:** During November 3 arguments in *St. Mary Catholic Parish v. Roy*, Barrett questioned whether Colorado acted in good faith, while the Court appeared inclined to side with Catholic preschools challenging state participation rules.[5][9] **Why it matters:** Her questioning signals possible support for a broader religious-liberty doctrine that could constrain conditions attached to public benefits.\n\n- **Texas capital-case arguments:** Barrett participated in the Court’s November 4 hearing of *Guerrero v. Johnson*, a death-penalty case concerning Texas prison procedures.[3] **Why it matters:** The case places her in another consequential criminal-law dispute that could shape the Court’s approach to capital-case review and prisoners’ procedural rights.\n\n- **Recusal controversy:** Barrett was among four justices who recused themselves from a case involving Penguin Random House-related interests, without publicly explaining the recusals.[7] **Why it matters:** The episode raises questions about disclosure standards and how outside publishing arrangements may affect the Court’s ability to hear cases.\n\n- **Civic-education statement:** In an interview released November 11, Barrett urged Americans to study the Declaration of Independence and participate actively in government, saying citizens are “participants” in the national project.[4] **Why it matters:** While not a ruling, the statement reinforces her public-facing originalist and civic-republican framing of constitutional culture.\n\n- **Post-midterm pressure on the conservative bloc:** Coverage published November 5–11 examined whether Republican electoral losses could increase pressure on conservative justices to retire, while identifying Barrett as a central figure in the Court’s conservative shift.[2][6] **Why it matters:** Her position remains pivotal to the durability of that doctrinal direction, especially if future vacancies or succession battles arise."
+    },
+    {
+      "name": "John G. Roberts Jr.",
+      "domain": "Chief Justice of the United States",
+      "raw_news": "- **Federal-agency enforcement powers:** During November 10 arguments, Roberts questioned whether the Labor Department was improperly leveraging broad executive authority to impose civil penalties, suggesting concern over agencies exercising powers that belong to courts.[2] **Why it matters:** His skepticism could help drive a ruling narrowing administrative enforcement authority and reinforce the Court’s broader shift toward judicial control of the administrative state.\n\n- **Religious preschools and public funding:** The Court heard a challenge to Colorado’s requirement that participating preschools follow nondiscrimination rules, including protections for sexual orientation and gender identity; the case could require Colorado to fund Catholic preschools that exclude children of same-sex parents.[1] **Why it matters:** The dispute tests the Roberts Court’s expansion of constitutional protection for religious institutions seeking public funds and could further reshape church-state doctrine.[1]\n\n- **Doctrinal pipeline on gender-identity claims:** On November 9, the Court vacated and remanded a case involving an El Paso County sheriff for reconsideration under recent decisions addressing transgender-related disputes.[7] **Why it matters:** The action signals that newer rulings are being rapidly applied throughout lower courts, extending the Court’s emerging doctrinal framework beyond the headline cases.[7]\n\n- **Roberto Clemente license-plate dispute declined:** The Court refused without explanation to hear a challenge involving Puerto Rico’s use of Roberto Clemente’s image on license plates.[3] **Why it matters:** Although not a major doctrinal ruling, the denial preserves the lower-court outcome and shows Roberts’s Court declining to expand its docket on a politically sensitive territorial dispute.[3]"
+    },
+    {
+      "name": "Steve Cohen",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "No qualifying hard news was found about **Steve Cohen, the Forbes 400 billionaire and owner of Point72 and the New York Mets**, during November 4–11, 2026. The available results either concern other people named Steve Cohen or routine sports coverage.\n\n- **Point72 legal action:** Point72’s Cubist Systematic Strategies sued former quant analyst Xin Jin on November 9, alleging he used Anthropic’s Claude and OpenAI’s Codex to steal proprietary trading code for a potential move to a competitor.[5] This matters because it highlights the legal and technological risks surrounding Cohen’s quantitative-investing platform, but the report does not indicate that Cohen personally took action.\n- **Mets development investment:** The Mets unveiled a roughly $10 million player-development complex in Boca Chica, Dominican Republic, reportedly funded by Steve and Alex Cohen.[4] The investment expands Cohen’s long-term control over the club’s talent pipeline and signals continued capital allocation beyond major-league payroll.\n- **Potential MLB salary-cap constraints:** Reporting said a proposed MLB collective-bargaining framework could require Cohen to adjust his approach to Mets payroll spending.[8] This matters because league-wide labor rules could limit the financial leverage that has distinguished Cohen’s ownership strategy.\n- **Mets offseason target:** Reporting identified Detroit pitcher Tarik Skubal as Cohen’s top offseason priority, citing the Mets’ capacity to pursue a record-setting contract.[10] No signing occurred in the period, so this remains a reported strategic priority rather than a completed business move."
+    },
+    {
+      "name": "Philip Anschutz",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "Only one qualifying hard-news item was found in the available results for **Nov. 4–11, 2026**:\n\n- **Anschütz signed a sustainment agreement for Canada’s patrol-submarine project on Nov. 4.** Gastops and Anschütz agreed to cooperate on integration, testing, diagnostics, training, and Canadian-based lifecycle support for Anschütz submarine systems.[1] **Why it matters:** The deal expands Anschütz’s role in Canadian naval infrastructure and could create a long-term defense-services foothold, although the available reporting does not establish that Philip Anschutz personally owns or controls the company.\n\nNo verified hard-news reports in the available results tied **Philip Anschutz personally** to additional policy decisions, legal actions, capital-allocation moves, or information-environment developments during the specified seven-day period. The maritime company Anschütz is distinct from the billionaire’s publicly documented business interests, so it should not be treated as a confirmed Philip Anschutz event."
+    },
+    {
+      "name": "Thomas Pritzker",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "The only clearly significant hard-news item found for **Thomas Pritzker** during November 4–11, 2026, was a Hyatt ownership disclosure:\n\n- **Hyatt disclosed that 14,685,256 restricted shares held by Pritzker family stockholders became eligible for sale over the following 12 months, from November 5, 2026, through November 4, 2027.[1][4]** This creates a substantial potential liquidity event for the family and could affect its capital-allocation choices, though the filing does not say that Thomas Pritzker himself plans to sell.\n\n- **Separate ownership filings continued to attribute approximately 88.8% of Hyatt’s voting power to the Pritzker Family Group.[8]** The disclosure underscores that, despite Thomas Pritzker’s retirement as Hyatt executive chairman earlier in 2026, the family retains decisive governance influence over the company.\n\nNo other verified hard-news events directly involving Thomas Pritzker—not JB Pritzker, the Illinois governor—were identified in the available results for the specified seven-day period."
+    },
+    {
+      "name": "Josh Hawley",
+      "domain": "Senate (MO, Republican)",
+      "raw_news": "- **Called for a federal data-center moratorium (Nov. 11):** Hawley said construction should pause until Congress guarantees that taxpayers will not face higher electricity rates, adding to his efforts to restrict special tax breaks for data centers.[2] **Why it matters:** The move broadens his populist economic agenda into energy and technology policy and positions him as the first Senate Republican to endorse a nationwide pause.[2]\n\n- **Challenged Senate Republican leadership after midterm losses (Nov. 10–11):** Hawley refused to commit to supporting John Thune for GOP leader and argued that Republicans needed a different direction after losing at least seven Senate seats.[1][3][5] **Why it matters:** His stance gives him leverage in the post-election leadership debate and reinforces his role as a prominent conservative critic of the party establishment.[1][5]\n\n- **Advocated delaying the GOP leadership vote (Nov. 10):** Hawley said he would vote to postpone the leadership election rather than “ratify” the existing leadership team without reconsideration.[8] **Why it matters:** The intervention signaled organized resistance to continuity and could increase Hawley’s influence over the conference’s strategic reset.[8]\n\n- **Blamed Republicans’ losses partly on Medicaid cuts (Nov. 10):** Hawley criticized his party for abandoning working Americans and highlighted Medicaid reductions in a law he had voted for, while backing legislation to reverse some cuts and expand rural health funding.[4][7] **Why it matters:** The shift strengthens his working-class economic repositioning but exposes tension between his current message and his prior fiscal vote.[4][7]\n\n- **Called for a national fasting-and-prayer gathering (Nov. 9–10):** Hawley announced a December Capitol event for Christians in response to the Republican election defeat.[6][7] **Why it matters:** It consolidates his profile among religious conservatives but risks narrowing his appeal as he seeks influence after the GOP’s broad electoral setback.[6]"
+    },
+    {
+      "name": "Elise M. Stefanik",
+      "domain": "House (NY, Republican)",
+      "raw_news": "- **Called for rebuilding New York’s Republican Party “from scratch” after the midterm losses.** Stefanik described Bruce Blakeman’s gubernatorial campaign as low-energy, under-resourced, and lacking a functioning apparatus after Kathy Hochul defeated him 60% to 39.8%.[1][5] **Why it matters:** The intervention positions Stefanik as a potential power broker in rebuilding the state GOP’s candidate, fundraising, and turnout infrastructure despite her planned departure from Congress.\n\n- **Entered a public intraparty dispute with defeated gubernatorial nominee Bruce Blakeman.** Blakeman accused Stefanik of being a “selfish, do-nothing politician” who failed to help New York Republicans, while she defended her record of campaigning and fundraising for the party.[2][10] **Why it matters:** The fight exposes competing claims over responsibility for the Republican collapse and could shape who controls the party’s post-election reset.\n\n- **Characterized the election results as a “Republican reckoning” and “reset.”** Stefanik made the assessment in an Election Night CBS appearance as Democrats captured major gains nationally and in New York.[6][10] **Why it matters:** Her framing gives her a platform to influence the party’s strategic response, even as she prepares to leave the House and enter the private sector.\n\n- **Confirmed she intends to leave politics for the private sector after her House term.** Stefanik said she would not seek reelection and planned to spend her remaining months helping Republicans regroup; Republican Anthony Constantino is set to succeed her on January 3.[5][10] **Why it matters:** The decision ends her formal congressional role while preserving a possible post-office role in Republican fundraising, coalition-building, or electoral strategy."
+    },
+    {
+      "name": "Jim Walton & family",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Walmart agreed to a $7.8 million Pennsylvania child-labor settlement.** The company will pay penalties and implement manager training, employee-rights postings, and recurring reporting after investigators found permit, break, notification, and scheduling violations.[3][4] **Why it matters:** The enforcement action creates legal and reputational pressure on the Walton family’s flagship company and requires operational changes across Pennsylvania stores.\n\n- **Walmart’s surge sharply increased the Walton family’s wealth.** Walmart’s market value reportedly reached $1 trillion as its shares gained about 13% in 2026, adding roughly $28 billion to the fortunes of Jim, Alice, and Rob Walton individually.[1] **Why it matters:** The gains reinforce the family’s financial power and their continued position among America’s wealthiest families, although the increase reflects market value rather than a new business move.\n\n- **Forbes estimated Jim Walton’s fortune at about $144.4 billion.** A recent profile placed Jim among the world’s richest people and identified his principal roles as chairman of Arvest Bank Group and co-manager of Walton Enterprises.[2] **Why it matters:** The estimate underscores Jim’s influence through both Walmart-linked family assets and control of a major regional banking group, though the underlying roles are longstanding rather than newly announced."
+    },
+    {
+      "name": "Alice Walton",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "No major legal, policy, geopolitical, or Walmart-operational developments involving Alice Walton were identified in the period **November 4–11, 2026**. The significant developments were:\n\n- **Mercy announced a primary-care clinic inside the Alice L. Walton School of Medicine, scheduled to open November 23.** The 6,534-square-foot clinic will provide adult preventive and routine care while giving medical students clinical training.[1][3] **Why it matters:** It expands Walton’s influence from philanthropy into regional healthcare delivery and medical education, advancing the foundation’s long-term healthcare build-out.\n\n- **The Walton family’s combined fortune rose by roughly $100 billion in 2026 as Walmart shares surged, with Alice Walton’s wealth reported at about $155 billion in one estimate.**[7] **Why it matters:** The increase strengthens Walton’s financial capacity to fund large-scale cultural, healthcare, and educational initiatives, while reinforcing her position among the world’s most powerful philanthropists.\n\n- **Coverage highlighted the Alice L. Walton Foundation’s 30-year healthcare partnership with Mercy and regional collaborators.** The initiative includes plans for specialty care, cardiac services, virtual care, and physician recruitment in northwest Arkansas.[3][5] **Why it matters:** The partnership gives Walton durable institutional influence over healthcare infrastructure and workforce development in the region.\n\n- **Reporting continued to identify Alice Walton as the world’s wealthiest woman, with Forbes estimates placing her fortune near $134–135 billion in early November.**[6][8] **Why it matters:** Her wealth—largely tied to Walmart—provides substantial economic and philanthropic leverage even though she does not run the retailer’s day-to-day operations."
+    },
+    {
+      "name": "Tom Cotton",
+      "domain": "Senate (AR, Republican)",
+      "raw_news": "- **Cotton won reelection to a third Senate term.** He defeated Democrat Hallie Shoffner in Arkansas on November 3, with the result reported November 4.[2] This secures his Senate position and preserves his platform for conservative judicial, fiscal, and national-security priorities.\n\n- **Republican senators reelected Cotton as Senate Republican Conference chair for the 120th Congress.** He said Republicans would enter the next Congress in opposition and prioritize blocking Democratic legislation while advancing nominees and other measures during the transition.[1] The leadership post gives Cotton a central role in coordinating Senate Republicans and shaping the party’s opposition strategy.\n\n- **Cotton and Senator John Boozman reportedly opposed Lee Rudofsky’s nomination to the Eighth Circuit Court of Appeals.** Their resistance could derail one of President Trump’s final circuit-court nominees before Democrats take control of the Senate.[10] The episode demonstrates Cotton’s leverage over the judicial pipeline and his willingness to use it to influence nominee selection.\n\n- **Cotton’s reelection margin was reportedly narrower than President Trump’s recent Arkansas performance.** Early returns showed Cotton ahead of Shoffner but below Trump’s previous statewide margin.[7] That gap may increase pressure on Cotton to maintain strong conservative positioning while balancing statewide electoral security with his national Republican leadership role."
+    },
+    {
+      "name": "Suzanne Clark",
+      "domain": "President and CEO, U.S. Chamber of Commerce",
+      "raw_news": "- **B20 USA Summit opened in Washington (Nov. 9):** Suzanne Clark co-chaired the first U.S.-hosted B20 summit, bringing nearly 5,000 global business and policy delegates together around recommendations on growth, innovation, trade, and energy.[1][2] **Why it matters:** The event significantly elevates Clark’s role as a convener of international business leaders and gives the Chamber a direct channel for shaping G20 economic priorities.\n\n- **Clark promoted a global “growth agenda” (Nov. 10–11):** In keynote remarks, she urged companies and governments to remove policy barriers, expand investment, and use the B20’s four-pillar framework as a roadmap for economic growth.[3][7] **Why it matters:** The message positions Clark as a prominent advocate for market-oriented policies on the international stage, rather than solely a U.S. corporate lobbyist.\n\n- **Clark addressed U.S. policy disputes in CNBC interviews (Nov. 10–11):** She discussed Congress’s lame-duck agenda, affordability, tariffs, tax cuts, deregulation, U.S.-China trade, AI security risks, and the business outlook after the midterm elections.[4][5] **Why it matters:** The breadth of issues underscores her influence in defining the business community’s priorities during a consequential post-election policy period.\n\n- **U.S.–Kazakhstan business ties received high-level attention at the B20 (Nov. 9–11):** Clark participated in a Kazakhstan–U.S. business forum involving the U.S. State Department and more than 100 American companies, while highlighting Kazakhstan’s large delegation and investment opportunities.[8][9] **Why it matters:** Her involvement strengthens the Chamber’s role in advancing commercial diplomacy and could expand its influence over U.S. investment and trade engagement in Central Asia."
+    },
+    {
+      "name": "Dario Amodei",
+      "domain": "Co-Founder & CEO, Anthropic",
+      "raw_news": "- **Anthropic targets roughly $1.3 trillion valuation in planned IPO:** The company was reported to be preparing for a Wall Street debut in November, potentially generating billions for Dario Amodei and giving Anthropic substantial capital to expand.[3] **Why it matters:** A successful listing would strengthen Amodei’s financial and strategic position in the AI competition by funding compute, hiring, and infrastructure at unprecedented scale.\n\n- **IPO materials reveal a long-term $895.4 billion spending commitment:** Anthropic’s prospectus reportedly outlines massive projected expenditures through 2045 to support Amodei’s vision of AI systems comparable to “a country of geniuses in a data center.”[6] **Why it matters:** The plan signals that Amodei is positioning Anthropic for a capital-intensive race against the largest AI companies, while exposing the financing risks behind that strategy.\n\n- **Anthropic released its IPO roadshow, highlighting direct infrastructure expansion:** Amodei presented targets including more than 35% adjusted operating margins and a plan to lease chips and operate Anthropic-controlled data centers rather than rely exclusively on cloud providers.[4] **Why it matters:** Greater control over compute could reduce dependence on major cloud partners and give Amodei more leverage over Anthropic’s pace and direction of AI development.\n\n- **Anthropic adopted stricter usage rules ahead of a November 12 effective date:** The revised policy adds human oversight for high-risk health, legal, financial, and essential-service applications; controls autonomous physical actions; and bans deceptive campaigns.[5] **Why it matters:** The rules reinforce Amodei’s effort to differentiate Anthropic through safety governance, potentially strengthening the company’s credibility with regulators and enterprise customers.\n\n- **Amodei remained publicly linked to effective altruism while distancing himself from the movement:** An AFP report described him as an important early figure in effective altruism who now denies an ongoing connection.[2] **Why it matters:** The issue affects perceptions of Amodei’s policy influence and the ideological foundations behind Anthropic’s approach to AI safety and long-term risk."
+    },
+    {
+      "name": "Christy Walton",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "No qualifying hard-news events involving Christy Walton were identified during November 4–11, 2026. Available coverage consisted mainly of changes in her estimated wealth tied to Walmart’s share price and background profiles, rather than policy decisions, business moves, legal actions, geopolitical events, or significant new public statements.[1][2][3]"
+    }
+  ],
+  "ps_assemblies_fired": {
+    "DPS-01": [
+      "CA-030",
+      "CA-018",
+      "CA-049",
+      "CA-001",
+      "CA-006"
+    ],
+    "DPS-02": [
+      "CA-055",
+      "CA-183",
+      "CA-060"
+    ],
+    "DPS-04": [
+      "CA-008",
+      "CA-002",
+      "CA-032"
+    ],
+    "DPS-05": [
+      "CA-121",
+      "CA-122",
+      "CA-098"
+    ]
+  },
+  "assemblies_spontaneous": [
+    "CA-036",
+    "CA-065"
+  ],
+  "neurons_conscious": [
+    "Robert F. Kennedy Jr.",
+    "Kash Patel",
+    "Donald Trump",
+    "Elon Musk",
+    "Daniela Amodei",
+    "Sergey Brin",
+    "Hakeem S. Jeffries",
+    "John Thune",
+    "Leon Black",
+    "Rob Walton & family"
+  ],
+  "neurons_spontaneous": [
+    "Amy Coney Barrett",
+    "John G. Roberts Jr.",
+    "Steve Cohen",
+    "Philip Anschutz",
+    "Thomas Pritzker",
+    "Josh Hawley",
+    "Elise M. Stefanik",
+    "Jim Walton & family",
+    "Alice Walton",
+    "Tom Cotton",
+    "Suzanne Clark",
+    "Dario Amodei",
+    "Christy Walton"
+  ],
+  "neurons_skipped": [
+    "Mark Zuckerberg",
+    "Jerome H. Powell",
+    "Clarence Thomas",
+    "Jeff Bezos",
+    "Susie Wiles",
+    "Brett M. Kavanaugh",
+    "Neil M. Gorsuch",
+    "Tim Cook",
+    "Scott Bessent",
+    "Andy Jassy",
+    "Sundar Pichai",
+    "Satya Nadella",
+    "Stephen Schwarzman",
+    "Leonard Leo",
+    "Pete Hegseth",
+    "Sonia Sotomayor",
+    "Sam Altman",
+    "Peter Thiel",
+    "Larry Ellison",
+    "Marc Rowan",
+    "Russell M. Nelson",
+    "Miriam Adelson & family",
+    "Michael Bloomberg",
+    "Jensen Huang",
+    "Charles Koch & family",
+    "Ketanji Brown Jackson",
+    "Ken Griffin",
+    "Gavin Newsom",
+    "Sean Hannity",
+    "Samuel A. Alito Jr.",
+    "Thomas Kurian",
+    "Mustafa Suleyman",
+    "Terrence Pegula",
+    "Ken Langone",
+    "Richard Uihlein",
+    "Laurene Powell Jobs",
+    "Susan M. Collins",
+    "Stephen Ross",
+    "Abigail Johnson",
+    "Judy Faulkner",
+    "Jerry Jones & family",
+    "Bob Parsons",
+    "David Geffen",
+    "Bill Gates",
+    "Eric Schmidt",
+    "Stanley Druckenmiller",
+    "Chuck Grassley",
+    "David Rubenstein",
+    "Fred Smith",
+    "David Tepper",
+    "Ray Dalio",
+    "Brian Armstrong",
+    "Paul Tudor Jones, II.",
+    "Pam Bondi",
+    "J.B. Pritzker",
+    "Elena Kagan",
+    "Lukas Walton",
+    "Pierre Omidyar",
+    "Michael Rubin",
+    "Henry Kravis",
+    "Jeff Yass",
+    "Marijke Mars",
+    "Julia Koch & family",
+    "John Malone",
+    "Kelcy Warren",
+    "Paul Singer",
+    "Lynda Resnick",
+    "Ronald Lauder",
+    "George Roberts",
+    "Brian Chesky",
+    "Jeremy Jacobs, Sr. & family",
+    "Brian Ballard",
+    "Ann Walton Kroenke",
+    "MacKenzie Scott",
+    "Charles E. Schumer",
+    "Charles Schwab",
+    "Michael Dell",
+    "Steve Scalise",
+    "Joe Rogan",
+    "Ted Cruz",
+    "Mitchell Rales",
+    "Ron DeSantis",
+    "Melinda French Gates",
+    "Marc Benioff",
+    "Mitch McConnell",
+    "David Bonderman",
+    "Warren Buffett",
+    "Rupert Murdoch & family",
+    "Josh Harris",
+    "Larry Page",
+    "Greg Abbott",
+    "Stephen Feinberg",
+    "Mike Lee",
+    "Phil Knight & family",
+    "Carl Icahn",
+    "Thomas Peterffy",
+    "William Ackman",
+    "Victoria Mars",
+    "Patty Murray",
+    "John Mars",
+    "Matthew J. Kacsmaryk",
+    "Rick Scott",
+    "Cynthia M. Lummis",
+    "Carrie Severino",
+    "Christopher Murphy",
+    "Charlie Kirk",
+    "Kevin Roberts",
+    "Richard J. Durbin",
+    "George Soros",
+    "Thomas Frist, Jr. & family",
+    "Bret Taylor",
+    "Jonathan Gray",
+    "Stewart Resnick",
+    "Edward Johnson, IV.",
+    "Palmer Luckey",
+    "Lynn Schusterman & family",
+    "Alex Karp",
+    "Lisa Su",
+    "Alexander Karp",
+    "Len Blavatnik",
+    "Demis Hassabis",
+    "Lindsey Graham",
+    "Alexandria Ocasio-Cortez",
+    "Antony Ressler",
+    "Mark Walter",
+    "Donald Newhouse",
+    "Ernest Garcia, III"
+  ],
+  "spontaneous_cap": 13
+}
