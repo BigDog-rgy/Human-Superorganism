@@ -1,0 +1,702 @@
+{
+  "scope": "global",
+  "week_start": "2026-11-18",
+  "week_end": "2026-11-25",
+  "ps_news_items": [
+    {
+      "id": "PS-01",
+      "name": "NATO-Russia Confrontation Arc",
+      "summary": "Russia intensified its winter campaign, including a barrage of more than 400 drones and 110 missiles on November 20, while Ukraine pressed allies for additional Patriot interceptors after deadly strikes on civilian areas.[1][5][8] NATO-backed support gained institutional momentum: Germany, France, and Britain reaffirmed at least €70 billion in military aid, training, and equipment for Ukraine in both 2026 and 2027, with Germany and Norway funding more U.S. air defenses.[1][2][9] Ukraine also reported 11 joint weapons-production projects with foreign partners, signaling a shift toward deeper, longer-term NATO–Ukraine industrial integration.[5] The EU unveiled a 22nd sanctions package targeting Russian banks and other actors amid renewed concern over Moscow’s hybrid campaign across Europe.[4][7][10]\n\n8",
+      "activation_score": 8
+    },
+    {
+      "id": "PS-02",
+      "name": "US-China Strategic Rivalry",
+      "summary": "Trump–Xi talks at the APEC summit produced dialogue on AI safety but no durable settlement on tariffs, rare-earth access, or technology controls, leaving the bilateral economic truce fragile.[1][3] Washington simultaneously tightened restrictions on Chinese access to advanced US AI chips, including through overseas data centers, reinforcing technology decoupling despite summit diplomacy.[5][10] The week therefore showed tactical engagement alongside intensifying structural competition, with supply chains and AI infrastructure becoming central arenas of leverage.[1][2] No major new military or Taiwan Strait escalation was evident in the available reporting.\n\n7",
+      "activation_score": 7
+    },
+    {
+      "id": "PS-03",
+      "name": "Indo-Pacific Security Architecture Build-Out",
+      "summary": "The week’s main development was the Quad’s shift toward more operationalized security cooperation: leaders endorsed maritime-surveillance, cyber, cable-resilience, and counterterrorism initiatives, while committing to stronger maritime-domain awareness.[2][3][6] Japan, the United States, Australia, and India also agreed to hold their first joint antisubmarine patrol-aircraft drill in 2027, signaling a move from political coordination toward integrated undersea surveillance.[1] The United States simultaneously reaffirmed alliance- and partner-based deterrence, ASEAN centrality, and concern over Taiwan Strait stability at the East Asia Summit.[4] India’s role as a regional logistics and maintenance node also advanced with a U.S. Military Sealift Command vessel entering an Indian shipyard under the bilateral master ship-repair framework.[10]\n\n8",
+      "activation_score": 8
+    },
+    {
+      "id": "PS-04",
+      "name": "Semiconductor and Compute Chokepoint Control",
+      "summary": "The United States imposed a major new chokepoint regime on November 19, extending controls beyond physical chip exports to remote access, overseas data centers, foundries, and OSAT providers; Malaysia, Singapore, Thailand, Indonesia, and Brazil face new licensing requirements, while China-linked access is targeted globally.[3][7][10] The move closes a key loophole in AI-compute controls by regulating where advanced U.S.-origin chips are used, not merely where they are shipped.[8][9] Europe simultaneously advanced semiconductor sovereignty, reaching 21 approved first-of-a-kind facilities and more than €33 billion in combined public-private investment, alongside new support for domestic chip design and open foundries.[1][6] Overall, Washington tightened control over compute utilization while Brussels accelerated capacity-building, indicating clear momentum toward geographically segmented semiconductor ecosystems.\n\n8",
+      "activation_score": 8
+    },
+    {
+      "id": "PS-05",
+      "name": "Frontier AI Power Struggle",
+      "summary": "Anthropic’s IPO on November 18–19 marked a major shift in frontier AI financing and public-market accountability, while Google and OpenAI intensified the model race with Gemini 4 Neon and GPT-6.2 releases during the week.[1][2][7] The United States tightened control over advanced AI compute by requiring licenses for remote access to advanced processors serving data centers linked to China and Macau, even as it rescinded much of the earlier AI Diffusion Rule—an important redesign of how compute power is governed globally.[3][6][8] Frontier labs also showed signs of challenging Nvidia’s hardware dominance by developing proprietary chips, potentially shifting power from chip suppliers toward vertically integrated AI companies.[9] Overall, the week combined rapid model competition, a consequential financing milestone, and a significant restructuring of export-control policy.\n\n8",
+      "activation_score": 8
+    },
+    {
+      "id": "PS-06",
+      "name": "Global Monetary Order and Financial Architecture Stress",
+      "summary": "The week was **moderately active but did not show a decisive structural break** in the dollar-centric system. The BIS Basel Committee met on November 18, while major central banks largely maintained existing rates; Israel’s unchanged 3.25% rate highlighted currency pressure, and Nigeria was preparing further FX intervention and liquidity-absorbing bill issuance.[2][6] China-focused analysis renewed calls to accelerate renminbi internationalization through greater RMB government-bond supply, commodity invoicing, and stronger cross-border payment infrastructure, reflecting strategic exploitation of doubts about US financial assets.[1] Fed liquidity remained very large, at roughly $5.85 trillion on the November 18 balance-sheet measure, but no major new swap-line activation, sanctions escalation, or sovereign-debt restructuring breakthrough appeared in the available coverage.[4]\n\n5",
+      "activation_score": 5
+    },
+    {
+      "id": "PS-07",
+      "name": "Energy Market Statecraft and Transition Contestation",
+      "summary": "COP31 made green industrialization and electrification a central statecraft agenda, launching a global framework to coordinate policy, investment, technology, and skills while showcasing major clean-energy and grid commitments.[4] India’s pre-budget consultations signaled a push to link green industrial policy with domestic manufacturing, battery-storage tax relief, infrastructure investment, and expanded solar programs.[2] The week also highlighted a countervailing geoeconomic risk: research warned that protectionist competition over clean technologies could reduce global growth and still fail to secure national supply-chain targets.[10] Energy sanctions and tariffs continued to encourage BRICS-linked arrangements that may stabilize supplies while weakening U.S.-centered transparency and leverage.[5]\n\n7",
+      "activation_score": 7
+    },
+    {
+      "id": "PS-08",
+      "name": "Sanctions, Countersanctions, and Geoeconomic Decoupling",
+      "summary": "The United States escalated coercive pressure on Iran, designating more than two dozen exchange houses, front companies, and personnel in a campaign targeting shadow-banking networks while widening secondary-sanctions exposure for foreign facilitators.[1] Washington also tightened controls on remote access to advanced AI chips and rescinded the AI Diffusion Rule, preserving technology chokepoints even as the broader U.S.–China trade truce remains fragile.[3][5] EU and UK Russia-sanctions expansions continued to create overlapping compliance regimes, increasing fragmentation for multinational firms.[6] At the political level, China and Russia jointly criticized sanctions, tariffs, and export restrictions, while China pursued reciprocal tariff reductions with Canada—signaling competing efforts to build alternatives to U.S.-centered economic coercion.[4][9]\n\n8",
+      "activation_score": 8
+    },
+    {
+      "id": "PS-09",
+      "name": "Information Ecosystem and Narrative Control",
+      "summary": "Australia passed a sweeping Digital Duty of Care law requiring platforms to proactively address harmful content and addictive features, with penalties reaching 5% of global revenue and potential user lawsuits.[1][7] The measure also gives users greater control over algorithmic recommendations, marking a significant shift from reactive moderation toward legally mandated platform risk management.[3][8] The UK simultaneously tightened online-safety obligations, requiring stronger automated detection and moderation while expanding scrutiny of major platforms.[2] European authorities also sanctioned Russia-linked influence actors and reported intensified information operations targeting elections, reinforcing the escalation of state-backed narrative competition.[9]\n\n8",
+      "activation_score": 8
+    },
+    {
+      "id": "PS-10",
+      "name": "Authoritarian Axis Consolidation",
+      "summary": "Russia and China announced a “new level” of military cooperation, including prospective joint projects in aircraft, air defense, naval, and space technologies—an important shift from political alignment toward deeper defense-industrial integration.[3] Iran continued seeking Russian trade routes and Chinese oil demand as buffers against intensified U.S. pressure, reinforcing the axis’s sanctions-resilience function.[2] China’s continued provision of dual-use components to Russia and expanding energy ties further indicate the durability of parallel technology and economic networks.[6] No major new SCO or CSTO decision fell within the specified week; recent coordination nevertheless shows growing institutional links between the two organizations and the CIS.[1][5]\n\n7",
+      "activation_score": 7
+    },
+    {
+      "id": "PS-11",
+      "name": "Middle-Power and Global South Realignment",
+      "summary": "The 18th BRICS summit underscored the bloc’s consolidation as a major Global South platform, now comprising 11 members and 10 partner countries, with emphasis on trade, development finance, technology, and greater influence in global institutions.[4] GCC states simultaneously advanced economic hedging: a 2,100-km regional railway agreement, alternative trade and energy corridors, expanded port and infrastructure partnerships, and UK-GCC trade liberalization point to deeper intra-regional integration and diversification beyond traditional Western-linked routes.[3][5] Gulf officials also reinforced a diplomacy-first posture centered on dialogue, de-escalation, and wider international partnerships, while sovereign capital continues shifting toward logistics, AI, advanced manufacturing, and strategic infrastructure.[7][8][9] Overall, the week showed clear momentum in parallel-track alignment rather than a decisive break with either Western or Eastern poles.\n\n7",
+      "activation_score": 7
+    },
+    {
+      "id": "PS-12",
+      "name": "Western Institutional Cohesion and Democratic Strain",
+      "summary": "Washington proposed a 15% tariff on the EU, prompting Brussels to reject the U.S. claim that Europe is driving global industrial overcapacity and reopening transatlantic trade friction.[1]  \nThe U.S. midterm result—Democrats winning both congressional chambers—created a political check on the administration, but analysts stressed that Trump’s expansive executive authority leaves foreign-policy and NATO decisions substantially intact.[3][8]  \nNATO officials simultaneously endorsed a more European alliance, reflecting intensifying burden-sharing pressure and a gradual shift toward European defense responsibility rather than an immediate institutional rupture.[7]  \nThe week therefore showed **high strategic friction but limited formal breakdown**: populist momentum appears weakened electorally, while executive-power concentration and U.S.-European divergence continue to erode cohesion.[6][8]\n\n8",
+      "activation_score": 8
+    }
+  ],
+  "assembly_news_items": [
+    {
+      "id": "CA-113",
+      "name": "Russian Union of Industrialists and Entrepreneurs (RSPP)",
+      "ps_memberships": [
+        "PS-01",
+        "PS-07",
+        "PS-08",
+        "PS-10"
+      ],
+      "raw_news": "The RSPP sharply criticized planned 2027 tax increases intended to finance Russia’s military budget, signaling growing friction between major businesses and the state over wartime fiscal extraction.[2][3]  \n\nRSPP President Alexander Shokhin warned that falling domestic and foreign demand could lead companies to begin mass layoffs in 2027, indicating deteriorating economic conditions despite state pressure to preserve employment.[9]  \n\nThe organization also developed a unified documentation template for climate projects, a standardization move that could streamline Russia’s carbon-market and climate-policy infrastructure despite broader economic decoupling.[1]"
+    },
+    {
+      "id": "CA-118",
+      "name": "Supreme State Council of the Union State of Russia and Belarus",
+      "ps_memberships": [
+        "PS-01",
+        "PS-10"
+      ],
+      "raw_news": "On 25 November, Russia and Belarus signed a **2027–2029 coordinated foreign-policy program** and a 2027 inter-ministerial consultation plan; the program will be submitted to the Union State’s Supreme State Council for approval in early 2027.[2][5][8] The agreements deepen coordination at the UN, commit both countries to mutual diplomatic support, and establish cooperation between their foreign missions during crises or emergencies.[8] Lukashenko traveled to Moscow for a Supreme State Council session whose agenda included cross-border passenger rail, creation of a Union State committee on standardization and quality, and mutual support in international-law cooperation.[1] No new military decision by the council was reported in the available coverage."
+    },
+    {
+      "id": "CA-030",
+      "name": "Office of the Secretary of Defense (OSD)",
+      "ps_memberships": [
+        "PS-01",
+        "PS-02",
+        "PS-03"
+      ],
+      "raw_news": "The most consequential OSD move was a reported Hegseth directive restricting aspects of the U.S.–Canada defense relationship, amid broader tensions with Ottawa; intelligence sharing was reportedly exempted.[8] OSD also warned NATO allies that deep strikes into Russia are counterproductive and urged them to prioritize frontline equipment for Ukraine, signaling a more restrictive U.S. approach to escalation and military assistance.[5] Organizationally, the department redesignated its Chief Digital and Artificial Intelligence Office as a “Super Intelligence Office” and elevated special-operations leadership, consolidating emphasis on intelligence and irregular-warfare capabilities.[9] No major confirmed OSD decision affecting China or a new Indo-Pacific alliance was identified in the available reporting; a possible Hegseth visit to China remained unconfirmed.[3]"
+    },
+    {
+      "id": "CA-015",
+      "name": "European Council",
+      "ps_memberships": [
+        "PS-01",
+        "PS-12"
+      ],
+      "raw_news": "From 18–25 November 2026, the most consequential EU move was the mobilisation of €1 billion through the European Peace Facility for joint lethal and non-lethal procurement supporting Ukraine’s armed forces.[5] The Council also imposed restrictions on 15 Russian entities tied to the military-industrial complex, reinforcing pressure on Moscow’s war capacity.[5] Germany, France, the United Kingdom and Ukraine committed to expand air-defence support, sustain NATO’s €70 billion 2026 assistance pledge, and pursue measures targeting Russian energy revenues, cryptocurrency flows and sanctions evasion.[4] These steps signalled tighter Western alignment around Ukraine, while shifting EU policy toward coordinated defence procurement and economic escalation against Russia."
+    },
+    {
+      "id": "CA-037",
+      "name": "Putin Siloviki-Financial Inner Circle",
+      "ps_memberships": [
+        "PS-01",
+        "PS-08",
+        "PS-10"
+      ],
+      "raw_news": "Putin used a new U.S. opening on postwar European security to restate Moscow’s pre-invasion demands for limits on NATO expansion, signaling that the Kremlin’s security establishment is preserving maximalist leverage rather than softening its position.[1]\n\nRussia, China, Iran, and North Korea continued deepening informal military and financial coordination: North Korea supplies troops and matériel, Iran provides drone expertise, and Chinese components and payment channels help sustain Russia’s war effort and sanctions evasion.[2][3]\n\nAt the economic level, more than 95% of Russia–China trade is reportedly conducted in yuan and rubles, reinforcing the financial decoupling architecture that benefits Kremlin-linked state and oligarchic networks while reducing exposure to Western restrictions.[2]\n\nPutin also publicly argued that sanctions had failed and portrayed the EU as losing industrial competitiveness, while the EU imposed measures against 113 individuals and entities tied to Russian banks, energy firms, and the oil-shadow-fleet ecosystem.[9]"
+    },
+    {
+      "id": "CA-141",
+      "name": "Office of the President of the Philippines",
+      "ps_memberships": [
+        "PS-02",
+        "PS-03"
+      ],
+      "raw_news": "President Ferdinand Marcos Jr. and U.S. President Donald Trump met in Manila on November 18, with Marcos seeking stronger U.S. security commitments amid escalating South China Sea tensions.[1][3] The meeting produced an expanded defense-cooperation agenda, including a proposed U.S.-Philippine Foreign Military Financing package exceeding $2 billion and $400 million in U.S. support for Philippine maritime defense capabilities.[6][7] Washington also identified defense cooperation with Manila as a key pillar of Indo-Pacific security, reinforcing the Philippines’ role in the U.S. regional architecture before Trump’s talks with China.[4][6]"
+    },
+    {
+      "id": "CA-008",
+      "name": "United States National Security Council (NSC)",
+      "ps_memberships": [
+        "PS-01",
+        "PS-02",
+        "PS-03",
+        "PS-08"
+      ],
+      "raw_news": "The most significant NSC-linked development was the November 19 U.S.–Russia–China leaders’ declaration in Shenzhen, committing the three powers to “strategic stability,” international security, and reform of the UN system.[1] National Security Adviser Marco Rubio and DNI Jay Clayton also publicly assessed that recent technology outages showed no evidence of a coordinated cyberattack or state-sponsored operation, framing the incidents as infrastructure-vulnerability problems rather than an immediate geopolitical escalation.[2] Separately, the Treasury imposed sanctions on three individuals and two companies tied to cyber-scam networks in Southeast Asia, extending U.S. coercive economic action into regional illicit-finance networks.[3]"
+    },
+    {
+      "id": "CA-299",
+      "name": "Gerindra Party (Great Indonesia Movement Party) Central Executive Board",
+      "ps_memberships": [
+        "PS-03",
+        "PS-11"
+      ],
+      "raw_news": "Gerindra’s central leadership emerged as the decisive force in replacing Vice President Gibran Rakabuming Raka: provincial branches backed Executive Chairman Sufmi Dasco Ahmad, while coalition parties largely deferred the choice to President Prabowo Subianto.[1][2] On November 22, senior Gerindra figures—including Dasco and trustee-board deputy chair Titiek Soeharto—met Prabowo ahead of the formal submission of two vice-presidential nominees to the MPR.[3] Executive Chairman Dasco also stated that no party had withdrawn from Prabowo’s Indonesia Maju coalition, preserving the governing bloc amid the succession process.[4] Gerindra lawmakers separately called for policy reassessment after an alleged wiretapping scandal involving former police chief Listyo Sigit, framing it as a potential threat to Prabowo’s program.[5]"
+    },
+    {
+      "id": "CA-063",
+      "name": "Samsung Electronics Board of Directors",
+      "ps_memberships": [
+        "PS-04",
+        "PS-08"
+      ],
+      "raw_news": "Samsung Electronics reshuffled its semiconductor leadership, promoting Hwang Sang-joon to head the memory business and moving U.S. chip chief Cho Sang-yeun to lead System LSI, while CTO responsibilities in Device Solutions also changed.[1][2] The moves elevate executives tied to HBM and advanced-chip development as Samsung responds to intensifying AI-chip competition.[1][3] During the same week, Samsung halted some advanced semiconductor shipments to Chinese customers after new U.S. export controls took effect, aligning its commercial operations with Washington’s restrictions and reducing China’s access to controlled chips.[4][5]"
+    },
+    {
+      "id": "CA-198",
+      "name": "3rd Generation Partnership Project (3GPP)",
+      "ps_memberships": [
+        "PS-04",
+        "PS-02"
+      ],
+      "raw_news": "No major 3GPP decisions or organizational moves were reported during November 18–25; the Calgary RAN1 and SA2 meetings were primarily working sessions on 6G radio and core architecture.[1]  \n\nQualcomm publicly reiterated support for a unified global 6G standard and advocated a staged 7 GHz approach combining wider base-station channels with a mandatory 200 MHz device capability.[1]  \n\nChina simultaneously emphasized its growing leverage, reporting more than 300 key 6G technology assets and coordinated participation by eight provincial regions in a national 6G innovation framework.[2]  \n\nThe week therefore showed intensified U.S.–China positioning over 6G standards and intellectual property, but no confirmed 3GPP vote or formal alliance that materially changed control of the process.[1][2]"
+    },
+    {
+      "id": "CA-315",
+      "name": "US CHIPS Act Industry Consultation Group",
+      "ps_memberships": [
+        "PS-04"
+      ],
+      "raw_news": "The most consequential development was Commerce’s interim final rule, effective November 19, requiring licenses for advanced-semiconductor exports, reexports, or in-country transfers to Indonesia, Malaysia, Singapore, Thailand, Brazil, and potentially additional countries designated with State Department or national-security consultation.[2][9] The rule also closed a remote-access loophole and rescinded the Biden-era AI Diffusion Rule, tightening U.S. control over foreign access to advanced computing.[2] Separately, Commerce finalized a CHIPS R&D award of up to $38 million for Diraq, reinforcing federal support for domestic semiconductor technology development.[3][5] No publicly reported decision, alliance, or organizational move specifically attributable to the CHIPS Act Industry Consultation Group appeared in the available coverage for November 18–25."
+    },
+    {
+      "id": "CA-128",
+      "name": "OpenAI Board of Directors",
+      "ps_memberships": [
+        "PS-05"
+      ],
+      "raw_news": "OpenAI’s board had not formally received Elon Musk’s reported takeover bid as of November 18, while CEO Sam Altman said the board intended to reject it on mission grounds—leaving control of the company contested.[2]  \n\nThe board also gained Microsoft executive Dee Templeton as a non-voting observer, giving OpenAI’s largest strategic partner access to board deliberations without voting authority.[9]  \n\nOpenAI’s updated governance structure says the Foundation board controls appointments and replacements across OpenAI Group, while all Foundation directors generally serve on the company board—reinforcing nonprofit control over frontier-AI strategy.[1]"
+    },
+    {
+      "id": "CA-270",
+      "name": "Microsoft AI Executive Leadership Team",
+      "ps_memberships": [
+        "PS-05"
+      ],
+      "raw_news": "Microsoft AI CEO Mustafa Suleyman said Microsoft’s models are now participating in improving successor models, calling recursive self-improvement “definitely a dangerous capability” and saying he was “really, really nervous.”[2][3] At the same time, Microsoft is pursuing its own frontier general-purpose model and introduced six specialized models positioned to challenge OpenAI and Anthropic, signaling a stronger move toward strategic independence.[1] Suleyman said Microsoft’s revised OpenAI agreement freed it to pursue frontier AI independently or with third parties, and that its general-purpose models are expected to reach the frontier in 2027.[3] Microsoft also folded its AI Frontiers group into Suleyman’s organization; its leader John Langford subsequently departed, indicating internal consolidation around a scaling-focused strategy.[3][9]"
+    },
+    {
+      "id": "CA-120",
+      "name": "SoftBank Group Board of Directors",
+      "ps_memberships": [
+        "PS-05"
+      ],
+      "raw_news": "SoftBank Group announced that Arm CEO René Haas will join SoftBank Group’s board as vice chairman effective December 1, while retaining his Arm leadership role.[1][4] The move brings the head of SoftBank’s key semiconductor asset directly into group-level decision-making, strengthening coordination between Arm, AI infrastructure, and SoftBank’s broader technology strategy.[1][4] Separately, Masayoshi Son acknowledged that SoftBank’s decision to prioritize OpenAI meant passing on Anthropic, calling the missed investment a mistake as Anthropic’s market debut intensified scrutiny of SoftBank’s AI positioning.[2][5] SoftBank shares subsequently fell sharply amid an AI-sector sell-off, increasing pressure on Son and the board over capital allocation between competing frontier-AI platforms.[2][5]"
+    },
+    {
+      "id": "CA-084",
+      "name": "Islamic Revolutionary Guard Corps (IRGC) Supreme Command",
+      "ps_memberships": [
+        "PS-10"
+      ],
+      "raw_news": "From November 18–25, the IRGC escalated its confrontation with U.S. forces: it claimed strikes on American facilities in Kuwait and Bahrain, while the United States reportedly struck an IRGC missile site on Qeshm Island.[8][9] IRGC Commander Ahmad Vahidi warned that future conflicts could extend beyond the Middle East and pledged a “decisive” response to any aggression.[2][3] Deputy Commander Mostafa Izadi separately threatened a destructive response against attacks on Iran’s strategic facilities.[4] The United States also sanctioned an IRGC-Qods Force-linked gold and cash-smuggling network supporting Hizballah, widening economic pressure on Iran’s regional apparatus.[7]",
+      "spontaneous": true
+    },
+    {
+      "id": "CA-338",
+      "name": "President's Secretariat (Rashtrapati Bhavan)",
+      "ps_memberships": [],
+      "raw_news": "No major hard-news decision, policy move, diplomatic initiative, or military action by the President’s Secretariat was identified in the available reporting for November 18–25, 2026. The Secretariat announced President Droupadi Murmu’s Odisha visit for November 24–25, including appearances at the Bali Jatra Festival and a National Scientific Convention on Homoeopathy.[1] The only potentially relevant political engagement was Manipur Governor Ajay Kumar Bhalla’s meeting with Murmu at Rashtrapati Bhavan on November 23, but no substantive decision or outcome was reported.[2] Other recorded activities were routine ceremonial, educational, or social engagements.",
+      "spontaneous": true
+    }
+  ],
+  "news_items": [
+    {
+      "name": "Donald Trump",
+      "domain": "Head Of State, United States",
+      "raw_news": "- **Asia summit diplomacy:** Trump convened an unprecedented trilateral meeting with Chinese President Xi Jinping and Russian President Vladimir Putin in Shenzhen during his Asia tour, following ASEAN, Quad, and APEC engagements.[1][4][9] **Why it matters:** The format puts Trump at the center of simultaneous US-China competition and Russia diplomacy, while testing whether bilateral summitry can substitute for stronger institutional coordination with Indo-Pacific allies.\n\n- **Quad reactivation:** Trump met the leaders of India, Japan, and Australia in Manila for the first Quad leaders’ meeting in two years, amid heightened regional trade, security, and technology tensions.[8] **Why it matters:** Re-engaging the Quad strengthens the US-led Indo-Pacific security architecture, though Trump’s earlier sidelining of the grouping has raised questions about Washington’s reliability.[4]\n\n- **Ukraine security guarantees:** Trump supported a diplomatic framework in which Ukraine could receive NATO-like security guarantees, while his envoy Jared Kushner said Russia was comfortable with the concept.[1] **Why it matters:** The proposal could give Trump leverage over European allies and the Ukraine settlement process, but it also risks redefining NATO-style guarantees outside formal membership.\n\n- **Pressure campaign against Iran:** Trump threatened renewed strikes on Iran in the new year if negotiations fail while maintaining economic sanctions, a naval blockade, and a regional military buildup.[3][7] **Why it matters:** The policy increases Trump’s coercive leverage over Tehran but raises escalation risks and could strain allied support for the administration’s Middle East strategy.\n\n- **Russia sanctions and energy policy:** The European Union imposed new sanctions on nearly 50 Russian financial institutions and energy-sector figures, while Trump’s administration was reported to be considering or maintaining exemptions affecting Russian refined-energy exports.[6][9] **Why it matters:** Divergence over energy restrictions could weaken Western sanctions cohesion and complicate Trump’s effort to shape both the Ukraine war and transatlantic burden-sharing."
+    },
+    {
+      "name": "Petr Pavel",
+      "domain": "Head Of State, Czech Republic",
+      "raw_news": "- **Warned Czechia could become a Russian target:** Pavel said Russia treats countries supporting Ukraine as legitimate targets and that Czechia could face a Polish-style airspace incident.[1][2] **Why it matters:** The statement reinforces Pavel’s role as a leading advocate of deterrence and raises domestic pressure for stronger NATO eastern-flank preparedness.\n\n- **Urged a united European response after Poland incident:** Following reported missile and drone crashes in Poland, Pavel said Czechia should be ready to help if Warsaw requests assistance and stressed the need for a clear, unified European position.[2][5] **Why it matters:** It links Czech security policy directly to allied solidarity and strengthens Prague’s profile as an active security contributor rather than a passive NATO member.\n\n- **Reaffirmed EU and NATO membership as indispensable:** At a military commanders’ gathering, Pavel called the idea of Czech security outside the EU and NATO a “dangerous illusion” and urged the country to meet its alliance commitments.[3] **Why it matters:** The intervention supports Western institutional cohesion while implicitly challenging political forces advocating greater national distance from Brussels or Washington.\n\n- **Called for stronger European defense as U.S. priorities shift:** Pavel said Europe must build greater defense capacity, noting that Washington has signaled for years that Europe and Russia are not its principal strategic priorities.[3] **Why it matters:** This positions him behind increased European strategic autonomy within—not outside—NATO, potentially giving him influence over Czech debates on defense spending and alliance burden-sharing."
+    },
+    {
+      "name": "Ursula von der Leyen",
+      "domain": "European Union / President of the European Commission",
+      "raw_news": "- **€45 billion Ukraine loan proposal (18 Nov):** Von der Leyen presented an EU-backed 2027 loan of up to €45 billion, intended to cover roughly two-thirds of Ukraine’s financing needs and be repaid through future Russian war reparations.[4][7] **Why it matters:** It places her at the center of Europe’s effort to sustain Ukraine and links EU financial support directly to Russia’s eventual liability.\n\n- **22nd sanctions package against Russia (23 Nov):** Von der Leyen announced the European Commission’s 22nd package of sanctions against Russia.[5][6] **Why it matters:** The move reinforces her role in coordinating EU economic pressure on Moscow and maintaining sanctions momentum amid wider negotiations over the war.\n\n- **EU-Western Balkans Summit (25 Nov):** Von der Leyen co-hosted the Brussels summit with European Council President António Costa, bringing Western Balkan leaders together around the EU’s regional agenda.[1][2] **Why it matters:** The summit gave her a platform to strengthen EU influence in a strategically contested region and demonstrate institutional cohesion on enlargement and security.\n\n- **Ukraine negotiations and European role (25 Nov):** Von der Leyen told European lawmakers that a strong European team would participate in the next round of Ukraine talks and said an energy ceasefire would test whether Vladimir Putin was serious about negotiations.[10] **Why it matters:** Her position seeks to ensure the EU is not sidelined in diplomacy over Ukraine while tying any confidence-building measure to Russian conduct."
+    },
+    {
+      "name": "Frank-Walter Steinmeier",
+      "domain": "Head Of State, Germany",
+      "raw_news": "- **Ukraine diplomacy and European security:** Steinmeier met Ukrainian President Volodymyr Zelenskyy in Berlin to discuss Russian strikes, energy assistance, and planned talks involving Ukraine, the United States, NATO and Europe.[6][8] This reinforced Steinmeier’s role as a channel for coordinating European support and ensuring Ukraine remains central to any peace process.\n\n- **Public call to sustain pressure on Russia:** In talks with Finnish President Alexander Stubb, Steinmeier backed continued European support for Ukraine, sanctions on Russia and action against its “shadow fleet.”[2] The position aligns Germany’s presidency with a harder European response to Moscow and closer security cooperation with Finland.\n\n- **NATO-related escalation involving Poland:** Russian cruise missiles reportedly crashed in Poland during attacks on Ukraine, prompting Chancellor Friedrich Merz to warn Moscow against further provocations and reaffirm NATO solidarity.[1] Although Steinmeier was not the principal decision-maker in the reported response, the incident heightened pressure on Germany’s head of state to support alliance cohesion and collective-deterrence messaging.\n\n- **Strategic partnership with Qatar:** Steinmeier hosted Qatar’s emir for a state visit focused on security, energy, economic ties and Middle East diplomacy.[7] The engagement strengthened Germany’s outreach to a key non-Western partner at a time when energy security and regional mediation affect Western strategic cohesion.\n\n- **Economic and political outreach to Africa:** During a four-day visit to Côte d’Ivoire, Ghana and Kenya, Steinmeier promoted closer partnerships, economic cooperation and skilled-worker training, while urging German companies to invest in Africa.[1][3][9] The initiative broadens Germany’s geopolitical influence beyond the Euro-Atlantic theater and supports diversification of economic and diplomatic partnerships."
+    },
+    {
+      "name": "Bongbong Marcos",
+      "domain": "Head Of State, Philippines",
+      "raw_news": "- **Marcos hosted Trump for a high-level bilateral meeting in Manila on November 18.** Trump reaffirmed the alliance and said Washington was expanding defense cooperation with the Philippines amid South China Sea tensions.[1][3] **Why it matters:** The meeting strengthened Marcos’s alignment with Washington and gave him a platform to seek firmer U.S. support against Chinese pressure.\n\n- **The United States announced $400 million in Foreign Military Financing for the Philippine military.** The package is intended to expand Manila’s deterrence and operational reach through long-range fires, command-and-control systems, critical infrastructure, and multi-domain drones.[9] **Why it matters:** It materially advances the Philippines’ role in the U.S.-backed Indo-Pacific security architecture and reinforces Marcos’s defense modernization strategy.\n\n- **Marcos and Trump publicly emphasized the durability of the U.S.-Philippine alliance before Trump’s China talks.** Trump called the alliance a key regional security pillar and said it had “never been better.”[1][3] **Why it matters:** The timing positioned Manila as a significant U.S. strategic partner immediately before Washington’s engagement with Beijing, increasing Marcos’s geopolitical leverage.\n\n- **Trump said tensions in the West Philippine Sea would be “taken care of” while meeting Marcos.** He also stated that Washington and Manila were working to expand defense cooperation.[7] **Why it matters:** Although not a formal new commitment to invoke the Mutual Defense Treaty, the statement offered political reassurance to Marcos as Chinese activity around disputed waters intensifies.\n\n- **The visit highlighted deeper operational integration between the two militaries.** Recent cooperation includes expanded U.S. access to Philippine bases, increased joint patrols in the South China Sea, and large-scale bilateral exercises.[8] **Why it matters:** These developments strengthen Marcos’s position as a frontline partner in the regional balance against China, while increasing Manila’s dependence on U.S. security backing."
+    },
+    {
+      "name": "Pete Hegseth",
+      "domain": "United States / Secretary of Defense",
+      "raw_news": "- **U.S.–Venezuela military pact:** Hegseth announced on November 18 that Washington and Venezuela had agreed to reestablish military ties, including joint training, intelligence sharing, and combined operations.[1][2] **Why it matters:** The agreement gives Hegseth a concrete regional security initiative and positions the Pentagon at the center of Washington’s post-Maduro engagement with Caracas.\n\n- **Expanded anti-narcotics campaign:** During visits to Venezuela, Colombia, Ecuador, and Honduras, Hegseth pledged to intensify operations against alleged “narcoterrorists” and drug traffickers.[3][4] **Why it matters:** The tour broadens his operational portfolio into Latin American security while exposing him to continued scrutiny over the legality and civilian impact of prior anti-trafficking strikes.[3]\n\n- **High-level Caracas engagement:** Hegseth became the most senior U.S. official to visit Venezuela since Nicolás Maduro’s ouster, meeting interim authorities and advancing renewed defense cooperation.[5] **Why it matters:** The visit makes Hegseth a principal public architect of the new U.S.–Venezuelan relationship, linking defense policy to broader U.S. efforts involving Venezuelan oil and critical minerals.[5]\n\nOnly the Venezuela and Latin America developments identified in the available results fall within the requested November 18–25 window; no comparably substantiated Hegseth events were found for NATO–Russia, China, Indo-Pacific security, sanctions, or Western institutional cohesion."
+    },
+    {
+      "name": "Tim Cook",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "No verified hard-news events involving Tim Cook were found within approximately **November 18–25, 2026**. The available reporting indicates that Cook ceased being Apple’s CEO in October and now serves as executive chairman, so several results concern his successor, John Ternus, rather than Cook directly.[1][2]\n\n- **Apple’s China-linked memory-sourcing dilemma intensified.** Reporting on November 23 said Apple faced pressure to consider Chinese memory suppliers amid an AI-driven global DRAM shortage, while Washington opposed deeper reliance on Chinese firms.[1] **Why it matters:** The issue places Cook’s supply-chain strategy at the intersection of semiconductor chokepoint control, U.S. national-security policy, and China dependence.\n\n- **Cook’s political playbook remained under scrutiny.** A November 25 Bloomberg discussion examined Cook’s relationship with Donald Trump and Apple’s alleged concessions to the administration.[3] **Why it matters:** As executive chairman, Cook’s Washington relationships remain a source of influence over Apple’s exposure to tariffs, export controls, and China policy.\n\n- **Apple reportedly secured Chinese regulatory approval for Apple Intelligence.** A November 25 report said Apple obtained approval for a China rollout, using Alibaba-related localization and initially excluding the most advanced Siri capabilities.[6] **Why it matters:** The arrangement illustrates how Apple must adapt frontier-AI products to Chinese regulation while preserving access to a strategically important market.\n\n- **Apple’s post-Cook strategy was framed around balancing China exposure and diversification.** Coverage updated November 25 said Ternus would inherit the challenge of reducing China dependence without abandoning the country’s manufacturing ecosystem.[2] **Why it matters:** The transition could determine whether Cook’s incremental diversification evolves into a more decisive geoeconomic decoupling strategy."
+    },
+    {
+      "name": "Morris Chang",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "No verified hard-news reports in the specified window directly concern **Morris Chang personally**. The most consequential developments affecting his influence through TSMC and the semiconductor chokepoint are:\n\n- **TSMC tightened restrictions on Chinese customers.** On November 19, TSMC halted affected Chinese orders at 16-nanometer and more advanced nodes unless customers obtain U.S. licenses, while generally limiting others to older 28nm and 40nm processes without HBM or advanced packaging.[1] **Why it matters:** The policy places Chang’s legacy company more firmly inside Washington’s China-containment framework and reduces TSMC’s room to serve China’s advanced-chip sector.\n\n- **The United States expanded controls on overseas access to advanced AI computing.** New Commerce Department rules require authorization for overseas data centers providing substantial advanced-computing capacity to companies in China and other restricted countries.[2][6] **Why it matters:** The move broadens the chokepoint from physical chip shipments to cloud and data-center access, increasing the strategic importance—and political exposure—of TSMC’s manufacturing ecosystem.\n\n- **Washington imposed licensing requirements on advanced-chip shipments to several Asian and Latin American hubs.** Singapore, Malaysia, Thailand, Indonesia, and Brazil were subjected to tighter controls because of diversion concerns.[8][9] **Why it matters:** The geographic expansion strengthens U.S. oversight of the supply chain in which TSMC operates and makes third-country routes less viable for Chinese chip designers.\n\n- **The administration declined to add further restrictions on older Nvidia chips for China.** Treasury Secretary Scott Bessent said existing measures blocking remote access to the newest U.S. chips were sufficient for now.[4] **Why it matters:** The decision suggests a calibrated policy rather than a complete technology cutoff, leaving TSMC—and figures associated with its strategic standing, including Chang—with continued relevance as policymakers balance containment against commercial and geopolitical escalation.\n\n- **China delayed a planned ban on gallium, germanium, and antimony exports.** Beijing postponed implementation of the critical-minerals measure until the end of January amid continuing chip tensions.[5] **Why it matters:** The delay reduces immediate retaliation risk against the semiconductor supply chain, but preserves a potent Chinese countermeasure in the broader struggle over compute and advanced manufacturing."
+    },
+    {
+      "name": "Brian Roberts",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "The most significant verifiable developments involving Brian Roberts from **November 18–25, 2026** were concentrated in Comcast’s restructuring and media strategy:\n\n- **Comcast advanced its planned split into separate media and connectivity companies.** Roberts said the separation would give both businesses focused management and stronger operating autonomy; Comcast plans to retain a 19.9% NBCUniversal stake initially.[1] **Why it matters:** The move could preserve Roberts’ influence across both Comcast’s broadband infrastructure and NBCUniversal’s media assets while creating more focused platforms for future acquisitions and partnerships.\n\n- **NBCUniversal began exploring entry into the video-game business after the separation.** The company is reportedly considering gaming opportunities built around its entertainment franchises, while the planned standalone media company would be led by Mike Cavanagh.[1] **Why it matters:** Gaming would broaden Roberts’ influence over high-value digital content and interactive distribution, linking NBCUniversal’s franchises to a strategically important entertainment sector.\n\n- **NBCUniversal and Sky’s planned standalone structure gained further definition.** Comcast’s proposed media company is expected to include NBCUniversal and Sky, with Roberts remaining actively involved alongside the future companies’ chief executives.[9] **Why it matters:** Roberts would retain a central strategic role over a major transatlantic information and entertainment ecosystem even after relinquishing direct control of Comcast’s connectivity operations.\n\n- **SkyShowtime was shut down, with its CEO departing.** The closure followed Comcast’s broader decision to separate its content businesses from broadband and wireless operations.[8] **Why it matters:** The retreat signals tighter capital discipline and a consolidation of Roberts’ media strategy around assets viewed as more strategically valuable than another pan-European streaming platform.\n\n- **Federal scrutiny of Comcast and NBCUniversal’s DEI policies continued through an FCC investigation.** The inquiry was opened after FCC Chairman Brendan Carr cited a presidential executive order and addressed the matter to Roberts.[4] **Why it matters:** Regulatory pressure could constrain Roberts’ control over corporate messaging and editorial—or institutional—policy, increasing political risk around NBCUniversal’s influence in the information ecosystem."
+    },
+    {
+      "name": "Dario Amodei",
+      "domain": "CEO & Co-Founder, Anthropic",
+      "raw_news": "- **Anthropic completed a record-setting IPO on November 19.** The company reportedly raised $81 billion and reached an approximately $1.5 trillion valuation, making Amodei one of the most influential figures in frontier AI finance and governance.[1][2]\n\n- **Amodei reaffirmed a slower, safety-focused approach to AI development during Anthropic’s Nasdaq debut.** The public commitment strengthens his position as a leading advocate for human oversight while the IPO gives Anthropic substantially greater resources to compete with other frontier-model developers.[2]\n\n- **Amodei rejected claims that Anthropic supports surrendering human control to AI.** On November 25, he called that characterization “absurd” and said Claude should not autonomously build successive frontier models without meaningful human supervision or understanding.[3]\n\n- **Anthropic’s market debut sharply increased Amodei’s personal and institutional leverage.** Shares opened at $111.50, 34% above the IPO price, reinforcing investor confidence in Anthropic’s strategy and expanding Amodei’s influence over the direction of frontier AI.[1][2]\n\n- **IPO demand reportedly exceeded available shares by roughly seven times before pricing.** The unusually strong demand signaled that capital markets are willing to back Anthropic’s safety-oriented but highly ambitious expansion, increasing Amodei’s ability to shape industry standards and policy debates.[4]"
+    },
+    {
+      "name": "Shen Haixiong",
+      "domain": "China / President, China Media Group (CCTV, CGTN, CNR)",
+      "raw_news": "- **CMG–UN strategic media memorandum took effect.** China Media Group and the UN established their first comprehensive strategic-cooperation framework, signed by Shen Haixiong and UN communications chief Melissa Fleming, with the agreement reported on November 18.[2][8] **Why it matters:** It gives Shen’s state-media network a higher-profile institutional channel for international messaging and may strengthen Beijing’s ability to frame Chinese narratives within multilateral communications.\n\n- **CMG advanced a governance-narrative campaign in Pakistan.** A China Governance and Worldwide Development dialogue in Islamabad, organized with Chinese diplomatic and Pakistan-China institutions, featured Shen promoting the Communist Party’s “full and rigorous self-governance” and CMG’s role in explaining China’s model abroad.[5][10] **Why it matters:** The event links CMG’s external propaganda mission to Pakistan’s political and strategic relationship with China, reinforcing Beijing’s governance narrative in a key partner state.\n\n- **Shen’s Ghana governance address was amplified internationally.** At a CMG-hosted Accra dialogue, Shen argued that understanding China requires understanding the Communist Party and said CMG would explain the party’s successes and governance experience to global audiences.[1][3] **Why it matters:** The message illustrates Shen’s role in exporting a party-centered account of China’s development, particularly across the Global South.\n\n- **CMG continued coordinated governance messaging across partner countries.** Related CMG dialogues in Moscow, Kuwait, and Uruguay used Shen’s video addresses to present Communist Party governance as an alternative to Western political models and to promote programs centered on Xi Jinping’s governing thought.[4][6][7] **Why it matters:** The synchronized format expands Shen’s influence over China’s international information ecosystem and supports ideological outreach across Russia, the Middle East, and Latin America."
+    },
+    {
+      "name": "Luiz Inácio Lula da Silva",
+      "domain": "Head Of State, Brazil",
+      "raw_news": "- **Fiscal package advances:** Brazil’s Senate approved a package combining spending restraints and revenue measures that could improve public finances by up to 60 billion reais in 2027; it now moves to the lower house.[2] **Why it matters:** The vote is a major test of Lula’s ability to restore market confidence and preserve room for social spending while addressing debt concerns.\n\n- **Second fiscal package authorized:** Lula authorized his economic team to submit additional measures targeting mandatory spending, with the stated aim of strengthening public finances and creating conditions for lower interest rates.[3] **Why it matters:** The move signals a shift toward fiscal consolidation, potentially strengthening Brazil’s credibility in global capital markets but risking tension with Lula’s spending commitments.\n\n- **Finance-minister uncertainty deepens:** Former Finance Minister Fernando Haddad told Lula he is unlikely to join the new cabinet, while Lula continues weighing replacements for the finance portfolio.[1] **Why it matters:** The choice will signal whether Lula prioritizes fiscal discipline or a more politically expansive economic agenda, affecting investor confidence and Brazil’s financial influence.\n\n- **Global South activism faces strategic pressure:** An analysis published during the period said Brazil is expected to maintain BRICS participation and economic diversification, while questioning whether domestic and regional priorities will reduce Lula’s Global South activism.[4] **Why it matters:** Any retrenchment could weaken Lula’s role as a bridge between advanced economies and the Global South, while continued BRICS engagement would preserve Brazil’s influence over debates on monetary and financial-system reform."
+    },
+    {
+      "name": "Bola Ahmed Tinubu",
+      "domain": "Head Of State, Nigeria",
+      "raw_news": "- **State-police bill advances (Nov. 18):** Tinubu received the constitutional-amendment bill establishing state police after all 36 state legislatures approved it; he said he would consult the attorney-general before deciding whether to sign it.[3][5][8] **Why it matters:** The measure could significantly reshape Nigeria’s internal-security architecture and strengthen Tinubu’s response to insurgency and kidnapping, while testing federal–state power-sharing.\n\n- **Security pledge in Maiduguri (Nov. 25):** Tinubu promised to restore peace in insurgency-hit northeastern Nigeria as military operations intensify in Borno and other affected areas.[1][2] **Why it matters:** Security performance is central to his domestic legitimacy and Nigeria’s credibility as a regional power, particularly as Abuja seeks to project leadership across Africa and the wider Global South.\n\n- **Push for results-driven diplomacy:** Tinubu’s foreign-affairs administration advanced reforms aimed at making overseas missions more accountable and aligning diplomacy with national-security and economic priorities.[4][6] **Why it matters:** The initiative supports Nigeria’s bid for greater strategic autonomy and a more transactional, influence-oriented role across the Global South, the African Union, the UN and other partnerships.\n\n- **Strategic-autonomy framework reaffirmed:** Foreign-affairs officials under Tinubu emphasized economic diplomacy, citizen diplomacy and partnerships spanning the Atlantic, Global South, UN, AU and Commonwealth.[4][9] **Why it matters:** This signals an effort to broaden Nigeria’s external options and strengthen its position as a middle power rather than relying on a single geopolitical bloc."
+    },
+    {
+      "name": "Paul Singer",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "Only **two items** in the available results fall within roughly November 18–25, 2026; neither indicates a new policy, diplomatic, or military action by Paul Singer.\n\n- **Elliott’s reported Nasdaq hedges drew attention.** A November 25 report said Elliott had disclosed substantially larger Nasdaq-100 put positions, alongside some call exposure, ahead of the technology-stock selloff.[2] **Why it matters:** The positioning reinforces Singer’s influence as a prominent voice on market fragility and signals that Elliott was actively managing systemic technology and valuation risk.\n\n- **Singer’s political fundraising network was linked to JD Vance’s prospective 2028 effort.** Reporting updated November 25 identified Singer among donors being cultivated as Vance builds Republican financial support.[9] **Why it matters:** This could extend Singer’s influence from financial markets into future U.S. economic-policy debates, but the report describes donor outreach rather than a formal commitment or policy decision.\n\nNo other qualifying hard-news event involving Singer was identified in the available results for November 18–25; the remaining items concern earlier warnings, routine portfolio filings, or reporting outside the specified period."
+    },
+    {
+      "name": "Johann Rupert & family",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "- **Remgro board challenge:** Foreign pension funds and proxy adviser ISS opposed Johann Rupert’s re-election as Remgro chairman, prompting the company to plan the replacement of two long-serving directors before its November 30 AGM.[1][7] **Why it matters:** Rupert’s family is expected to secure the vote with roughly 43% of voting rights, but the dissent signals growing pressure on his governance influence and board independence.\n\n- **Richemont succession signal:** Rupert said he personally persuaded his son Anton to join Richemont and described him as a “chief future officer”; he also indicated he would not remain chairman in five years.[2][3] **Why it matters:** The remarks publicly strengthen the family’s succession pathway at the Cartier owner while clarifying that leadership transition is being planned rather than imminent.\n\n- **Anton Rupert’s formal role:** Anton Rupert was confirmed as Richemont’s non-executive co-deputy chairman, with responsibility for strategic product and communications affairs.[10] **Why it matters:** The appointment gives the family’s next generation a more visible governance and strategic role in one of its core global assets.\n\n- **Richemont market pressure:** Richemont reportedly lost about R65.8 billion in market value in one session after jewelry-sales growth missed analyst expectations.[5] **Why it matters:** The decline exposes the financial sensitivity of Rupert’s luxury-goods platform to slowing demand and could increase scrutiny of management and succession decisions."
+    },
+    {
+      "name": "Sunil Mittal",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "The most significant hard-news development was Mittal’s push for India to retain sovereign control over satellite communications as Starlink and OneWeb compete for market access.\n\n- **India’s satellite “kill switch” demand:** Mittal said India should control the ability to disable satellite networks operating on its territory and avoid dependence on a single provider.[2][3] **Why it matters:** This positions him as an advocate of communications sovereignty and strengthens Bharti’s role in India’s strategic competition with foreign satellite operators.\n\n- **Security framing of satcom infrastructure:** Mittal argued that satellite communications are increasingly relevant to warfare and that countries should retain control over networks within their borders.[6] **Why it matters:** The statement elevates Bharti’s OneWeb interests from a commercial licensing dispute to a national-security and geopolitical issue.\n\n- **Bharti’s potential OneWeb stake increase:** Reports indicated that Bharti Group is open to increasing its stake in Eutelsat OneWeb to as much as 30%, while ruling out majority control.[1][9] **Why it matters:** A larger stake could give Mittal greater influence over a strategically important, non-US/non-Chinese satellite network serving India and other Global South markets.\n\n- **OneWeb approval remains delayed in India:** Mittal pressed for approval of Eutelsat OneWeb’s Indian satellite-broadband service, saying the process had already taken years.[5] **Why it matters:** Regulatory delay limits Bharti’s ability to establish an early strategic position against Starlink while India determines the balance between domestic control, foreign investment and connectivity competition.\n\n- **Independent satellite-network strategy:** Mittal’s broader OneWeb strategy is described as building a global satellite-internet network independent of both US and Chinese systems.[8] **Why it matters:** This supports India’s middle-power positioning by offering a potential communications alternative for countries seeking infrastructure diversification beyond the dominant US-China technology rivalry."
+    },
+    {
+      "name": "Luis Abinader",
+      "domain": "Head Of State, Dominican Republic",
+      "raw_news": "- **UAE strategic and economic partnership:** At the World Governments Summit regional dialogue in Cap Cana, Abinader promoted deeper UAE–Dominican cooperation in investment, logistics, free zones, trade, tourism and artificial intelligence, while backing efforts toward a direct Dubai–Dominican Republic flight.[3][5][7] **Why it matters:** The initiative strengthens the Dominican Republic’s positioning as a Caribbean–Middle East bridge and could attract capital and infrastructure partnerships.\n\n- **New cooperation agreements with the UAE:** Abinader witnessed the launch of initiatives and memorandums covering AI, digital education, tourism, government expertise and capacity-building.[5] **Why it matters:** Converting the UAE relationship into formal projects gives his administration concrete economic-diplomacy deliverables beyond political statements.\n\n- **Expansionary budget revision:** The Senate approved a second 2026 budget rewrite, adding RD$54.1 billion in spending and raising the deficit target from 3.24% to 4.2% of GDP; the measure awaits Abinader’s signature.[10] **Why it matters:** Signing it would give the government more room for fuel, electricity and public-investment spending, but expose Abinader to greater scrutiny over fiscal discipline and debt.\n\n- **WHO engagement on global health:** Abinader met WHO Director-General Tedros Adhanom Ghebreyesus to discuss global health challenges.[1] **Why it matters:** The meeting reinforces his government’s international profile and provides a platform for cooperation on health policy, though no major binding decision was reported.\n\n- **Positioning as a regional convening power:** Abinader used the Cap Cana summit to call for the dialogue to become an annual mechanism linking Latin America, the Caribbean and the Middle East.[7] **Why it matters:** Institutionalizing the forum could expand his diplomatic influence and increase the Dominican Republic’s role in regional agenda-setting."
+    },
+    {
+      "name": "Gabriel Boric",
+      "domain": "Head Of State, Chile",
+      "raw_news": "- **Joined the International Capital Tax Commission (ICRICT) — 18 November.** Former President Gabriel Boric became a commissioner of the group, co-chaired by economists Jayati Ghosh and Joseph Stiglitz, which advocates international tax reform.[1][2] **Why it matters:** This extends Boric’s influence into Global South debates on tax justice and multilateral economic governance, though it is no longer an official state role.\n\n- **No verified hard-news event involving Boric as Chile’s sitting head of state was identified during 18–25 November 2026.** The available reporting explicitly describes him as former president, indicating that the premise that he currently heads Chile is outdated.[1][2] **Why it matters:** His post-presidential international role should not be treated as evidence of current Chilean government policy or diplomatic positioning.\n\n- **Chile pursued an energy-integration initiative with Argentina, but reporting attributes it to the current government rather than Boric.** Chile signaled interest in serving as a Pacific export route for Argentina’s Vaca Muerta oil and gas, with officials planning a December meeting to advance cooperation.[7] **Why it matters:** This could strengthen Chile’s regional energy-statecraft position, but it cannot be credited to Boric without evidence of his involvement."
+    },
+    {
+      "name": "Andrew Forrest & family",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "- **Squadron Energy proposed Australia’s largest battery.** Forrest’s renewable-energy arm outlined a 1,000 MW, up-to-8,000 MWh battery near Lithgow, New South Wales.[2] **Why it matters:** The project would materially expand Forrest’s influence over Australian firming capacity and electricity-market transition policy.\n\n- **Fortescue’s internal and ownership conflicts intensified.** Reporting described simultaneous power struggles involving Andrew Forrest, estranged wife Nicola Forrest—who together control about 37% of Fortescue—and the company’s executive leadership.[5] **Why it matters:** The disputes could constrain Forrest’s control over the mining group and complicate execution of his decarbonisation strategy.\n\n- **Forrest renewed calls to reduce mining diesel tax credits.** He backed a campaign to wind back fuel subsidies for large mining companies.[1] **Why it matters:** The position aligns his public climate agenda with a potentially consequential challenge to entrenched mining-sector policy and operating economics.\n\n- **Minderoo-backed policy proposals drew backlash over aviation fuel costs.** A Grattan Institute report supported by Forrest’s foundation advocated clean aviation fuels and broader oil-use reductions that critics said could substantially increase airfares.[3][9] **Why it matters:** The controversy tests Forrest’s ability to shape transition policy while exposing tensions between climate advocacy, distributional costs and his own high-emissions travel profile.\n\n- **Forrest attacked Donald Trump and urged investors to stay the course at Fortescue’s AGM.** He attributed pressure on the company’s share price partly to Trump and criticised market pessimism.[1] **Why it matters:** The intervention linked Fortescue’s corporate performance to geopolitical and trade-policy uncertainty while signalling that Forrest intends to retain strategic direction amid investor pressure."
+    },
+    {
+      "name": "Ayatollah Ali Khamenei",
+      "domain": "Iran / Supreme Leader of the Islamic Republic of Iran",
+      "raw_news": "No verified **new activity by Ayatollah Ali Khamenei** appears to have occurred during November 18–25, 2026. Available reporting indicates he was killed in the opening strikes of the Iran war in February 2026, and his son Mojtaba Khamenei subsequently became supreme leader.[3][4][8][10]\n\n- **Succession to Mojtaba Khamenei remained the central development:** Reporting identifies Mojtaba Khamenei as the successor after Ali Khamenei’s death.[8][10] **Why it matters:** The transition preserves clerical–security continuity while transferring the office’s authority to a younger member of the Khamenei family.\n\n- **Iranian authorities and allied groups continued memorializing Ali Khamenei as a “martyred” leader:** Iran’s official leader website and AnsarAllah published condolence and martyrdom messages on November 25.[1][5][6] **Why it matters:** The martyrdom narrative helps legitimize the succession and sustain ideological cohesion across Iran’s aligned regional network.\n\n- **Reports continued to frame the leadership transition within the unresolved Iran–Israel–United States conflict:** Coverage described Ali Khamenei’s death as creating uncertainty over the Islamic Republic’s future and increasing regional-instability risks.[4] **Why it matters:** His removal weakened the established command structure and made regime consolidation under Mojtaba Khamenei a central geopolitical issue."
+    },
+    {
+      "name": "Mathias Cormann",
+      "domain": "Australia / Secretary-General, Organisation for Economic Co-operation and Development (OECD)",
+      "raw_news": "- **Thailand accelerates OECD accession ambitions (23 November):** During an official visit, Cormann endorsed Thailand’s determination to target OECD membership by 2028 while stressing that accession standards would remain rigorous.[7] **Why it matters:** It positions Cormann as a gatekeeper of institutional expansion and links OECD membership to market-oriented reform and Western-aligned economic governance.\n\n- **Indonesia advances OECD accession reviews (25 November):** Cormann’s Jakarta visit focused on Indonesia’s progress across 25 policy areas, with officials reporting that roughly 80% of technical reviews had been completed.[4][10] **Why it matters:** Advancing Indonesia’s accession would broaden the OECD’s Indo-Pacific footprint and strengthen Cormann’s influence over a major emerging economy’s regulatory and economic reforms.\n\n- **Indonesia economic survey scheduled under Cormann’s leadership (24–26 November):** The OECD announced that Cormann would present its 2026 Indonesia Economic Survey alongside Indonesian economic ministers.[8] **Why it matters:** The event gives him a platform to shape policy debate on growth, development and semiconductor-sector strategy in a strategically important economy.\n\n- **Cormann’s second OECD term confirmed through 2031 (reported 23 November):** The OECD Council’s reappointment keeps him as secretary-general for a second and final term.[1][2] **Why it matters:** The renewal secures continuity for his agenda on institutional cohesion, economic coordination and OECD expansion during a period of geopolitical and financial stress."
+    },
+    {
+      "name": "Droupadi Murmu",
+      "domain": "Head Of State, India",
+      "raw_news": "No major hard-news developments tied to global monetary order, financial architecture, or Global South realignment were reported for President Droupadi Murmu during 18–25 November 2026. The available record shows mainly routine ceremonial and protocol activity:\n\n- **Nepal’s prime minister met President Murmu on 23 November.** The meeting was a diplomatic engagement, but no new agreement, policy decision, or strategic initiative was reported.[1] **Why it matters:** It indicates continued high-level India–Nepal contact, though the available reporting does not show a substantive shift in bilateral alignment.\n\n- **Bulgaria’s foreign minister called on Murmu on 20 November.** The interaction was a formal diplomatic meeting, with no announced economic, security, or financial initiative.[1] **Why it matters:** It maintained India’s engagement with a European middle power but produced no documented change in India’s international positioning.\n\n- **Three foreign envoys presented credentials to Murmu on 19 November.** The event formalized diplomatic relations with their respective states, but no policy outcomes were disclosed.[1] **Why it matters:** It reflects routine expansion or maintenance of India’s diplomatic network rather than a significant geopolitical realignment.\n\n- **Murmu visited Odisha on 24–25 November and addressed the Bali Jatra festival.** Her remarks highlighted Odisha’s maritime history and India–Indonesia cultural and trade ties, but no new trade or financial measure was announced.[1][2] **Why it matters:** The event supported India’s maritime and civilizational outreach toward Southeast Asia, though its direct impact on Global South alignment was limited.\n\n- **The President hosted or attended domestic institutional events, including the SRCC centenary ceremony and a medical-convocation ceremony.** These appearances involved public statements on education and professional ethics rather than hard policy decisions.[1] **Why it matters:** They had little bearing on Murmu’s influence over India’s external economic or geopolitical strategy, which is primarily shaped by the executive government."
+    },
+    {
+      "name": "Jim Walton & family",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "No major qualifying hard-news events involving Jim Walton or the Walton family were identified for **November 18–25, 2026**. The available coverage was largely financial, local real-estate, or profile material rather than policy, geopolitical, military, diplomatic, or major public-action news.\n\n- **Walton heirs’ wealth rose sharply as Walmart shares advanced.** Jim Walton’s estimated fortune increased by about $3.68 billion to $157 billion on November 24, while Alice and Rob Walton also gained billions.[8] **Why it matters:** The rise reinforces the family’s exceptional financial power and their continuing influence as Walmart’s dominant shareholder bloc.\n\n- **Walton heirs moved ahead of Larry Ellison in billionaire rankings.** A decline in Oracle’s share price pushed Ellison below Jim, Alice, and Rob Walton in global wealth rankings.[7] **Why it matters:** This underscores the scale and durability of the Walton family’s economic position, though it reflects market valuation rather than a new strategic action.\n\n- **A Jim Walton–owned family development group acquired Bentonville Square properties.** Blue Crane, the real-estate arm of Runway Group led by Jim Walton’s sons Steuart and Tom, was associated with transactions totaling $13.54 million for an office building and parking garage.[4] **Why it matters:** The purchase expands the family’s local real-estate footprint and may strengthen its role in shaping downtown Bentonville’s commercial development.\n\n- **Blue Crane advanced downtown Springdale projects.** A report identified the company as working on projects in Springdale and noted that its principals are Jim Walton’s sons.[2] **Why it matters:** The activity indicates continued intergenerational expansion of Walton influence beyond Walmart into Northwest Arkansas’s urban and commercial development."
+    },
+    {
+      "name": "Patrick Collison",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "No more than two significant hard-news developments involving Patrick Collison were identified for **November 18–25, 2026**:\n\n- **Stripe reportedly pursued a $200 billion valuation through an employee-share buyback.** The move would give employees and early investors liquidity while marking a sharp increase in Stripe’s implied value.[3] **Why it matters:** It reinforces Collison’s influence over one of the world’s most valuable private fintech companies and strengthens his economic standing ahead of any eventual public offering.\n\n- **Disclosure of Collison’s payment for a senior U.S. State Department official’s $11,900 Mediterranean trip remained under scrutiny.** The Washington Post’s report was updated on November 25, and coverage continued examining the ethical and influence implications of the gift.[1][5] **Why it matters:** The episode raises questions about the access and reputational risks created when a major technology executive finances travel for a senior foreign-policy official, even where no business meetings were reported."
+    },
+    {
+      "name": "Edward Johnson, IV.",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "No significant hard-news events involving **Edward Johnson IV** were identified during approximately **November 18–25, 2026**.\n\n- **No policy, geopolitical, military, diplomatic, or major public-statement developments surfaced.** Available coverage primarily updated his estimated wealth and profile information, including Forbes listing him at approximately **$16.3 billion**.[3] This affects visibility and rankings, but does not indicate a substantive change in his influence or position.\n- **Bloomberg updated his billionaire profile and estimated his net worth at about $15.7 billion as of November 24.**[2] The update reflects financial valuation rather than a reported strategic move by Johnson or Pembroke Real Estate.\n- **A local municipal agenda referenced an Edward Johnson IV property in Altoona, Pennsylvania, on November 19.**[4] This appears to concern routine property administration and does not meet the threshold for a significant development affecting his broader influence or position."
+    },
+    {
+      "name": "Mohammed VI of Morocco",
+      "domain": "Head Of State, Morocco",
+      "raw_news": "- **Defense-industry financing launched (Nov. 18–25):** King Mohammed VI backed a national “Morocco Offer” and defense-and-security industry roadmap, allocating MAD 4 billion (€366 million) through the Hassan II Fund and then overseeing agreements to mobilize private and financial-sector support.[2][3][4] **Why it matters:** The move advances Morocco’s bid for strategic autonomy, creates an indigenous arms-production base, and strengthens its role as a middle-power security partner in Africa and beyond.\n\n- **Defense roadmap formalized through public-private agreements (Nov. 25):** Mohammed VI chaired the signing of two framework agreements covering financing and implementation of the national defense-industry plan through 2035.[1][4] **Why it matters:** Bringing domestic capital and industry into defense production could reduce reliance on foreign suppliers while positioning Morocco as an exporter and industrial hub for Global South markets.\n\nNo other clearly substantiated hard-news developments involving Mohammed VI within the specified seven-day window were identified in the available results."
+    },
+    {
+      "name": "William Ding",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "- **China’s offshore-trust tax crackdown may affect William Ding.** Reports said Beijing had collected more than 160 billion yuan (\\$24 billion) in back taxes from an offshore-trust crackdown, with Ding among wealthy Chinese individuals who could be affected.[6] **Why it matters:** The campaign increases regulatory and fiscal pressure on Ding’s personal wealth and reinforces the Chinese state’s leverage over major private entrepreneurs.\n\n- **NetEase reported weaker-than-expected third-quarter results.** On November 19, NetEase reported RMB27.85 billion in revenue and adjusted earnings of RMB14.21 per share, below market expectations; Ding issued the company’s earnings statement as CEO.[1][8] **Why it matters:** The results could constrain Ding’s financial and strategic latitude as NetEase competes in China’s tightly regulated technology and gaming sector.\n\n- **Ding warned that China’s AI-driven short-drama market threatens gaming engagement.** During NetEase’s earnings call, he said rapidly expanding AI-powered short-form dramas could divert users’ time from games.[2] **Why it matters:** The statement highlights intensifying domestic competition for digital attention and places Ding at the intersection of China’s AI-content expansion and its regulated entertainment economy."
+    },
+    {
+      "name": "Igor Sechin",
+      "domain": "Russia / Rosneft CEO and leader of the Siloviki faction",
+      "raw_news": "- **Putin convened the Presidential Commission for Strategic Development of the Fuel and Energy Sector on November 24, with Sechin serving as executive secretary and presenting to the meeting.** This reinforces Sechin’s direct institutional access to Putin and his role in shaping Russia’s strategic energy policy.[3]\n\n- **At Rosneft’s annual shareholder meeting, Sechin said the company still holds stakes in several European plants.** The disclosure indicates that Rosneft retains residual economic leverage inside Europe despite sanctions and decoupling efforts, supporting Sechin’s influence over the company’s external assets.[1]\n\n- **Sechin reported that Rosneft remained the world’s second-largest publicly traded hydrocarbon producer at the end of 2025 and highlighted a new drilling business with 340 rigs.** The figures strengthen his case for Rosneft’s strategic importance and for continued state backing of its production capacity.[2]\n\n- **Sechin forecast that global oil consumption could reach 20 million barrels per day by 2050.** The projection publicly contests rapid-transition narratives and supports Sechin’s influence as an advocate of long-term oil demand and continued Russian hydrocarbon investment.[4]\n\n- **The United Kingdom added Rosneft’s Vostok Oil project to its sanctions list, alongside shadow-fleet vessels and LNG carriers.** The move directly targets one of Sechin’s flagship growth projects, increasing pressure on its financing, logistics, and export ambitions while making sanctions resistance central to his position.[5]"
+    }
+  ],
+  "ps_assemblies_fired": {
+    "PS-01": [
+      "CA-113",
+      "CA-118",
+      "CA-030",
+      "CA-015",
+      "CA-037"
+    ],
+    "PS-03": [
+      "CA-141",
+      "CA-008",
+      "CA-299"
+    ],
+    "PS-04": [
+      "CA-063",
+      "CA-198",
+      "CA-315"
+    ],
+    "PS-05": [
+      "CA-128",
+      "CA-270",
+      "CA-120"
+    ]
+  },
+  "assemblies_spontaneous": [
+    "CA-084",
+    "CA-338"
+  ],
+  "neurons_conscious": [
+    "Donald Trump",
+    "Petr Pavel",
+    "Ursula von der Leyen",
+    "Frank-Walter Steinmeier",
+    "Bongbong Marcos",
+    "Pete Hegseth",
+    "Tim Cook",
+    "Morris Chang",
+    "Brian Roberts",
+    "Dario Amodei"
+  ],
+  "neurons_spontaneous": [
+    "Shen Haixiong",
+    "Luiz Inácio Lula da Silva",
+    "Bola Ahmed Tinubu",
+    "Paul Singer",
+    "Johann Rupert & family",
+    "Sunil Mittal",
+    "Luis Abinader",
+    "Gabriel Boric",
+    "Andrew Forrest & family",
+    "Ayatollah Ali Khamenei",
+    "Mathias Cormann",
+    "Droupadi Murmu",
+    "Jim Walton & family",
+    "Patrick Collison",
+    "Edward Johnson, IV.",
+    "Mohammed VI of Morocco",
+    "William Ding",
+    "Igor Sechin"
+  ],
+  "neurons_skipped": [
+    "Xi Jinping",
+    "Vladimir Putin",
+    "Li Qiang",
+    "Ali Khamenei",
+    "Salman bin Abdulaziz Al Saud",
+    "Scott Bessent",
+    "Mark Rutte",
+    "Cai Qi",
+    "Kazuo Ueda",
+    "Mohammed Bin Zayed Al Nahyan",
+    "Jerome Powell",
+    "Tahnoun bin Zayed Al Nahyan",
+    "Zhang Youxia",
+    "Mohan Bhagwat",
+    "Mark Zuckerberg",
+    "Amancio Ortega",
+    "Pan Gongsheng",
+    "Elon Musk",
+    "Volodymyr Zelenskyy",
+    "Subrahmanyam Jaishankar",
+    "Claudia Sheinbaum",
+    "Christopher Cavoli",
+    "Marco Rubio",
+    "Wang Yi",
+    "Satya Nadella",
+    "C.C. Wei",
+    "Sundar Pichai",
+    "Pony Ma (Ma Huateng)",
+    "Christophe Fouquet",
+    "Ren Zhengfei",
+    "Yoweri Museveni",
+    "Robin Zeng",
+    "Hibatullah Akhundzada",
+    "Alexander Lukashenko",
+    "Pope Francis (Jorge Mario Bergoglio)",
+    "Ivan Glasenberg",
+    "Larry Fink",
+    "Tamim bin Hamad Al",
+    "Valery Gerasimov",
+    "Recep Tayyip Erdoğan",
+    "Abigail Johnson",
+    "Jay Y. Lee",
+    "Stanley Druckenmiller",
+    "Rupert Murdoch & family",
+    "Prabowo Subianto",
+    "Kim Jong-un",
+    "Ajay Banga",
+    "Christine Lagarde",
+    "Shavkat Mirziyoyev",
+    "Charles Koch & family",
+    "Yuri Kovalchuk",
+    "Kristalina Georgieva",
+    "Henry Kravis",
+    "Khaldoon Khalifa Al Mubarak",
+    "António Guterres",
+    "Andrei Belousov",
+    "Bill Gates",
+    "Lisa Su",
+    "Yuri Kovalchuk & family",
+    "Sergei Lavrov",
+    "Nikolai Patrushev",
+    "Jensen Huang",
+    "Bernard Arnault & family",
+    "Sam Altman",
+    "Ilham Aliyev",
+    "Gautam Adani",
+    "Abdel Fattah el-Sisi",
+    "Cristiano Amon",
+    "Mustafa Suleyman",
+    "Demis Hassabis",
+    "Joseph Tsai",
+    "Jeff Bezos",
+    "Larry Ellison",
+    "Frederik X of Denmark",
+    "Rupert Johnson, Jr.",
+    "Cyrus Poonawalla",
+    "Vladimir Bogdanov",
+    "Richard Liu",
+    "Klaus-Michael Kuehne",
+    "Thomas Pritzker",
+    "Tadashi Yanai & family",
+    "William Alexander of the Netherlands",
+    "Félix Tshisekedi",
+    "Eric Yuan & family",
+    "Ken Griffin",
+    "Kumar Birla",
+    "Rafaela Aponte-Diamant",
+    "Alisher Usmanov",
+    "Jose Roberto Marinho",
+    "Alessandra Galloni",
+    "Wang Chuanfu",
+    "Olivier Bouygues",
+    "Hakainde Hichilema",
+    "Francoise Bettencourt Meyers & family",
+    "Elvira Nabiullina",
+    "Warren Buffett",
+    "João Lourenço",
+    "Ma Huateng",
+    "Tô Lâm",
+    "Jamie Dimon",
+    "Andrew Bailey",
+    "Leonid Mikhelson & family",
+    "Zhang Yiming",
+    "Larry Page",
+    "Ray Dalio",
+    "Mukesh Ambani",
+    "Marc Andreessen",
+    "David Rubenstein",
+    "Li Ka-shing",
+    "Len Blavatnik",
+    "Vincent Bolloré & family",
+    "Ilya Sutskever",
+    "Ismail Omar Guelleh",
+    "Taye Atske Selassie",
+    "Marc Benioff",
+    "Savitri Jindal & family",
+    "David Bonderman",
+    "Stephen Feinberg",
+    "Safra Catz",
+    "Hamad bin Jassim bin Jaber Al Thani",
+    "Sergey Brin",
+    "Grand Ayatollah Ali al-Sistani",
+    "Robin Li",
+    "Eric Schmidt",
+    "Tedros Adhanom Ghebreyesus",
+    "Russell M. Nelson",
+    "Martin Lau",
+    "William Ackman",
+    "Charles III",
+    "Gennady Timchenko",
+    "Lai Ching-te",
+    "William Ruto",
+    "Edir Macedo & family",
+    "Pavel Durov",
+    "Melinda French Gates",
+    "Charles Schwab",
+    "Jorge Paulo Lemann & family",
+    "Serdar Berdimuhamedow",
+    "Masayoshi Son",
+    "Michael Dell",
+    "Euisun Chung",
+    "Margarita Louis-Dreyfus & family",
+    "George Roberts",
+    "Salva Kiir Mayardit",
+    "Leon Black",
+    "Anthony Bamford & family",
+    "Theo Albrecht, Jr. & family",
+    "François Pinault & family",
+    "Rodolphe Saadé",
+    "Jonathan Gray",
+    "Vladimir Lisin",
+    "Karl Albrecht Jr. & family",
+    "MacKenzie Scott",
+    "Sheikh Abdulaziz bin Abdullah Al ash-Sheikh",
+    "Miriam Adelson & family",
+    "Michael Froman",
+    "Leo XIV",
+    "Stephen Schwarzman",
+    "Germán Larrea Mota Velasco & family",
+    "Daniela Amodei",
+    "Terry Gou",
+    "Fred Smith",
+    "Shah Karim al-Husayni (Aga Khan IV)",
+    "John Malone",
+    "Evan Spiegel",
+    "Dhanin Chearavanont",
+    "Hamad II of Bahrain",
+    "Hasso Plattner & family",
+    "Alassane Ouattara",
+    "Cindy McCain",
+    "Laurene Powell Jobs & family",
+    "Thomas Frist, Jr. & family",
+    "Dieter Schwarz",
+    "Gianluigi Aponte",
+    "Abdullah II of Jordan",
+    "Donald Horton & family",
+    "Paul Kagame",
+    "Vajiralongkorn",
+    "Alexander Karp",
+    "Paul Tudor Jones, II.",
+    "Stefano Pessina",
+    "Arkady Rotenberg",
+    "Abdelmadjid Tebboune",
+    "Emmerson Mnangagwa",
+    "Rob Walton & family",
+    "Hassanal Bolkiah I of Brunei",
+    "Asif Ali Zardari",
+    "Aziz Akhannouch & family",
+    "Sergio Mattarella",
+    "Michael Bloomberg",
+    "Naruhito",
+    "Samia Suluhu Hassan",
+    "Ngozi Okonjo-Iweala",
+    "Grand Imam Ahmed el-Tayeb",
+    "Javier Milei",
+    "Vladimir Potanin",
+    "Iris Fontbona & family",
+    "Esmail Qaani",
+    "Emmanuel Macron",
+    "Haitham bin Tarik Al Said",
+    "Carlos Slim Helu & family",
+    "Bidzina Ivanishvili & family",
+    "Patriarch Kirill (Vladimir Gundyayev)",
+    "Gustavo Petro",
+    "Daniel Noboa",
+    "Charlene de Carvalho-Heineken & family",
+    "Julia Koch & family",
+    "Ricardo Salinas Pliego & family",
+    "Alain Wertheimer",
+    "Oleg Deripaska",
+    "Pierre Omidyar",
+    "Gina Rinehart",
+    "Hiroshi Mikitani",
+    "Onkar Kanwar",
+    "Isaias Afwerki",
+    "Anthony Wood",
+    "Patrick Drahi",
+    "Antonio Del Valle Ruiz & family",
+    "Susanne Klatten",
+    "Travis Kalanick",
+    "Reed Hastings",
+    "Marijke Mars",
+    "Kim Kardashian",
+    "Gong Hongjia & family",
+    "Jayshree Ullal",
+    "Miuccia Prada",
+    "Antony Ressler",
+    "Andrei Guryev & family",
+    "Ronald Lauder",
+    "Howard Marks",
+    "Mochtar Riady & family",
+    "Micky Arison",
+    "Reinhold Wuerth & family",
+    "Wang Jianlin",
+    "Bassirou Diomaye Faye",
+    "Aneel Bhusri",
+    "Nandan Nilekani",
+    "Mark Suzman",
+    "Fang Hongbo",
+    "Lim Kok Thay",
+    "Wang Xing",
+    "Alfredo Harp Helu & family",
+    "Adi Godrej",
+    "John Doerr",
+    "Liu Hanyuan",
+    "William Lauder",
+    "Nassef Sawiris",
+    "Steve Ballmer",
+    "Cyril Ramaphosa",
+    "Riley Bechtel & family",
+    "Brice Clotaire Oligui Nguema",
+    "Kais Saied",
+    "Phil Knight & family",
+    "John Mars",
+    "Yuri Milner",
+    "Karol Nawrocki",
+    "Prajogo Pangestu",
+    "Daniel Ortega",
+    "Thaksin Shinawatra",
+    "Uday Kotak",
+    "Xiang Guangda",
+    "Andrej Babis",
+    "Lei Jun",
+    "Sheryl Sandberg",
+    "Faisal Bin Qassim Al Thani",
+    "Jeff T. Green",
+    "Charles Liang",
+    "Jiang Rensheng & family",
+    "Liu Yongxing",
+    "Hansjoerg Wyss",
+    "Aliko Dangote",
+    "Changpeng Zhao"
+  ],
+  "spontaneous_cap": 18
+}
