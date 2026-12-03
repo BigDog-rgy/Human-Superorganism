@@ -1,0 +1,505 @@
+{
+  "scope": "us",
+  "week_start": "2026-11-26",
+  "week_end": "2026-12-03",
+  "ps_news_items": [
+    {
+      "id": "DPS-01",
+      "name": "Executive Power Consolidation",
+      "summary": "HUD proposed a headquarters and field reorganization after its workforce fell roughly 29%, signaling continued institutional retrenchment and tighter central control over a smaller bureaucracy.[4] DOGE-era reductions continued to shape agencies even after the initiative’s formal sunset: federal headcount reportedly declined by another 42,000 in 2026, while CISA cuts and DOT IT consolidation pushed agencies toward greater contractor dependence.[2][5] The administration also advanced an executive order strengthening presidential control over federal contractors’ responses to congressional inquiries, a move likely to generate further litigation over executive privilege and contracting authority.[7] Courts remained a meaningful counterweight, including a late-November ruling vacating and declaring unlawful challenged OMB funding conditions tied to HUD programs.[8]\n\n7",
+      "activation_score": 7
+    },
+    {
+      "id": "DPS-02",
+      "name": "AI Dominance Race",
+      "summary": "The week showed **high-intensity compute competition**: Hut 8 announced an 18-year, $7.2 billion lease with an unnamed frontier AI lab, backed by roughly 200 MW of energized capacity.[2][7] Nvidia unveiled Nemotron 4, its first frontier-class open-weight model, broadening the chipmaker’s push into models and agentic software.[2] Amazon released the 1.1-trillion-parameter Ergo 1.0 open-weight agent model, while OpenAI expanded its AWS partnership to bring GPT-6 Cyber to Bedrock.[10] Washington also kept AI dominance tied to national-security policy, with Nvidia CEO Jensen Huang facing congressional scrutiny over the US-China technology race.[9]\n\n8",
+      "activation_score": 8
+    },
+    {
+      "id": "DPS-03",
+      "name": "Judicial Pipeline & Doctrinal Shift",
+      "summary": "The week showed **continued judicial-pipeline throughput**, with Senate Judiciary records reflecting multiple district-court confirmations, including votes on Dec. 1–3, while the federal judiciary’s confirmation listing reached 63 judges as of Dec. 2.[1][3][4][6] The activity appears concentrated in lower federal courts rather than a Supreme Court vacancy or a clearly identified landmark Supreme Court doctrinal ruling; the Supreme Court’s public page lists a recent decision but provides no indication of a major new shift during this window.[10] State-court activity continued, including new Ohio opinions, but the available record does not show a significant national strategic-litigation, amicus-network, or Federalist Society signaling event.[2][5] Overall, this was a **moderately active pipeline week** with incremental institutional entrenchment, not a major doctrinal inflection point.\n\n5",
+      "activation_score": 5
+    },
+    {
+      "id": "DPS-04",
+      "name": "Fiscal-Monetary Stress Cycle",
+      "summary": "The fiscal-monetary stress cycle intensified moderately: markets fully priced a 25-basis-point Fed hike for December 8–9 as inflation remained elevated, with October PCE inflation at 3.8%, well above target.[3][4] Treasury’s updated borrowing plans showed continued heavy financing needs, including $618 billion of expected privately held net marketable borrowing for October–December and roughly $348 billion of net coupon issuance planned for January–March 2027.[2][7] Ten-year yields approached 4.9%, while positive but narrowing curve spreads signaled tighter financial conditions and growing sensitivity to the interaction between Fed restraint and persistent Treasury supply.[4] No major new fiscal legislation or overt Fed–executive confrontation emerged during the week, keeping the episode in the “pressure building” rather than crisis phase.\n\n6",
+      "activation_score": 6
+    },
+    {
+      "id": "DPS-05",
+      "name": "Capital Allocation & Private Power",
+      "summary": "Capital allocation showed **strong momentum**, led by billionaire Azim Premji directing $1.5 billion into Premji Invest’s fifth fund for AI and hardware—an unusually large family-office commitment to strategic technology.[1] Private-market fundraising also remained broad: Invesco Real Estate raised $1.35 billion for Asia-Pacific value-add real estate, GEF secured a $615 million first close for South Asia climate investments, and Churchill raised $1.54 billion in junior debt for sponsor-backed companies.[3][8][9] Private equity continued reshaping operating assets through FTV Capital’s $120 million investment in commercial-property software, Yellow Wood’s $1 billion acquisition of Nestlé’s Holistic Health platform, and Montagu-backed Waystone’s acquisition of TritonLake.[6] The week’s pattern points to capital concentrating simultaneously in AI, infrastructure, private credit, climate transition, and financial-distribution platforms—expanding alternative managers’ influence over strategic industries and public-sector-adjacent markets.\n\n8",
+      "activation_score": 8
+    },
+    {
+      "id": "DPS-06",
+      "name": "Big Tech Regulatory Arbitrage",
+      "summary": "Congressional pressure intensified around **Google’s AI distribution strategy**: nearly 40 House members urged DOJ and FTC to investigate Google’s reported policy of restricting school access to Search when administrators disable student AI tools, alleging monopoly leveraging, unfair practices, and privacy violations.[1][3] The episode illustrates regulatory arbitrage shifting from conventional search antitrust toward control over institutional AI adoption and bundled access. In Europe and the UK, ex ante digital-market oversight also advanced, with the EU updating supervision of designated platforms and the UK CMA publishing a proposed decision in its Microsoft business-software ecosystem investigation, keeping cloud and platform lock-in under active scrutiny.[2][8] Overall, the week showed meaningful momentum but mostly through probes, political demands, and regulatory groundwork rather than a final enforcement decision.\n\n5",
+      "activation_score": 5
+    },
+    {
+      "id": "DPS-07",
+      "name": "Defense-Industrial Expansion",
+      "summary": "The week showed **moderate defense-industrial momentum**, led by a reported $2.8 billion Boeing KC-46A Lot 13 modification for 15 tankers, including mission-support systems and technical licenses.[3] The Pentagon’s contracting agenda also continued shifting toward fewer acquisition and cost-accounting requirements, while preserving deeper access to contractor pricing data—potentially lowering compliance barriers for suppliers but increasing oversight of sole-source and high-risk work.[4][8] Congress remained divided over proposed restrictions on contractor stock buybacks and dividends, highlighting an unresolved effort to condition defense awards on production investment and delivery performance.[1] A December 11 continuing-resolution deadline added uncertainty to near-term federal contracting plans, constraining the execution of broader industrial-base expansion.[2]\n\n5",
+      "activation_score": 5
+    },
+    {
+      "id": "DPS-08",
+      "name": "Information Environment Contestation",
+      "summary": "India’s Congress sued Meta over automated takedowns of opposition content, intensifying conflict over government-directed moderation; Meta restricted more than 5.4 million posts in India during the first half of 2026, versus roughly 70,000 in all of 2025.[4] Australia’s parliament approved major platform rules requiring algorithm opt-outs and stronger protections for minors, signaling continued legislative pressure on recommender systems.[5] Pakistan pressed social-media firms to establish local offices and help shape rules around “local peculiarities,” potentially expanding state leverage over platform governance.[1] Elon Musk’s appeal of a $2.6 billion Twitter shareholder verdict kept billionaire ownership and accountability in the platform sphere politically salient.[2]\n\n7",
+      "activation_score": 7
+    },
+    {
+      "id": "DPS-09",
+      "name": "Energy Transition & Security",
+      "summary": "Congress passed the Bipartisan American Affordability and Jobs Act, the most consequential U.S. energy legislation in years, streamlining environmental reviews, limiting litigation delays, accelerating transmission, and requiring data centers to shoulder more grid-upgrade costs.[1][4][10] The law is designed to unlock more than $1 trillion in infrastructure investment and could benefit renewables and transmission while also facilitating natural-gas pipelines, mining, and other fossil-fuel projects.[1][4] The immediate structural shift is therefore not a technology winner but faster infrastructure deployment, with implementation through FERC and federal agencies determining whether clean-energy projects or gas capacity move first.[2][10] Fusion also gained policy attention as experts pressed for expanded federal infrastructure investment to support commercialization in the 2030s and serve future AI load.[6]\n\n9",
+      "activation_score": 9
+    },
+    {
+      "id": "DPS-10",
+      "name": "Coalition Machinery & Electoral Infrastructure",
+      "summary": "Congressional transparency efforts were the clearest structural development: Sen. Adam Schiff introduced the **Sunlight on SuperPACs Act**, which would require political ads to identify the top three donors contributing at least $5,000 to the sponsoring super PAC.[1] The week also centered on post-election financial accountability, with the FEC’s December 3 deadline for 30-day post-general reports covering PACs, super PACs, and other political committees.[6][9] On ballot access, Alabama began recalculating signature requirements for minor-party candidates, while state election authorities continued publishing 2026 qualification rules—indicating administrative consolidation rather than a major new coalition realignment.[7][3] Overall, activity was moderate, driven by disclosure and compliance infrastructure more than new donor-network or party-apparatus mobilization.\n\n5",
+      "activation_score": 5
+    }
+  ],
+  "assembly_news_items": [
+    {
+      "id": "CA-154",
+      "name": "Helion Energy",
+      "ps_memberships": [
+        "DPS-09"
+      ],
+      "raw_news": "Helion secured a Commerce Department letter of intent for up to **$175 million** in federally supported domestic production of pulsed-power semiconductors, linking its fusion program to U.S. supply-chain and energy-security priorities.[2]\n\nThe company also appears to have softened Orion’s commercial timeline: its public target now says “initial operations” in 2028, while a Helion executive indicated full 50-megawatt output may not arrive until 2029–2030, complicating its Microsoft power agreement.[1][6]\n\nSeparately, Sam Altman reportedly left Helion’s board as OpenAI explored a potential strategic partnership, a significant governance change involving the startup’s lead investor.[5]"
+    },
+    {
+      "id": "CA-057",
+      "name": "Energy Transfer LP",
+      "ps_memberships": [
+        "DPS-09"
+      ],
+      "raw_news": "Energy Transfer agreed to acquire Vaquero Midstream for $2.63 billion, adding three gas-processing plants and associated pipeline infrastructure in the Southern Delaware Basin and strengthening its Permian position.[3] The company also reached a final investment decision on the 215-mile South Mississippi Pipeline, backed by 20-year firm transportation agreements, with planned capacity of up to 1.2 Bcf/d.[2][10] Energy Transfer advanced its gas-network expansion by completing Rover compression and metering upgrades tied to a 15-year Marcellus producer contract adding 250,000 MMBtu/d of firm volumes.[2] It also signed a natural-gas supply agreement with CloudBurst Data Centers to support development in Central Texas, linking its infrastructure to rising data-center power demand.[8]"
+    },
+    {
+      "id": "CA-184",
+      "name": "East Resources",
+      "ps_memberships": [
+        "DPS-09"
+      ],
+      "raw_news": "No significant hard-news developments involving **East Resources** were identified for November 26–December 3, 2026. Available coverage consists mainly of background profiles recounting Terry Pegula’s 2010 sale of the company’s assets to Royal Dutch Shell for $4.7 billion, not new decisions, transactions, legal actions, alliances, or energy-market moves.[1][2] The similarly named East Star Resources is a separate company and should not be conflated with Pegula’s former natural-gas business.[8][9]"
+    },
+    {
+      "id": "CA-019",
+      "name": "Koch Industries",
+      "ps_memberships": [
+        "DPS-05",
+        "DPS-09"
+      ],
+      "raw_news": "Koch-Glitsch acquired EGS Systems, adding separation technology used in refining, gas processing, and geothermal applications—an expansion aligned with emerging energy markets.[1] Koch Supply & Trading also agreed to sell an 85,000-barrel-per-day condensate splitter in Rotterdam to Vitol, indicating portfolio repositioning in European energy infrastructure.[2] Separately, Koch’s Canadian oil-sands subsidiary sought to withdraw from a Muskwa-region project, citing economic and regulatory uncertainty.[2]"
+    },
+    {
+      "id": "CA-098",
+      "name": "Breakthrough Energy Ventures",
+      "ps_memberships": [
+        "DPS-09",
+        "DPS-05"
+      ],
+      "raw_news": "Breakthrough Energy Ventures led STOKE Space Technologies’ $65 million Series A on Dec. 3, joined by Spark Capital, Point72 Ventures, Toyota Ventures, Alameda Research, and Global Founders Capital—an expansion into reusable launch infrastructure with strategic co-investors.[3] Reliance Industries separately committed up to $50 million to BEV II, to be invested over eight to ten years, adding major Indian industrial capital to Gates’ climate-investment platform.[8] BEV also launched a $200 million Select Fund II feeder, although no capital had yet been raised as of the reported filing.[4] A reported $68 million stake transfer in BEV involving Saudi Arabia’s Kingdom Holding further signaled growing Gulf-linked ownership interest, though the report’s details were limited.[10]"
+    },
+    {
+      "id": "CA-086",
+      "name": "Dell Technologies",
+      "ps_memberships": [
+        "DPS-02"
+      ],
+      "raw_news": "Dell Technologies and Reflection announced a collaboration to deploy Reflection’s Beam inference stack on Dell AI Factory infrastructure with NVIDIA for secure federal applications, alongside new AI safety and cybersecurity tools.[1] Dell also joined NVIDIA as a founding member of the Open Secure AI Alliance, signaling a deeper role in shaping governance and security standards for enterprise and government AI.[3] The moves follow Dell’s recently raised AI-server forecast and record backlog, reinforcing its alignment with NVIDIA’s infrastructure ecosystem and expanding influence over sovereign and public-sector AI deployment.[2]"
+    },
+    {
+      "id": "CA-174",
+      "name": "Schwarzman College of Computing (MIT)",
+      "ps_memberships": [
+        "DPS-02"
+      ],
+      "raw_news": "MIT’s Schwarzman College of Computing reported several AI-related research advances during the period, but no major policy decision, legal action, alliance, or organizational move affecting the AI power balance was identified. On December 1, researchers announced a memory system that uses large vision-language models to improve smaller robots’ ability to learn complex skills.[1][7] On November 30, MIT researchers unveiled a model designed to determine when AI assistance improves or harms human performance, positioning the work around more effective human–AI collaboration.[1][4] MIT also highlighted Under Secretary for Science Darío Gil’s November 30 remarks on the U.S. Genesis mission, AI acceleration, and education, but the available report describes a public address rather than a new institutional commitment.[1]"
+    },
+    {
+      "id": "CA-060",
+      "name": "Oracle Corporation",
+      "ps_memberships": [
+        "DPS-02",
+        "DPS-06"
+      ],
+      "raw_news": "Oracle escalated its legal fight over AI infrastructure regulation by suing Wisconsin’s Public Service Commission over financial-guarantee requirements for its Port Washington data-center project, while regulators separately halted review of the associated power line.[3] The dispute tests whether states can shift the financial risk of hyperscale AI buildouts onto developers and utilities.[3][6] Oracle’s AI expansion also came under financing pressure: its long-term bonds reportedly yielded above 9% as the company plans roughly $90–95 billion in AI infrastructure spending for the fiscal year ending next May.[10] Oracle’s power and permitting bottlenecks therefore increasingly threaten both its ability to deliver AI capacity and the debt-funded model supporting its cloud expansion.[4][8]"
+    },
+    {
+      "id": "CA-026",
+      "name": "Fidelity Investments",
+      "ps_memberships": [
+        "DPS-05"
+      ],
+      "raw_news": "Fidelity’s most consequential move was signaling plans for a **Hyperliquid exchange-traded fund**, extending its cryptocurrency product strategy into a newer blockchain ecosystem.[8] The firm also announced that customers will be phased into a planned shift toward near-continuous, 23-hour, five-day-a-week trading next year, a major change in market access and operating infrastructure.[5] In legal news, an Ohio appeals court upheld dismissal of a former employee’s lawsuit against Fidelity Investments Institutional Operations, reducing the company’s immediate litigation exposure.[1][2]"
+    },
+    {
+      "id": "CA-121",
+      "name": "Icahn Enterprises",
+      "ps_memberships": [
+        "DPS-05"
+      ],
+      "raw_news": "Icahn Enterprises’ most significant move was maintaining its **$0.50-per-unit quarterly distribution**, its 86th consecutive payout, despite continuing losses and declining equity—reinforcing its capital-allocation strategy while preserving investor support.[4][10] The partnership also completed the approximately **$700 million sale of Pep Boys**, materially changing its operating-asset base and the resources supporting distributions.[3] SEC filings recorded new Icahn ownership disclosures, including a December 2 Schedule 13D/A amendment and filings tied to Carl Icahn’s holdings, but the available results do not establish a broader strategic alliance or control change during the period.[2][5]"
+    },
+    {
+      "id": "CA-115",
+      "name": "Pershing Square Capital Management",
+      "ps_memberships": [
+        "DPS-05"
+      ],
+      "raw_news": "Bill Ackman said Pershing Square is transitioning from an activist hedge fund toward a Berkshire Hathaway–style model, using Howard Hughes and an insurance balance sheet to support acquisitions.[1] He also said new cash distributions are intended to narrow the discount between Pershing Square’s flagship fund and its underlying assets.[1] Ackman publicly forecast a year-end U.S. stock-market rally, arguing hedge funds had reduced positions and could resume buying after the Federal Reserve’s December meeting.[4][5] No new activist campaign, major stake disclosure, alliance, or legal action involving Pershing Square was identified during the period."
+    },
+    {
+      "id": "CA-049",
+      "name": "The Heritage Foundation",
+      "ps_memberships": [
+        "DPS-01",
+        "DPS-10"
+      ],
+      "raw_news": "The strongest documented development is Heritage’s reported **new unity conference**, held November 10–12, where the Project 2025 coalition released two papers on Islam—an organizational effort to reinforce ideological alignment across its conservative network.[6] No clearly reported decisions, legal actions, leadership changes, or electoral-infrastructure moves by Heritage during November 26–December 3 were found in the available results. A scheduled December 10 Heritage event with Deputy Secretary of State Christopher Landau indicates continued access to senior executive-branch officials, but it falls outside the requested seven-day window.[1]"
+    },
+    {
+      "id": "CA-027",
+      "name": "Federal Bureau of Investigation",
+      "ps_memberships": [
+        "DPS-01"
+      ],
+      "raw_news": "The FBI launched a major hiring drive for specialists in cybersecurity, the Middle East, China, and Cuba, an organizational move intended to rebuild analytical capacity amid congressional pressure.[1][5] The bureau also sought at least 60 additional days to justify withholding records tied to an investigation involving Nigerian President Bola Tinubu, extending a high-profile FOIA dispute.[2] Former acting FBI Director Brian Driscoll publicly urged senior officials to resist Trump administration efforts to remove officials and identify employees involved in January 6 investigations, alleging political pressure on bureau personnel.[4] Separately, the FBI’s use of the administration’s NSPM-7 counterterrorism framework had produced more than 200 arrests and 250 indictments, expanding federal enforcement against domestic political targets.[3]"
+    },
+    {
+      "id": "CA-006",
+      "name": "Department of Health and Human Services",
+      "ps_memberships": [
+        "DPS-01"
+      ],
+      "raw_news": "HHS Secretary Robert F. Kennedy Jr. is reportedly receiving expanded autonomy under new White House Chief of Staff Stephen Miller, including greater control over HHS personnel, policy agendas, and direct access to President Donald Trump.[6] Kennedy has moved to consolidate authority over the FDA by appointing Sara Brenner as acting commissioner, reportedly favoring an official prepared to carry out his directives.[6] In federal court, a Maryland judge indicated she may invalidate parts of HHS’s new anti-DEI and “gender ideology” priorities for family-planning grants, creating a potential judicial check on the department’s agenda.[7]"
+    },
+    {
+      "id": "CA-170",
+      "name": "Stand With Crypto",
+      "ps_memberships": [
+        "DPS-10"
+      ],
+      "raw_news": "Stand With Crypto organized a Dec. 1 Capitol Hill outreach in which 24 advocates, students, and chapter presidents delivered a bipartisan message to members of Congress, signaling continued grassroots pressure for crypto legislation.[5] The group also co-hosted a Capitol Hill summit where Democratic Reps. Steven Horsford and Josh Gottheimer called for congressional action on crypto policy as Democrats develop an affordability agenda.[6] Chapter leaders from North Carolina, Florida, and California used the event to emphasize crypto education and electoral engagement ahead of the midterms.[3]",
+      "spontaneous": true
+    },
+    {
+      "id": "CA-114",
+      "name": "Tudor Investment Corp",
+      "ps_memberships": [
+        "DPS-05"
+      ],
+      "raw_news": "Tudor Investment nearly doubled its position in BlackRock’s iShares Bitcoin Trust to 1.36 million shares worth about $64.6 million, according to its Q3 2026 filing.[1][3] The move represents a significant increase in the firm’s institutional exposure to bitcoin, though the stake remained well below its prior peak.[3] Tudor’s broader Q3 filing reported 3,508 positions valued at roughly $76.6 billion, with 559 new positions and 521 exits, indicating substantial portfolio repositioning.[4]",
+      "spontaneous": true
+    }
+  ],
+  "news_items": [
+    {
+      "name": "Sam Altman",
+      "domain": "CEO, OpenAI",
+      "raw_news": "- **OpenAI proposed evolving limits on superintelligence.** On November 30, Sam Altman and Greg Brockman called for AI labs to set capability thresholds tied to demonstrated safety, security, and alignment safeguards, but offered no specific government-enforcement mechanism.[5] **Why it matters:** The proposal positions Altman as a leading voice in shaping frontier-AI governance while preserving industry discretion over implementation.\n\n- **Altman warned that AI is progressing too quickly.** In a November 30 statement, he said AI’s rapid advances are delivering scientific and national-security benefits, including stronger cyber defenses, while arguing that humans must retain control.[4][8] **Why it matters:** The stance lets Altman advocate continued acceleration while presenting OpenAI as a responsible actor in the emerging security competition.\n\n- **OpenAI expanded its energy-sector strategy through an ADNOC–G42 partnership.** The agreement makes ADNOC the first energy company announced to deploy OpenAI frontier technology, with Altman saying more capable AI could help address major energy challenges.[1] **Why it matters:** It strengthens OpenAI’s influence over critical energy infrastructure and links its AI expansion to energy security and industrial deployment.\n\n- **Altman defended AI’s rising electricity demand.** Speaking on December 3, he argued that AI infrastructure’s substantial power consumption should be judged against its potential to help solve global crises.[2] **Why it matters:** The statement reflects growing pressure on Altman to justify OpenAI’s energy footprint as competition for compute and power intensifies.\n\n- **Altman forecast continued acceleration through 2027.** At AWS re:Invent on December 1, he described AI progress as “astonishing” and said future OpenAI models could become humanity’s most capable tools for scientific discovery.[7] **Why it matters:** The claim reinforces his effort to maintain OpenAI’s leadership narrative and rally partners, capital, and infrastructure around an aggressive frontier-AI roadmap."
+    },
+    {
+      "name": "Julia Koch & family",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Movement Musick seeks $50 million in public financing for a $346 million Wichita development.** Chase Koch’s nonprofit is pursuing public financing tools for improvements tied to downtown properties, despite Charles Koch’s longstanding opposition to government incentives.[1] **Why it matters:** The proposal would expand the family’s influence over Wichita’s urban redevelopment while testing its free-market political brand.\n\n- **Koch family financing faces a renewed challenge in Getty Images’ bankruptcy.** Minority shareholders and warrant holders are seeking to block final approval of Koch family debtor-in-possession financing, arguing it could lock in an insider buyout before valuation and competing transactions receive fuller review.[3] **Why it matters:** The dispute puts Koch Equity Development’s control strategy and capital-allocation reputation under direct scrutiny in court.\n\n- **Koch Supply & Trading reportedly cuts jobs during a restructuring.** The global commodity trader eliminated dozens of positions across multiple offices as it reorganizes its business.[4] **Why it matters:** The move signals portfolio adjustment in a core energy-trading operation and may indicate pressure to improve efficiency amid changing commodity-market conditions.\n\n- **Koch Industries’ Canadian oil-sands subsidiary seeks to exit a project.** The subsidiary cited economic and regulatory uncertainty in asking Alberta’s energy regulator to allow withdrawal from the Muskwa-region project.[4] **Why it matters:** A retreat from a fossil-fuel asset would reflect a more selective energy strategy, balancing capital discipline with regulatory and transition risks."
+    },
+    {
+      "name": "Charles Koch & family",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Koch donor network adopts a more muted political posture.** At its late-November retreat, Charles Koch urged donors to work with people who hold different views, as the network emphasized “uniting” rather than confrontation.[2] **Why it matters:** The shift could signal a strategic recalibration of Koch-backed electoral and advocacy operations after years of highly combative conservative politics.\n\n- **Koch Supply & Trading reportedly cuts staff during restructuring.** The commodities-trading unit of Koch Industries reduced headcount across several global offices as it reorganized.[4] **Why it matters:** The move suggests capital discipline and repositioning in a core Koch energy-trading business, potentially affecting the family’s influence in global commodity markets.\n\n- **Koch agrees to sell a Dutch condensate splitter to Vitol.** Vitol reportedly agreed to acquire the 85,000-barrel-per-day Rotterdam facility from Koch Supply & Trading.[4] **Why it matters:** The divestment indicates continued portfolio reshaping in refining and commodity infrastructure rather than straightforward expansion of Koch’s fossil-fuel assets.\n\n- **Koch’s Canadian oil-sands subsidiary seeks to exit a project.** The subsidiary asked Alberta’s regulator to withdraw from the Muskwa-region project, citing economic and regulatory uncertainty.[4] **Why it matters:** The proposed exit reflects a pullback from a politically and economically exposed hydrocarbons investment, with implications for Koch’s energy-transition and resource-risk strategy.\n\nNo other clearly verified hard-news developments involving Charles Koch or his family during the specified seven-day window were found in the available results."
+    },
+    {
+      "name": "Kelcy Warren",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "Kelcy Warren’s only significant hard-news development in the period was a major insider purchase of Energy Transfer units:\n\n- **Bought $18.8 million of Energy Transfer units:** Warren acquired 1 million common units in two transactions—400,000 at $18.63 and 600,000 at $18.94—reported in an SEC Form 4 filed November 30.[1][2]  \n  **Why it matters:** The purchase increased his indirect holdings through Kelcy Warren Partners III to roughly 134.1 million units, reinforcing his financial stake and influence over the midstream energy company.[2][3]\n\nNo other clearly significant policy, legal, geopolitical, or business developments involving Warren were identified in the available results for November 26–December 3, 2026."
+    },
+    {
+      "name": "Dario Amodei",
+      "domain": "Co-Founder & CEO, Anthropic",
+      "raw_news": "- **Anthropic delayed training its next-generation model by at least six weeks.** Dario Amodei said pretraining would move from November to January to improve model security and alignment, with a possible further delay if safety progress is insufficient.[1][6] **Why it matters:** The move is a rare voluntary slowdown in the AI dominance race and reinforces Amodei’s profile as a leading advocate of safety-led competition.\n\n- **Amodei proposed binding “frontier AI” safety rules.** In a November 30 essay, he urged risk assessments, independent evaluators, safeguards against autonomous self-improvement, and government authority to temporarily halt development of dangerous systems.[6][7] **Why it matters:** The proposal seeks to shape the regulatory framework governing Anthropic and its rivals, potentially giving Amodei significant influence over U.S. AI policy.\n\n- **Anthropic announced additional voluntary limits on internal AI development.** The company said it was considering safety controls for nonpublic models and a 14-day waiting period before using a new model to improve future models.[6][8] **Why it matters:** These commitments attempt to establish industry norms for controlling recursive self-improvement while Anthropic competes with faster-moving AI developers.\n\n- **European officials moved toward a global AI-safety agreement after Amodei’s intervention.** EU digital ministers called for international cooperation on AI safety during the same week that Amodei’s proposed frontier-AI rules drew public attention.[2] **Why it matters:** The development expands Amodei’s policy influence beyond the United States and connects Anthropic’s safety agenda to emerging international governance efforts.\n\n- **Amodei publicly rejected claims that he wants humans to surrender control to AI.** He pushed back against criticism that Anthropic’s approach would give AI authority over human free will.[10] **Why it matters:** The statement protects his credibility in the broader debate over human agency and helps position Anthropic as a pro-safety alternative in the geopolitical AI race."
+    },
+    {
+      "name": "Jensen Huang",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Congressional scrutiny over China chip diversions:** On December 1–2, Huang faced marathon congressional questioning and acknowledged that some Nvidia AI chips had been diverted to China, reversing earlier denials.[3][7] This materially increases pressure on Nvidia’s export-control practices and could weaken Huang’s standing as a trusted steward of U.S. AI advantages.\n\n- **Huang defended continued chip sales to China:** In prepared remarks, Huang argued that broadly banning Nvidia chips from China would accelerate China’s domestic AI industry, while saying Nvidia remained committed to keeping the United States ahead.[2] The position places him at the center of the U.S.–China AI policy debate and pits his commercial strategy against lawmakers seeking tighter controls.\n\n- **Nvidia created senior export-compliance roles:** On November 30, Nvidia announced three senior positions intended to improve compliance with U.S. export controls and address scrutiny in Washington.[1] The move signals that the controversy is producing concrete governance changes and could constrain Huang’s freedom to pursue China-related business.\n\n- **National-security concerns expanded beyond export controls:** Lawmakers questioned Huang about an alleged relationship with a suspected Chinese spy and whether it compromised Nvidia’s security practices, while Huang denied providing sensitive information.[7][10] The investigation threatens to turn a personal controversy into a broader challenge to Huang’s credibility and influence over U.S. AI strategy.\n\n- **Nvidia’s China position came under renewed pressure:** Reporting indicated Nvidia was no longer shipping licensed Hopper data-center products to China after earlier sales, while the diversion controversy intensified.[5] Losing or restricting access to China may reduce Nvidia’s commercial reach but could also reinforce Huang’s alignment with Washington’s effort to preserve U.S. dominance in advanced AI."
+    },
+    {
+      "name": "David Rubenstein",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **$3 billion Camden Yards redevelopment plan announced (Dec. 1):** David Rubenstein and the Baltimore Orioles’ ownership group proposed a master-planned mixed-use district around the stadium with developer Seregh.[6] **Why it matters:** The proposal would extend Rubenstein’s influence from sports ownership into a major urban real-estate and civic redevelopment project in downtown Baltimore.\n\n- **Rubenstein publicly assessed Warren Buffett’s legacy (Dec. 2):** In a Bloomberg interview, he said Buffett’s combination of investing skill and public credibility was unlikely to be replicated.[1][3] **Why it matters:** The statement reinforced Rubenstein’s role as a prominent interpreter of capital allocation and corporate leadership, though it was commentary rather than a new investment or policy action.\n\n- **Rubenstein was listed among major global finance figures for Abu Dhabi Finance Week (announced Dec. 3):** Organizers included him alongside leaders of BlackRock, Bridgewater, Citi, and sovereign and institutional investors at the Dec. 7–10 event.[4] **Why it matters:** His inclusion underscores his continuing access to high-level global capital networks and private-sector policy circles."
+    },
+    {
+      "name": "Carl Icahn",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Icahn Enterprises warned about refinancing $1.4 billion of notes due in May.** The disclosure coincided with a reported fall in Carl Icahn’s fortune to roughly $1.3 billion, as IEP units declined sharply.[3] **Why it matters:** Refinancing pressure could constrain Icahn’s capital allocation and weaken the financial base supporting his activist influence.\n\n- **Icahn’s firm exited its entire 20.7 million-share position in JetBlue.** The divestment was reported on December 2.[2] **Why it matters:** The full exit removes Icahn’s direct financial exposure and potential influence over the airline’s strategy.\n\n- **Icahn sold more than 2.54 million Centuri Holdings shares for approximately $55.8 million.** The largest reported sale occurred November 30, involving about $38.8 million of stock.[5] **Why it matters:** The disposal signals continued portfolio monetization while reducing his ownership and leverage over the infrastructure company.\n\n- **Icahn Enterprises and Carl Icahn were reported to hold a 9.45% stake in Centuri Holdings.** The position amounted to 9,540,353 shares as of the latest reported information.[9] **Why it matters:** Despite the sale, the remaining stake preserves a potentially significant platform for shareholder influence.\n\n- **Icahn’s wealth was reported to have fallen about 93% from its recent peak.** Coverage attributed the decline to IEP’s collapse and losses from bearish market hedges.[4] **Why it matters:** The reduced personal balance sheet may limit Icahn’s ability to fund new campaigns, absorb losses, or use capital as a source of private power."
+    },
+    {
+      "name": "Susie Wiles",
+      "domain": "Senior Republican strategist and White House Chief of Staff",
+      "raw_news": "- **White House chief-of-staff replacement:** President Donald Trump’s November 6 decision to replace Susie Wiles with Stephen Miller took effect during the reporting period, with Miller assuming the job after Republican losses in the midterm elections.[1][2] **Why it matters:** Wiles no longer controls White House access, staffing, and executive coordination, sharply reducing her formal influence over the administration.\n\n- **Transition to Trump’s outside political operation:** Trump’s announcement said Wiles would move from the West Wing to the Trump political operation.[10] **Why it matters:** The shift preserves her value as a political strategist and could position her to help rebuild Republican electoral machinery outside the formal executive chain of command.\n\n- **Post-election accountability for GOP losses:** Coverage continued to link Wiles’s departure to Republicans losing control of Congress in the 2026 midterms.[2][3] **Why it matters:** The transition represents a political judgment on the previous White House and weakens Wiles’s standing as the administration’s central coalition manager.\n\nNo other clearly substantiated hard-news developments involving Wiles during November 26–December 3 were identified in the available reporting."
+    },
+    {
+      "name": "Elon Musk",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Tesla–SpaceX merger talks advanced:** The companies reportedly neared a roughly $3.4 trillion all-stock merger, potentially combining Tesla, SpaceX, xAI, satellite, launch, robotics, and autonomous-driving operations under one corporate structure.[1][2] **Why it matters:** The deal would sharply consolidate Musk’s economic and technological influence, though conflicts involving voting control, Tesla shareholders, China operations, and SpaceX defense contracts remain significant.[3][8]\n\n- **U.S. approved SpaceX’s orbital data-center constellation:** The FCC authorized SpaceX to launch up to one million satellites for an AI-focused space-based data-center network, subject to phased deployment requirements beginning by 2033.[9][10] **Why it matters:** The authorization expands Musk’s potential control over global connectivity and AI infrastructure while giving SpaceX a major regulatory advantage in the emerging orbital-computing sector.\n\n- **Musk pledged SpaceX shares to U.S. children:** Musk announced that every U.S. child would receive two SpaceX shares, with the proposed gift valued at approximately $18 billion.[5][6] **Why it matters:** The plan could broaden public financial exposure to Musk’s private space and AI empire, while also strengthening his public influence ahead of any merger or public-market event.\n\n- **SpaceX’s valuation and ownership structure moved toward greater consolidation:** Reporting indicated that Musk could retain approximately 37% of equity and 56% of voting power in a combined Tesla–SpaceX entity.[3] **Why it matters:** Such voting control would give Musk exceptional authority over a company spanning consumer vehicles, AI, defense, satellites, and launch systems, potentially exceeding the influence available through his companies separately."
+    },
+    {
+      "name": "Bill Gates",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Reliance Industries to invest up to $50 million in Breakthrough Energy Ventures.** The Indian conglomerate announced a potential investment in the Gates-founded climate venture fund on December 3.[2] **Why it matters:** It expands Breakthrough Energy’s capital base and strengthens Gates’s role in mobilizing corporate investment for energy-transition technologies.\n\n- **Gates linked advanced nuclear power to climate goals.** In a December 3 interview, Gates said AI could accelerate nuclear-power advances and help keep global warming below 3°C.[1] **Why it matters:** The statement reinforces his influence as a prominent private advocate for nuclear energy and technology-led decarbonization.\n\n- **Gates warned that AI-enabled attacks could disrupt critical infrastructure.** Reports during the period cited his warning that open-source AI could compromise software used by hospitals, banks, and power grids, with remediation potentially taking years.[5][8] **Why it matters:** The warning positions Gates as an influential voice connecting AI governance, cybersecurity, financial stability, and energy security.\n\n- **Gates urged stronger oversight of advanced AI.** He warned that governments are unprepared for AI-related cyber risks and called for mandatory safeguards before major incidents occur.[4][5] **Why it matters:** Such statements add billionaire-backed pressure for policy intervention over frontier AI and critical-infrastructure protection."
+    },
+    {
+      "name": "Lynda Resnick",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "No **significant hard-news events involving Lynda Resnick** were identified during approximately November 26–December 3, 2026.\n\n- **Net-worth updates:** Several outlets reported her estimated fortune at about **$5.39–$5.4 billion** as of December 1–3, but these were routine wealth-tracker updates rather than a business, legal, or policy development.[1][2]\n- **Wonderful Company community grants:** The company’s $1.8 million Central Valley grant announcement was updated December 2, but the underlying announcement was issued November 17, outside the requested window.[3]\n- **Technion sustainability gift:** A $50 million Resnick commitment for catalysis research was reported in late November, but the available result dates the announcement to November 24—slightly before the requested period—and provides no new event during the seven-day window.[4]\n\n**Bottom line:** The available coverage does not support 3–5 qualifying items; no new policy decision, major business move, legal action, geopolitical event, or significant public statement by Resnick was found for the specified period."
+    },
+    {
+      "name": "Matthew J. Kacsmaryk",
+      "domain": "US District Judge, Northern District of Texas",
+      "raw_news": "- **EEOC transgender-worker guidance struck down (Dec. 3):** Kacsmaryk invalidated EEOC guidance treating misgendering, bathroom restrictions, and gender-identity dress-code restrictions as potential Title VII harassment, ruling the agency exceeded its authority.[1] **Why it matters:** The decision advances his role in the conservative doctrinal shift on sex and gender law and could influence nationwide workplace-enforcement policy.\n\n- **USDA race- and sex-based farmer preferences declared unconstitutional (Nov. 29–Dec. 1):** Kacsmaryk entered an agreed order declaring challenged USDA preferences unconstitutional, ending the related class action.[6] **Why it matters:** The ruling extends his impact on equal-protection and affirmative-action doctrine into federal agricultural programs.\n\n- **Mifepristone lawsuit faces DOJ dismissal request (Dec. 3):** The Justice Department asked Kacsmaryk to dismiss a suit by Missouri, Kansas, and Idaho seeking restrictions on abortion medication, arguing the states lack standing.[3] **Why it matters:** His handling of the case could again place him at the center of national abortion-policy litigation after his 2023 ruling targeting mifepristone approval.\n\n- **Texas election-certification challenge dismissed (Nov. 25, within the reported period’s edge):** Kacsmaryk dismissed a Potter County Republican Party lawsuit seeking a hand count before certification, finding the plaintiffs lacked standing and describing their hacking claims as speculative.[7][9] **Why it matters:** The ruling shows limits on his willingness to entertain election challenges while preserving the case’s potential re-filing because the dismissal was without prejudice."
+    },
+    {
+      "name": "Kevin Roberts",
+      "domain": "President, The Heritage Foundation",
+      "raw_news": "No significant hard-news developments involving Kevin Roberts were identified in the available coverage for **November 26–December 3, 2026**. The period appears to contain commentary and routine appearances rather than policy decisions, legal actions, business moves, or major coalition/electoral-infrastructure changes.\n\n- **Roberts published a Thanksgiving opinion essay on November 26.** It discussed conservative priorities and “the work ahead,” but the available report does not indicate a new policy initiative or organizational action.[1] **Why it matters:** It reinforces Roberts’s role as a movement-level messenger, but does not materially change his influence or position.\n\n- **NPR updated an interview with Roberts on December 2 about the GOP’s future.** Roberts outlined Heritage’s post-midterm priorities, including affordability, policy substance, and a more restrained national-security posture.[2] **Why it matters:** The interview shows Roberts continuing to shape the ideological direction of the Republican coalition, but it reports no concrete leadership or policy decision.\n\n- **Roberts appeared in a Heritage Foundation discussion with Brian Kilmeade on December 1.** The event promoted Kilmeade’s book and addressed American history and values.[4] **Why it matters:** This is a routine platform-building appearance, not a significant development in executive-power consolidation or electoral infrastructure.\n\n- **A November 30 analysis revisited Roberts’s “fusion” strategy for conservative factions.** The commentary characterized his effort to unite MAGA and NatCon constituencies as a power play, but reported no new coalition, staffing move, or electoral operation.[3] **Why it matters:** It highlights Roberts’s continuing attempt to arbitrate intra-conservative alliances, while offering no evidence of a discrete change in his institutional power."
+    },
+    {
+      "name": "Mustafa Suleyman",
+      "domain": "CEO, Microsoft AI",
+      "raw_news": "- **Suleyman drew a red line against uncontrollable AI.** In an Axios interview published December 1, he said companies should not develop models they cannot reliably control or align.[3] **Why it matters:** As Microsoft’s AI chief, the stance positions him as a leading voice for frontier-model safety while implicitly challenging competitors’ willingness to pursue capability gains without demonstrated control.\n\n- **He warned that AI is approaching a capability threshold.** Suleyman said experimental systems had produced extraordinary mathematical results, including an unreleased proof related to a 150-year-old problem, and argued that safety and alignment must take priority.[2] **Why it matters:** The comments strengthen his influence over Microsoft’s frontier-AI strategy and frame safety engineering as a competitive requirement rather than a voluntary constraint.\n\n- **He predicted AI could give individuals nation-state-level capabilities within a year.** In an Axios interview published December 2, Suleyman forecast widespread access to powerful surveillance and information-gathering tools, alongside major economic abundance.[1] **Why it matters:** The warning highlights the regulatory stakes of Microsoft’s AI expansion and gives Suleyman a prominent platform for shaping debates over privacy, misuse, and government oversight.\n\n- **Suleyman rejected claims that current chatbots are conscious.** In an interview discussed December 2, he said systems such as Copilot, ChatGPT, and Claude only appear conscious because they predict language from human-created data.[4] **Why it matters:** His position differentiates Microsoft’s public approach to AI governance from Anthropic’s model-welfare policies and reinforces Microsoft’s preferred framing of chatbots as controllable products rather than sentient entities."
+    },
+    {
+      "name": "Jerry Jones & family",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "Only one significant hard-news development involving Jerry Jones or his family was identified in the period **Nov. 26–Dec. 3, 2026**:\n\n- **Jones kept Brian Schottenheimer as Cowboys coach through the 2026 season.** On Dec. 2, Jones said Schottenheimer would remain in charge for the rest of the regular season after Dallas fell to 5–7, but he declined to guarantee the coach’s return in 2027.[1][3]  \n  **Why it matters:** The decision reinforces Jones’s direct control as owner and general manager while preserving his leverage over a potentially major coaching change after the season.\n\nNo additional qualifying policy decisions, business moves, legal actions, geopolitical events, or major public statements involving Jerry Jones or his family appeared in the available reporting for that seven-day window."
+    },
+    {
+      "name": "Brian Armstrong",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Armstrong met House Democrats on digital-asset legislation (Dec. 2).** He held a private meeting with House Democrats and planned remarks on the future of cryptocurrency regulation.[9] **Why it matters:** The outreach shows Armstrong maintaining bipartisan access as Coinbase seeks influence over the U.S. crypto-policy agenda.\n\n- **Coinbase advanced post-quantum security upgrades (Dec. 3).** Armstrong said Coinbase had prepared for years for encryption threats and was already upgrading its security infrastructure.[6][7] **Why it matters:** The move positions him as a leader on a systemic security issue that could affect trust in crypto markets and the infrastructure supporting them.\n\n- **Armstrong warned companies about employee malware exposure while Coinbase deployed AI code-review agents (reported Nov. 26–Dec. 3).** Coinbase began using AI agents to review code before deployment, while Armstrong urged firms to build security systems around the possibility of malware reaching employees.[1] **Why it matters:** It expands his influence from crypto policy into enterprise cybersecurity and AI-governance debates.\n\n- **Armstrong maintained a bullish long-term Bitcoin outlook amid a market sell-off (Dec. 3).** He said Bitcoin may already have reached its cycle low and reiterated a potential price of $400,000 or more by 2030.[3] **Why it matters:** His forecast gives a prominent public signal to investors during market stress, reinforcing his role as one of crypto’s most influential corporate advocates.\n\nNo clearly substantiated new electoral-funding or coalition-machinery action by Armstrong was identified within the specified seven-day window; available reporting instead describes his broader 2026 political contributions and PAC activity.[2][5]"
+    },
+    {
+      "name": "Paul Tudor Jones, II.",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "Only one significant hard-news development appears in the supplied results for **Nov. 26–Dec. 3, 2026**:\n\n- **Tudor nearly doubled its Bitcoin ETF exposure.** Tudor Investment Corporation reported 1,363,567 shares of BlackRock’s iShares Bitcoin Trust, worth about $64.6 million, at Sept. 30—up 98% from the prior quarter—and also opened a small ProShares Bitcoin ETF position.[1][2]  \n  **Why it matters:** The move signals renewed institutional capital allocation toward Bitcoin by one of the most influential macro investors, although the position remains small relative to Tudor’s broader portfolio.[1]\n\nNo other distinct policy decision, legal action, business move, geopolitical event, or significant public statement involving Paul Tudor Jones was identified in the supplied coverage during that seven-day window."
+    },
+    {
+      "name": "Charles E. Schumer",
+      "domain": "Senate (NY, Democrat)",
+      "raw_news": "- **Schumer reelected Senate Democratic leader:** Senate Democrats voted 38–12 on Dec. 1 to return Schumer as their leader for the next Congress, defeating an insurgent challenge from Sen. Chris Van Hollen.[1][4] The result preserves his control of the caucus and its legislative, confirmation, and electoral strategy despite demands for a change in direction.[1][5]\n\n- **Democrats signal a less confrontational approach to Iran-war funding:** Democratic leaders reportedly backed away from conditioning the Dec. 11 government-funding measure on restrictions against financing the war in Iran, postponing the fight until January.[2][10] The approach protects near-term fiscal continuity but risks widening tensions with senators seeking stronger constraints on the administration and could shape Schumer’s coalition-management burden.[2][10]\n\n- **Democrats advance Trump judicial nominees:** Democratic senators helped move several Republican-backed judicial nominees through the Senate ahead of the Thanksgiving recess, without mounting procedural objections.[10] The episode underscores the limits of Schumer’s ability—or willingness—to use the confirmation process to block the opposing party’s judicial agenda.[10]\n\n- **Leadership contest exposes internal Democratic divisions:** Van Hollen’s challenge was fueled by calls for a post-election strategic reset after Democrats’ gains, while Schumer retained support from the caucus establishment.[1][5] His victory strengthens his formal position but leaves unresolved pressure from members seeking a different coalition and electoral strategy.[1][8]"
+    },
+    {
+      "name": "Melinda French Gates",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "Only **one significant hard-news event** was identified in the November 26–December 3 window:\n\n- **Tribute to Warren Buffett after his death:** Melinda French Gates publicly honored Buffett following his death at 96 on December 1, crediting his personal encouragement and major support for the Gates Foundation.[1][3] **Why it matters:** The statement reinforces her stature within the global philanthropic network and highlights Buffett’s enduring influence on the foundation’s resources and mission.[1][7]\n\nNo other clearly corroborated policy decisions, business moves, legal actions, geopolitical events, or major public statements involving French Gates were found in the available results for that seven-day period."
+    },
+    {
+      "name": "Victoria Mars",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "No **significant hard-news events directly involving Victoria Mars** were identified in the available coverage for November 26–December 3, 2026.\n\n- **Mars resumed trading after failed Western Sydney land negotiations.** Mars Group recommenced ASX trading on November 30 after negotiations over land near Western Sydney Airport fell through; the company said it would pursue discussions with multiple other parties.[4] **Why it matters:** This concerns the broader Mars family business network, but the available report does not establish Victoria Mars’s personal role or influence in the decision.\n\n- **Mars highlighted a renewable-energy manufacturing project in Australia.** The company reiterated plans for its Wodonga facility to use renewable energy for electricity and process steam, alongside broader Australian manufacturing investment.[3][10] **Why it matters:** The move reinforces Mars’s corporate sustainability and industrial influence, but no direct statement or action by Victoria Mars was reported.\n\n- **Victoria Mars’s estimated wealth remained broadly stable.** Bloomberg’s index placed her estimated net worth at about $12.1 billion on December 1, compared with $12.3 billion a year earlier.[1] **Why it matters:** This indicates no major reported change in her financial position during the period, rather than a new exercise of public or corporate influence.\n\nNo qualifying policy decision, legal action, geopolitical event, or significant public statement by Victoria Mars was found in the available results."
+    },
+    {
+      "name": "Cynthia M. Lummis",
+      "domain": "Senate (WY, Republican)",
+      "raw_news": "- **Clarity Act negotiations stalled on digital-asset provisions (Dec. 1):** Lummis said Senate Democrats rejected provisions requiring the SEC and CFTC to provide public education on digital assets, while also criticizing their opposition after a Treasury-dispute provision was removed.[2][7] **Why it matters:** The dispute reinforces Lummis’s position as a leading Republican advocate for crypto-market structure legislation, but shows that bipartisan passage remains uncertain.\n\n- **Senate advanced a permitting overhaul affecting judicial review (reported Dec. 2–3):** Lummis supported the BAAJA energy and infrastructure permitting bill, which passed the House after Senate approval and would limit or accelerate aspects of environmental review and litigation.[5] **Why it matters:** The measure aligns her with a broader Republican effort to reshape administrative and judicial constraints on energy development, strengthening her influence on Wyoming-relevant permitting policy.\n\n- **Lummis opposed advancing S.J.Res. 213 (Dec. 2):** The Senate roll-call record shows her voting against the motion to proceed on the resolution.[1] **Why it matters:** The vote is a concrete indication of her current legislative positioning, though the available reporting does not identify the resolution’s substance well enough to connect it definitively to either priority area.\n\n- **Political succession remains active as Lummis declines a second term:** The 2026 Wyoming Senate race centers on Republican Rep. Harriet Hageman’s bid to succeed Lummis, who is not seeking reelection.[9] **Why it matters:** Her lame-duck status may reduce long-term electoral leverage while increasing the importance of her remaining Senate votes and policy leadership before the next term begins."
+    },
+    {
+      "name": "Carrie Severino",
+      "domain": "President, Judicial Crisis Network",
+      "raw_news": "Only **one clearly significant event** involving Carrie Severino falls within November 26–December 3, 2026; the available results do not support 3–5 distinct items.\n\n- **Severino called for Justice Elena Kagan to recuse herself from the Supreme Court’s Suncor climate-litigation case.** She argued that Kagan’s association with a climate-law manual and support for climate-lawfare theories raised questions about her impartiality.[5] **Why it matters:** The intervention places JCN directly in a high-profile doctrinal fight over climate litigation and reinforces Severino’s role as a conservative pressure figure targeting perceived judicial bias.\n\n- **A wave of judicial confirmations advanced during the period, including district and appellate nominees.** Senate Judiciary Committee records show multiple confirmations and nominations processed around December 1–3, including an Eighth Circuit nominee and several district judges.[4][7] **Why it matters:** The activity is central to JCN’s judicial-pipeline mission, but the available results do not establish that Severino or JCN directly led, announced, or materially influenced these specific confirmations.\n\nNo other hard-news event involving Severino from the specified seven-day window was substantiated by the available sources; an earlier statement opposing Supreme Court expansion was updated on November 26 but dates to November 14.[2][6]"
+    }
+  ],
+  "ps_assemblies_fired": {
+    "DPS-09": [
+      "CA-154",
+      "CA-057",
+      "CA-184",
+      "CA-019",
+      "CA-098"
+    ],
+    "DPS-02": [
+      "CA-086",
+      "CA-174",
+      "CA-060"
+    ],
+    "DPS-05": [
+      "CA-026",
+      "CA-121",
+      "CA-115"
+    ],
+    "DPS-01": [
+      "CA-049",
+      "CA-027",
+      "CA-006"
+    ]
+  },
+  "assemblies_spontaneous": [
+    "CA-170",
+    "CA-114"
+  ],
+  "neurons_conscious": [
+    "Sam Altman",
+    "Julia Koch & family",
+    "Charles Koch & family",
+    "Kelcy Warren",
+    "Dario Amodei",
+    "Jensen Huang",
+    "David Rubenstein",
+    "Carl Icahn",
+    "Susie Wiles",
+    "Elon Musk"
+  ],
+  "neurons_spontaneous": [
+    "Bill Gates",
+    "Lynda Resnick",
+    "Matthew J. Kacsmaryk",
+    "Kevin Roberts",
+    "Mustafa Suleyman",
+    "Jerry Jones & family",
+    "Brian Armstrong",
+    "Paul Tudor Jones, II.",
+    "Charles E. Schumer",
+    "Melinda French Gates",
+    "Victoria Mars",
+    "Cynthia M. Lummis",
+    "Carrie Severino"
+  ],
+  "neurons_skipped": [
+    "Mark Zuckerberg",
+    "Jerome H. Powell",
+    "Clarence Thomas",
+    "Jeff Bezos",
+    "Donald Trump",
+    "Brett M. Kavanaugh",
+    "Neil M. Gorsuch",
+    "Tim Cook",
+    "Scott Bessent",
+    "Andy Jassy",
+    "Sundar Pichai",
+    "Satya Nadella",
+    "Robert F. Kennedy Jr.",
+    "Stephen Schwarzman",
+    "Leonard Leo",
+    "Pete Hegseth",
+    "Sonia Sotomayor",
+    "Peter Thiel",
+    "Larry Ellison",
+    "Marc Rowan",
+    "Russell M. Nelson",
+    "Miriam Adelson & family",
+    "Michael Bloomberg",
+    "Kash Patel",
+    "Amy Coney Barrett",
+    "Ketanji Brown Jackson",
+    "Ken Griffin",
+    "Gavin Newsom",
+    "Sean Hannity",
+    "Samuel A. Alito Jr.",
+    "Thomas Kurian",
+    "John Thune",
+    "Terrence Pegula",
+    "John G. Roberts Jr.",
+    "Ken Langone",
+    "Rob Walton & family",
+    "Richard Uihlein",
+    "Laurene Powell Jobs",
+    "Susan M. Collins",
+    "Stephen Ross",
+    "Abigail Johnson",
+    "Judy Faulkner",
+    "Bob Parsons",
+    "Jim Walton & family",
+    "David Geffen",
+    "Eric Schmidt",
+    "Stanley Druckenmiller",
+    "Chuck Grassley",
+    "Fred Smith",
+    "David Tepper",
+    "Alice Walton",
+    "Ray Dalio",
+    "Pam Bondi",
+    "J.B. Pritzker",
+    "Elena Kagan",
+    "Lukas Walton",
+    "Pierre Omidyar",
+    "Michael Rubin",
+    "Henry Kravis",
+    "Jeff Yass",
+    "Marijke Mars",
+    "John Malone",
+    "Leon Black",
+    "Paul Singer",
+    "Tom Cotton",
+    "Ronald Lauder",
+    "Philip Anschutz",
+    "George Roberts",
+    "Brian Chesky",
+    "Jeremy Jacobs, Sr. & family",
+    "Brian Ballard",
+    "Ann Walton Kroenke",
+    "MacKenzie Scott",
+    "Charles Schwab",
+    "Michael Dell",
+    "Steve Scalise",
+    "Joe Rogan",
+    "Ted Cruz",
+    "Mitchell Rales",
+    "Ron DeSantis",
+    "Marc Benioff",
+    "Suzanne Clark",
+    "Mitch McConnell",
+    "David Bonderman",
+    "Warren Buffett",
+    "Rupert Murdoch & family",
+    "Josh Harris",
+    "Larry Page",
+    "Greg Abbott",
+    "Stephen Feinberg",
+    "Mike Lee",
+    "Sergey Brin",
+    "Steve Cohen",
+    "Phil Knight & family",
+    "Thomas Peterffy",
+    "William Ackman",
+    "Patty Murray",
+    "John Mars",
+    "Hakeem S. Jeffries",
+    "Rick Scott",
+    "Christopher Murphy",
+    "Charlie Kirk",
+    "Richard J. Durbin",
+    "George Soros",
+    "Thomas Frist, Jr. & family",
+    "Bret Taylor",
+    "Jonathan Gray",
+    "Stewart Resnick",
+    "Edward Johnson, IV.",
+    "Thomas Pritzker",
+    "Palmer Luckey",
+    "Lynn Schusterman & family",
+    "Josh Hawley",
+    "Alex Karp",
+    "Lisa Su",
+    "Alexander Karp",
+    "Len Blavatnik",
+    "Demis Hassabis",
+    "Lindsey Graham",
+    "Alexandria Ocasio-Cortez",
+    "Antony Ressler",
+    "Elise M. Stefanik",
+    "Mark Walter",
+    "Daniela Amodei",
+    "Christy Walton",
+    "Donald Newhouse",
+    "Ernest Garcia, III"
+  ],
+  "spontaneous_cap": 13
+}
