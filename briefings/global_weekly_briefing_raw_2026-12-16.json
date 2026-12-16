@@ -1,0 +1,697 @@
+{
+  "scope": "global",
+  "week_start": "2026-12-09",
+  "week_end": "2026-12-16",
+  "ps_news_items": [
+    {
+      "id": "PS-01",
+      "name": "NATO-Russia Confrontation Arc",
+      "summary": "The clearest policy shift was the EU’s political agreement on a 22nd sanctions package targeting Russia’s war financing, alongside new sanctions against people and entities linked to information manipulation and hybrid activity; the EU and UK also sanctioned Russian-linked actors over a cyberattack on Britain’s energy sector.[2][4] On military support, reports pointed to continuing strain: NATO was still short of its 2026 aid target, while Greece held back further funding for U.S. arms and Patriot interceptors reportedly awaited U.S. approval.[5][6] The week’s developments show firmer European action against Russian hybrid operations, but no clear breakthrough in alliance-wide military support or force posture.[2][5][6]\n\n5",
+      "activation_score": 5
+    },
+    {
+      "id": "PS-02",
+      "name": "US-China Strategic Rivalry",
+      "summary": "Trump and Xi’s December 16 call brought a notable but ambiguous opening: Trump reportedly signaled greater willingness to export chips to China, while reiterating that U.S. Taiwan policy was unchanged; the Chinese account also said he opposed Taiwan’s leader’s views and actions.[1] Trump said the two sides would extend the trade truce due to expire January 10, potentially preserving pauses on tariffs and Chinese rare-earth export controls, but the accounts did not establish a finalized extension.[2][4] China’s Zhuhai air show showcased an expanding portfolio of weapons, sharpening U.S. concern about regional stability and planning around Taiwan and the South China Sea.[5][8] Working-level U.S.-China military talks in Beijing offered a limited channel for managing tensions, though no concrete outcomes were announced.[5]\n\n6",
+      "activation_score": 6
+    },
+    {
+      "id": "PS-03",
+      "name": "Indo-Pacific Security Architecture Build-Out",
+      "summary": "The clearest development was the conclusion of Malabar 2026 at Japan’s Yokosuka base: India, Japan, Australia and the US completed a four-nation naval exercise aimed at improving interoperability and coordinated maritime operations.[2][3] The drills reinforce the Quad’s practical military cooperation, but the available reporting shows continuity rather than a new alliance or major structural decision.[2][4] A Quad counterterrorism working-group meeting was also listed for December, though the available information does not establish a major policy outcome.[8]\n\n**4**",
+      "activation_score": 5
+    },
+    {
+      "id": "PS-04",
+      "name": "Semiconductor and Compute Chokepoint Control",
+      "summary": "The U.S. tightened control over critical compute inputs, imposing worldwide licensing requirements on selected quantum and semiconductor technologies, including backside power-delivery technology and cryogenic design software.[2] Congress also advanced supply-chain measures: the Senate passed a bill to attract U.S. semiconductor investment, while the House passed restrictions on certain foreign-made equipment used by recipients of CHIPS Act funding.[1][3] Meanwhile, chip export-control provisions in a broader defense bill remained in legislative limbo, underscoring a widening gap between proposed restrictions and enacted policy.[5] Overall, the week’s clearest momentum was toward tighter U.S. control of technology and manufacturing dependencies, with no reported major TSMC or ASML move in the available coverage.\n\n7",
+      "activation_score": 7
+    },
+    {
+      "id": "PS-05",
+      "name": "Frontier AI Power Struggle",
+      "summary": "The week brought a visible escalation in AI’s compute and governance contest: Taiwan proposed mobilizing US$100 billion over a decade for sovereign AI infrastructure, while the EU highlighted its plans to expand computing capacity and AI development.[5][1] In the US, lawmakers advanced tougher chip-export and remote-access restrictions in the fiscal 2027 defense bill, amid renewed scrutiny of NVIDIA and chip diversion to China.[9] Congress also debated giving federal officials authority to block releases of frontier-model weights on safety grounds, while the UK published voluntary practices for monitoring high-risk deployments and documenting frontier-AI risks.[6][7] These moves point to growing competition over both the infrastructure that enables frontier AI and the authority to control its development and distribution.\n\n7",
+      "activation_score": 7
+    },
+    {
+      "id": "PS-06",
+      "name": "Global Monetary Order and Financial Architecture Stress",
+      "summary": "The clearest development was a cluster of rate hikes: the Federal Reserve and Bank of Canada raised rates by 25 basis points on Dec. 9, while New Zealand’s central bank raised its rate to 3.00%[5][6]. Brazil held its rate at 13.75%, and the Riksbank held at 2.00% on Dec. 16[1][8]. These decisions signal divergent national policy paths, but the available reporting shows no major IMF/BIS governance shift, new swap-line activation, renminbi internationalization milestone, sanctions move, or sovereign-debt restructuring during the period.\n\n4",
+      "activation_score": 4
+    },
+    {
+      "id": "PS-07",
+      "name": "Energy Market Statecraft and Transition Contestation",
+      "summary": "OPEC+ postponed setting production quotas until export-security disruptions are resolved, leaving current targets in place into 2027 and exposing pressure on the group’s coordination amid conflict-related risks.[1][2] In Europe, provisional agreements on the Grids Package would speed permitting for renewables, storage, and electricity networks—an infrastructure step for the transition—while the bloc weighs changes to gas-storage rules.[4] A proposed US–South Africa minerals-for-LNG arrangement hit a diplomatic setback after Pretoria said its ambassador lacked authority to offer it, underscoring the contested, state-led bargaining over critical minerals and fuel access.[9] Overall, the week’s clearest momentum was in supply security and strategic infrastructure, with no comparable new production-quota shift or enacted climate-industrial measure evident in the available reporting.\n\n5",
+      "activation_score": 5
+    },
+    {
+      "id": "PS-08",
+      "name": "Sanctions, Countersanctions, and Geoeconomic Decoupling",
+      "summary": "U.S. measures drove the week’s clearest enforcement momentum: Treasury sanctioned 34 people and entities linked to Mexico’s CJNG on December 9, then announced sanctions against a Bahamian drug-trafficking network on December 16.[1][2] Washington also eased export controls on Syria effective December 8, a notable opening amid the broader use of economic restrictions.[7] The EU was advancing a 22nd Russia sanctions package and preparing cyber-related Iran designations, though the available reporting describes these as forthcoming rather than adopted.[1] Overall, activity was notable but concentrated in sanctions enforcement; the results show limited evidence of new supply-chain or reshoring decisions this week.\n\n5",
+      "activation_score": 5
+    },
+    {
+      "id": "PS-09",
+      "name": "Information Ecosystem and Narrative Control",
+      "summary": "The clearest momentum was toward tighter state control of platform design and youth access: the UK outlined a potential under-16 ban spanning up to 200 platforms, while Australia said stronger enforcement powers and a new digital duty of care were beginning to change company behavior.[1][7] In the US, California’s warning-label law appeared likely to survive an initial court challenge, and Massachusetts advanced restrictions on young users and attention-grabbing app features.[3][8] Australia’s watchdog also sought evidence from Meta about compliance with its youth social-media ban, signaling that enforcement—not just legislation—is intensifying.[2] Overall, the week’s activity centered on governments reshaping platform access and product features, rather than a major ownership shift or newly reported influence campaign.\n\n6",
+      "activation_score": 6
+    },
+    {
+      "id": "PS-10",
+      "name": "Authoritarian Axis Consolidation",
+      "summary": "Russia, China, and Iran began five days of joint naval drills in the northern Indian Ocean, a visible signal of defense coordination and shared maritime engagement.[3] Separately, Iran, Russia, China, and Pakistan agreed to increase consultations on Afghanistan, extending coordination beyond the core three.[5] Reporting also pointed to deepening Russia–Iran economic ties amid sanctions pressure, including alleged Russian help with rocket-engine technology, though that claim is not independently established in the available coverage.[2] Overall, the clearest momentum was military and regional-diplomatic; the week’s results do not establish a major new economic or institutional framework.\n\n6",
+      "activation_score": 6
+    },
+    {
+      "id": "PS-11",
+      "name": "Middle-Power and Global South Realignment",
+      "summary": "BRICS activity intensified, with its Dec. 12–13 summit in New Delhi advancing a push for the Global South to become a rule-shaper in global governance; a separate Xiamen forum emphasized translating BRICS cooperation into concrete outcomes.[2][9] Gulf sovereign funds remained a major instrument of strategic economic diplomacy: a Miami investment summit focused on attracting long-term institutional capital to the United States, while Gulf funds continued to target sectors including AI, energy and critical minerals.[3][6] The available reporting points to active engagement and investment hedging, but offers limited evidence of new bloc-level commitments or a major shift in alignment this week.\n\n5",
+      "activation_score": 5
+    },
+    {
+      "id": "PS-12",
+      "name": "Western Institutional Cohesion and Democratic Strain",
+      "summary": "The clearest shift was toward Europeans assuming a larger share of NATO’s conventional defense as U.S. commitment to Europe appears increasingly structural rather than temporary, sharpening alliance burden-sharing pressures.[5][7] Disagreement also persisted over Ukraine: European leaders remained skeptical of Washington’s approach to peace talks, while NATO officials stressed Europe’s leading role in any postwar security arrangements.[2][8] On trade, the EU-India deal signaled Brussels’ effort to diversify partnerships amid U.S. and Chinese tensions, while EU lawmakers condemned a proposed U.S. measure as coercive.[4] A new analysis published Dec. 16 argued that U.S. criticism of international institutions reflects a weakening connection between those institutions and American power.[1]\n\n**8**",
+      "activation_score": 5
+    }
+  ],
+  "assembly_news_items": [
+    {
+      "id": "CA-177",
+      "name": "Arm Holdings plc Board of Directors",
+      "ps_memberships": [
+        "PS-04"
+      ],
+      "raw_news": "No significant Arm board decision or governance move is reported in the available results for Dec. 9–16, 2026. The notable development involving Arm was a partnership with Anthropic to co-develop a software standard for AI systems to operate devices; the report does not attribute the move to Arm’s board.[8]"
+    },
+    {
+      "id": "CA-197",
+      "name": "Qualcomm Board of Directors",
+      "ps_memberships": [
+        "PS-04"
+      ],
+      "raw_news": "No major Qualcomm board decision or geopolitical move is evident in the available reporting for Dec. 9–16, 2026. The nearest significant board-related development is an earlier filing: the board approved special long-term incentive awards for CEO Cristiano Amon and CFO/COO Akash Palkhiwala on Nov. 20[1]. Qualcomm presented at a technology conference on Dec. 10, but the available report does not identify a board action or decision there[4]."
+    },
+    {
+      "id": "CA-112",
+      "name": "Semiconductor Industry Association (SIA)",
+      "ps_memberships": [
+        "PS-04",
+        "PS-08"
+      ],
+      "raw_news": "SIA said it was assessing the impact of newly announced U.S. export controls and working with member companies and the government on compliance; the controls target advanced computing chips, supercomputer end uses, and certain listed entities[1][3]. Separately, in comments submitted to the Treasury Department on outbound-investment rules, SIA urged coordination with allied governments and recommended avoiding duplicate restrictions where an activity already has federal authorization or review[4]."
+    },
+    {
+      "id": "CA-019",
+      "name": "NVIDIA Corporation Executive Leadership",
+      "ps_memberships": [
+        "PS-04",
+        "PS-05"
+      ],
+      "raw_news": "NVIDIA told Chinese customers it was suspending shipments of several AI chips still permitted under U.S. export rules, including the L20 and RTX Pro models, and canceled planned December shipments of another model—a sharp retreat from its strategy of maximizing China sales.[1] CEO Jensen Huang also told U.S. lawmakers the company would retain ownership of computers supplied to overseas cloud providers, a proposed safeguard against chip diversion to China.[8] During a Dec. 10 appearance, Huang apologized for poor security judgment and said access for China to the world’s most advanced chips was not in U.S. national interests.[6]"
+    },
+    {
+      "id": "CA-252",
+      "name": "Business Roundtable",
+      "ps_memberships": [
+        "PS-04",
+        "PS-05"
+      ],
+      "raw_news": "JD Vance urged Business Roundtable CEOs to share AI-driven productivity gains with workers, favoring employee ownership over universal basic income; his remarks proposed no specific policy or enforcement mechanism.[8][3] The group also elected Visa CEO Ryan McInerney as its next chair, while Kristen Silverberg is set to become CEO on February 1—an organizational leadership transition amid the group’s focus on AI policy.[6] No significant Business Roundtable action on semiconductor or compute controls appeared in the available reporting for December 9–16."
+    },
+    {
+      "id": "CA-062",
+      "name": "G42 Board of Directors",
+      "ps_memberships": [
+        "PS-05",
+        "PS-11"
+      ],
+      "raw_news": "The strongest board-level development was the US–UAE plan for a 5GW AI campus, with G42 among the operators and Tahnoun bin Zayed publicly framing the agreement as a bilateral AI partnership.[3] Khazna, G42’s data-center subsidiary, completed the first two buildings—200MW in total—and moved the campus into commissioning, advancing the project from plan toward deployment.[1] Separately, Abu Dhabi signed a multiyear Microsoft–Core42 deal to build a sovereign cloud for government services, extending G42’s role in the emirate’s AI infrastructure.[10]"
+    },
+    {
+      "id": "CA-129",
+      "name": "Oracle Board of Directors",
+      "ps_memberships": [
+        "PS-05"
+      ],
+      "raw_news": "No Oracle Board of Directors decisions, appointments, or public positions were reported in the available coverage for Dec. 9–16. The most consequential Oracle developments were corporate actions rather than board actions: the company said its gigawatt-scale AI data-center campus in Abilene was complete and told investors its AI build-out was funded through fiscal 2030.[1][5] Oracle also introduced a single-contract purchasing model spanning eligible AI, cloud, database, and business-application services, strengthening its effort to compete for enterprise AI spending.[2]"
+    },
+    {
+      "id": "CA-187",
+      "name": "Stargate Joint Venture (OpenAI / SoftBank / Oracle)",
+      "ps_memberships": [
+        "PS-05"
+      ],
+      "raw_news": "OpenAI withdrew from the planned Stargate site at Lordstown, Ohio, citing concerns about the maturity of modular data-center technology; SoftBank also sold the acquired developer SkyVault back to its founders, marking a setback for the project’s first reported site withdrawal.[1][10] In contrast, the UAE’s first 200 MW of Stargate-related capacity was completed and entered commissioning, while Oracle said its Abilene, Texas campus was nearly complete.[1][9]"
+    },
+    {
+      "id": "CA-256",
+      "name": "Chinese People's Political Consultative Conference (CPPCC)",
+      "ps_memberships": [
+        "PS-02",
+        "PS-10"
+      ],
+      "raw_news": "From Dec. 9–16, the CPPCC’s most consequential move was chairman Wang Huning’s call to further uphold and improve China’s “new-type political party system,” delivered at a ceremony recognizing non-Communist parties and unaffiliated figures—reinforcing the CCP-led framework for political participation.[3] Wang also used a Dec. 11 anniversary symposium to promote patriotism, unity, and national rejuvenation.[5] In cross-strait engagement, CPPCC vice-chair Xian Hui met a visiting Taiwan delegation and urged it to carry forward Sun Yat-sen’s legacy.[4] The available reporting shows no major CPPCC policy decision or new alliance during the period."
+    },
+    {
+      "id": "CA-071",
+      "name": "Tencent Holdings Limited Board of Directors",
+      "ps_memberships": [
+        "PS-02",
+        "PS-05",
+        "PS-09"
+      ],
+      "raw_news": "Tencent’s most significant move in the period was a binding agreement to invest €448 million in Ubisoft’s Vantage Studios, providing capital to the French game maker as it pursues a turnaround[2][3]. The reports describe a corporate investment, not a new Tencent board decision or a stated geopolitical position; no other hard news about the board surfaced in the available results."
+    },
+    {
+      "id": "CA-169",
+      "name": "CATL Board of Directors",
+      "ps_memberships": [
+        "PS-02",
+        "PS-07"
+      ],
+      "raw_news": "CATL’s most consequential move was the December 9 inauguration of its Karawang battery-cell plant in Indonesia, part of a broader investment with Indonesian partners that strengthens the country’s role in battery manufacturing and China’s regional supply-chain presence.[1][4] The available reporting attributes the plant launch to CATL and its partners, not to a newly announced board decision. No other significant CATL board action from December 9–16 appears in the available results."
+    },
+    {
+      "id": "CA-107",
+      "name": "China Internet Investment Fund (CIIF)",
+      "ps_memberships": [
+        "PS-02",
+        "PS-05",
+        "PS-09"
+      ],
+      "raw_news": "CIIF’s clearest recent move was leading a financing round worth tens of millions of yuan for Shanghai-based Zhefei Aviation, which develops aircraft flight-control and avionics systems.[1] The investment was announced on Dec. 11 and reported Dec. 14; the round was described as among the year’s largest single financings for private firms in China’s flight-control sector.[1] No other significant CIIF decisions or moves within Dec. 9–16 surfaced in the available reporting."
+    },
+    {
+      "id": "CA-078",
+      "name": "CCP Central Publicity Department",
+      "ps_memberships": [
+        "PS-09"
+      ],
+      "raw_news": "The Central Publicity Department and the military’s National Defense Mobilization Department jointly issued an updated national defense education outline, linking political messaging with military mobilization education.[1] A senior department official also called for media organizations to reform and strengthen their online presence as AI reshapes news, while warning against overreliance on the technology and urging clear boundaries for its use.[3] In Macao, a central publicity delegation promoted the Fifth Plenum’s decisions, extending Beijing’s messaging campaign into the special administrative region.[5]"
+    },
+    {
+      "id": "CA-200",
+      "name": "xAI / X Corp. Executive Team",
+      "ps_memberships": [
+        "PS-05",
+        "PS-09"
+      ],
+      "raw_news": "No confirmed major xAI/X Corp executive decision or power-shifting move appears in the available reporting for Dec. 9–16, 2026. The clearest organizational development is that SpaceX executive Michael Nicolls is leading xAI following a senior-leadership reorganization; the report also says all xAI co-founders other than Elon Musk have left[7]."
+    },
+    {
+      "id": "CA-178",
+      "name": "Stavka of the Supreme Commander-in-Chief",
+      "ps_memberships": [
+        "PS-01"
+      ],
+      "raw_news": "On Dec. 14, the Stavka discussed strengthening protection of logistics and talks with the United States to speed interceptor deliveries.[4] At a Dec. 15 meeting, Zelenskyy said new operational directions had been approved and ordered the Defense Ministry to expand long-range strike-weapon production.[5] He also tasked the ministry with providing service members detailed pay breakdowns through the Army+ app.[5][7]",
+      "spontaneous": true
+    },
+    {
+      "id": "CA-280",
+      "name": "Emerson Collective Board",
+      "ps_memberships": [],
+      "raw_news": "On December 9, Emerson Collective announced that Darren Walker would lead its environmental arm and direct $3.4 billion toward climate solutions over the next decade—a major shift in the organization’s climate leadership and capital deployment.[3] The available reporting does not establish a separate Emerson Collective Board decision or provide further details about the board’s role.",
+      "spontaneous": true
+    }
+  ],
+  "news_items": [
+    {
+      "name": "Satya Nadella",
+      "domain": "Chairman & CEO, Microsoft",
+      "raw_news": "- **Nadella called for legal safeguards on frontier AI.** On Dec. 8–9, he urged Congress to adopt bipartisan AI-safety legislation, including legal limits on dangerous capabilities and government evaluations of advanced models.[3][8] **Why it matters:** The proposal would give governments a formal role in setting limits on frontier-model development, potentially constraining the companies that control access to those systems.\n- **He argued that the most powerful models should be developed separately from commercial products.** Nadella said developers and governments should separate frontier-model development from broader commercial use and fund safety and risk management during development.[1] **Why it matters:** This position would shape how Microsoft and other AI firms manage the transition from powerful research systems to widely deployed products.\n- **Nadella challenged compute-heavy AI spending.** On Dec. 16, he argued that AI use without a clear path to an outcome is a cost rather than an asset, questioning the assumption that businesses should keep expanding AI compute budgets.[6] **Why it matters:** A stronger emphasis on measurable returns could temper demand for large-scale compute and shift influence toward firms that can deliver useful AI at lower cost."
+    },
+    {
+      "name": "Ursula von der Leyen",
+      "domain": "European Union / President of the European Commission",
+      "raw_news": "- **Announced she will not seek a third term:** Von der Leyen said she would leave the Commission presidency when her current term ends in 2029.[2][8] **Why it matters:** The announcement makes succession and her remaining political runway central to her influence over the EU’s agenda.\n\n- **Unveiled the DiversifyEU economic-security package:** The Commission proposed measures to diversify supply chains, reduce strategic dependencies, and strengthen trade-defense and rapid-response tools.[4][9] **Why it matters:** The package would expand the EU’s capacity to counter economic coercion and manage geoeconomic risks.\n\n- **Held an EU–India leaders’ meeting:** Von der Leyen joined European Council President António Costa and Indian Prime Minister Narendra Modi in Brussels; the leaders welcomed the signing of the EU–India free-trade agreement and a €500 million EU package for India’s decarbonisation.[1][5] **Why it matters:** The trade and funding steps deepen a major partnership and support the EU’s effort to diversify external economic ties.\n\n- **Reaffirmed support for Ukraine:** In a public interview, she warned that Europe must continue backing Ukraine despite reduced US support and Russia’s lack of apparent interest in negotiations.[6] **Why it matters:** The position signals her intent to keep Ukraine support high on the European agenda amid pressure on Western cohesion."
+    },
+    {
+      "name": "Aneel Bhusri",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "Only one material event directly tied to Aneel Bhusri surfaced in the requested period; the available results do not support three to five distinct hard-news items about him.\n\n- **Dec. 10 — Workday’s AI strategy:** At Barclays’ technology conference, Bhusri described a business reset around AI, faster product delivery, and a flatter organization, while noting that enterprise customers still demand control, accuracy, and clear returns.[9] **Why it matters:** The remarks position him as steering Workday’s response to the AI shift, but the report describes a corporate strategy discussion, not a policy or geopolitical move.\n\n- **Dec. 16 — U.S. military AI-compute funding reported:** An AI briefing reported that the Pentagon was seeking $50 billion from Congress for AI compute for military and intelligence use.[2] **Why it matters:** The proposal points to a potential expansion of government demand for compute, but the available reporting does not establish a direct connection to Bhusri or Workday."
+    },
+    {
+      "name": "Masayoshi Son",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "- **SoftBank sold SkyVault AI back to its founders.** The company had acquired full control in September, but executives reportedly became concerned about SkyVault’s links to a business network accused of smuggling Nvidia chips into China.[2] This is a setback for Son’s push to secure AI data-center capacity and highlights how export-control risk can constrain access to compute infrastructure.[2]\n\n- **SoftBank announced a $2 billion investment in Intel.** Son described the investment as support for expanding U.S. advanced semiconductor manufacturing and supply.[10] The move gives SoftBank a financial stake in a strategically important U.S. chipmaker as it seeks influence across the AI hardware supply chain.[10]\n\n- **SoftBank’s borrowing and AI commitments drew renewed scrutiny.** A Dec. 14 report highlighted credit concerns alongside the group’s major AI and semiconductor spending; a separate Dec. 15 analysis focused on its debt-backed bets, including Arm and OpenAI.[5][6] The scrutiny raises questions about how much financial flexibility Son has to sustain those bets and continue shaping the AI market.[5][6]"
+    },
+    {
+      "name": "Martin Lau",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "Only one significant event surfaced in the requested period; the available reporting does not support three to five distinct hard-news items.\n\n- **Tencent agreed to invest €448 million in Ubisoft.** Announced December 9, the deal is intended to support Ubisoft’s strategic plans and deepen cooperation with Tencent in China; Martin Lau, Tencent’s president, publicly described the investment’s purpose.[2] **Why it matters:** It expands Tencent’s financial and strategic role in a major Western game publisher, strengthening its cross-border position in the global information and entertainment ecosystem.[2]"
+    },
+    {
+      "name": "Khaldoon Khalifa Al Mubarak",
+      "domain": "UAE / CEO of Mubadala and Abu Dhabi's global interface operator",
+      "raw_news": "- **Mubadala approved its 2027 business plan and reviewed its AI roadmap** at a board meeting on Dec. 11, attended by Al Mubarak as managing director and group CEO.[8] This signals his role in steering Abu Dhabi’s investment platform and embedding AI in its strategy.\n- **Al Mubarak joined Abu Dhabi Crown Prince Sheikh Khaled’s delegation to the G20 summit in Miami**, where the UAE addressed the opening session.[2] His place in the delegation reinforces his position as a senior channel for Abu Dhabi’s international economic and diplomatic engagement.\n- **At the summit, Al Mubarak was present during talks with Chinese President Xi Jinping**, according to reporting on his role in the UAE delegation.[1] The encounter highlights his proximity to Abu Dhabi’s high-level outreach to major powers.\n- **Prime Minister Andy Burnham spoke with Al Mubarak in Miami**, their first conversation since a Premier League commission publicly implicated him in Manchester City’s financial-rule breaches.[1] The contact puts his business controversy alongside his official UAE role, with potential implications for his standing in UK-UAE relations."
+    },
+    {
+      "name": "Cai Qi",
+      "domain": "China / First Secretary of the CPC Central Committee Secretariat",
+      "raw_news": "- **Dec. 11 — Party guidance to cultural organizations:** Cai Qi told China’s national arts and writers’ organizations to strengthen cultural confidence and ensure cultural workers follow Party leadership unwaveringly.[1][8] **Why it matters:** The remarks reinforce his role in promoting Party control over cultural production and public narratives.\n- **Dec. 13–16 — G20 trip and U.S. engagement:** Cai accompanied Xi Jinping to Miami for the G20 summit and attended Xi’s dinner with Donald Trump; Beijing’s account said Trump expressed willingness to export more chips to China.[2][3][4] **Why it matters:** His presence placed him within Xi’s senior circle during high-level U.S.–China engagement, though the reported chip position was attributed to Trump, not Cai.\n- **Dec. 15 — China–Brazil talks:** Cai attended Xi Jinping’s meeting with Brazilian President Luiz Inácio Lula da Silva, where the leaders discussed cooperation including AI and critical minerals and coordination in multilateral forums.[6][7] **Why it matters:** His participation put him alongside Xi in a diplomatic engagement that advanced China’s partnership with a major Global South country.\n- **Dec. 11 — Party cadre training:** Cai called on centrally administered officials to take the lead in implementing the guiding principles of a recent Party plenum.[10] **Why it matters:** The address underscored his role in transmitting central Party priorities to senior officials."
+    },
+    {
+      "name": "Shen Haixiong",
+      "domain": "China / President, China Media Group (CCTV, CGTN, CNR)",
+      "raw_news": "- **Belt and Road media forum:** Shen Haixiong spoke at a Beijing summit convening media organizations and officials from 32 countries and regions, calling for cooperation on content, technology, and AI governance.[1][4] **Why it matters:** The forum gives Shen’s state media network a platform to build international partnerships and shape cross-border media narratives.\n- **LaLiga broadcast deal:** China Media Group secured an agreement to broadcast LaLiga matches in China, with Shen attending the signing.[7] **Why it matters:** The deal expands CMG’s international sports-content portfolio and its reach with domestic audiences.\n- **IOC cooperation agreement:** CMG and the International Olympic Committee signed a long-term cooperation framework covering the Los Angeles 2028 Games and future Olympics; Shen signed for CMG.[5] **Why it matters:** It reinforces CMG’s position as a major international sports broadcaster and a partner in Olympic media distribution.\n\nThe available reporting for the period centers on these media and broadcasting initiatives; it does not establish a separate major policy, military, or diplomatic move by Shen."
+    },
+    {
+      "name": "Sheryl Sandberg",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "- **Sandberg joined Nscale’s board as the company pursued a major funding round.** The company announced her appointment alongside Susan Decker and Nick Clegg on December 15–16.[1][4] The board role gives Sandberg a position in the governance of a fast-growing AI infrastructure company, though the available reporting does not indicate a direct role in information policy.\n- **Nscale faced a financing crunch and considered new funding options, including bridge financing and a credit backstop with Nvidia.** Sandberg sits on the board involved in the discussions, while construction on the company’s planned West Virginia data center for Anthropic was paused as it sought financing.[3][5] The outcome could affect the company’s ability to deliver major AI computing capacity and therefore her influence in the sector."
+    },
+    {
+      "name": "Sergey Brin",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "Only two developments in the Dec. 9–16 window appear materially relevant; the available reporting does not support a third hard-news item.\n\n- **Brin’s hands-on role in Gemini drew renewed attention.** A Dec. 12 report said he returned to Google’s AI work after stepping away and now helps shape Gemini, while lacking a formal executive title.[1] **Why it matters:** His influence over Google’s AI direction appears to come from technical involvement and founder status rather than a named leadership post.\n\n- **Brin attended President Trump’s G20 dinner at Mar-a-Lago on Dec. 14, alongside Google CEO Sundar Pichai and world leaders including China’s Xi Jinping.**[10] **Why it matters:** The gathering placed a prominent Google founder in a setting linking technology, national leadership, and geopolitical relationships, though the reporting does not establish that Brin took part in official discussions."
+    },
+    {
+      "name": "Tô Lâm",
+      "domain": "Head Of State, Vietnam",
+      "raw_news": "- **US trade agreement:** On December 15, Tô Lâm and President Donald Trump welcomed a joint statement concluding negotiations on the Vietnam–US Agreement on Reciprocal, Fair, and Balanced Trade, and agreed to move toward signing and implementation.[2][4] **Why it matters:** The trade breakthrough could deepen economic ties with Washington and strengthen Vietnam’s role in supply chains amid US-China competition.\n\n- **G20 diplomacy with China and other powers:** On the summit sidelines, Tô Lâm met China’s Xi Jinping, India’s Narendra Modi, Singapore’s Lawrence Wong, Dutch Prime Minister Rob Jetten, and Russian Foreign Minister Sergey Lavrov.[1][3] **Why it matters:** The wide-ranging meetings showcased Hanoi’s effort to maintain strategic ties across competing power centers and broaden its diplomatic options.\n\n- **Vietnam’s G20 role and strategic autonomy:** Tô Lâm attended the Miami G20 Summit from December 12 to 15; Vietnam’s foreign ministry described the participation as a way to expand development opportunities, strengthen strategic autonomy, and mobilize international resources.[5][6] **Why it matters:** The summit gave Vietnam a platform to elevate its influence in global economic discussions while pursuing a diversified foreign policy.\n\n- **Russia-Vietnam engagement:** On December 10, Tô Lâm received Russian Deputy Prime Minister Dmitry Chernyshenko and praised his contribution to advancing bilateral cooperation.[10] **Why it matters:** The meeting demonstrated continued engagement with Moscow alongside Vietnam’s high-profile outreach to Washington and other partners."
+    },
+    {
+      "name": "Hamad bin Jassim bin Jaber Al Thani",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "Only one hard-news item directly involving Hamad bin Jassim surfaced in the requested period:\n\n- **December 14:** He said Gulf states would navigate the current crisis through measured action and emerge more stable, defending their approach as guided by wisdom and patience.[1] **Why it matters:** The statement positions him as a prominent voice shaping perceptions of Gulf crisis management, though it does not announce a policy decision or formal diplomatic role.\n\nNo other qualifying hard-news events directly involving him were evident for December 9–16."
+    },
+    {
+      "name": "William Ackman",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "- Ackman warned that New York City Mayor Zohran Mamdani’s “tax the rich” plans would end badly, escalating his public opposition to the mayor’s tax agenda.[4] The dispute puts Ackman’s influence as a prominent business voice directly into a high-profile local economic-policy debate.\n- Ackman criticized the Federal Reserve’s December 9 rate decision, saying it risked pushing the economy toward recession.[10] His intervention amplified pressure on the Fed and positioned him as a public critic of US monetary policy.\n- Ackman said SpaceX was more differentiated than OpenAI and Anthropic and that he would not bet against Elon Musk.[7] The comments signal his public assessment of leading technology firms, though the report does not describe a new investment.\n- Ackman said Pershing Square was avoiding Nvidia because its business outlook was harder to predict and the stock did not meet the fund’s criteria.[3][8] The statement gives investors a clear view of his fund’s selectivity in a consequential technology sector.\n- Ackman said several Pershing Square portfolio companies were trading at prices last seen around the 2020 market crash.[1][2] The assessment may shape how investors interpret his portfolio positioning, but the reports describe it as a market view rather than a new transaction."
+    },
+    {
+      "name": "Sheikh Abdulaziz bin Abdullah Al ash-Sheikh",
+      "domain": "Saudi Arabia / Grand Mufti of Saudi Arabia",
+      "raw_news": "Sheikh Abdulaziz bin Abdullah Al ash-Sheikh **died in September 2025**, so there were no new actions or statements by him in the week of December 9–16, 2026. The significant news in that period concerned succession to his former position:\n\n- **Saudi Arabia appointed Sheikh Saleh bin Fawzan Al-Fawzan as Grand Mufti by royal decree.** The appointment formalized the transfer of the kingdom’s top religious office and the leadership role Al ash-Sheikh had held for about 25 years.[6][9]\n- **Coverage on December 16 reiterated the Royal Court’s announcement of Al ash-Sheikh’s death at age 82.** This was retrospective reporting, not a new event involving him; it underscores that he no longer held influence through the office.[1]\n\nNo other qualifying hard news about Al ash-Sheikh himself appears in the available results for that date range."
+    },
+    {
+      "name": "Germán Larrea Mota Velasco & family",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "Only one hard-news item in the available results falls within Dec. 9–16: **On Dec. 10, Germán Larrea joined Mexican business leaders who met President Claudia Sheinbaum and called for more investment, legal certainty, reliable energy and water, and predictable conditions for projects.**[7] The meeting put Larrea among business leaders pressing the government on conditions that directly affect Grupo México’s investment and energy interests, though the report does not identify a specific policy decision or commitment.[7]\n\nThe available results do not substantiate 3–5 distinct hard-news events about Larrea or his family during this period."
+    },
+    {
+      "name": "Volodymyr Zelenskyy",
+      "domain": "Head Of State, Ukraine",
+      "raw_news": "- Zelenskyy said Ukraine had secured ceasefires for three holiday periods and backed extending a truce along the full front if Russia observes it.[2][9] **Why it matters:** The proposal puts Kyiv behind a conditional pause in fighting while making Russia’s compliance the test of whether it can be extended.[9]\n- During talks with NATO Secretary General Mark Rutte, Zelenskyy reported a record Russian ballistic-missile attack and pressed the alliance on Ukraine’s defense needs.[3] **Why it matters:** The talks kept allied air defense and military support central amid intensified Russian strikes.[3]\n- Zelenskyy urged NATO’s Parliamentary Assembly to support Ukraine’s membership, arguing that Ukraine would strengthen the alliance.[4] **Why it matters:** The appeal seeks to sustain pressure for accession as a long-term security guarantee, though it does not establish a membership decision.[4]\n- At a Coalition of the Willing meeting, Zelenskyy said European countries, the EU and NATO should have a strong role in negotiations, and again backed NATO membership as Ukraine’s security guarantee.[8] **Why it matters:** He is seeking a direct European role in shaping any settlement and tying Ukraine’s security to the wider European order.[8]\n- Zelenskyy said the next year should bring the launch of the FREYJA anti-ballistic system after a coalition meeting on missile defense.[6] **Why it matters:** The initiative signals an effort to strengthen Ukraine’s defenses against ballistic attacks through allied cooperation.[6]"
+    },
+    {
+      "name": "Yuri Kovalchuk & family",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "- **U.S. sanctions-list update:** On December 15, the U.S. Treasury’s sanctions database showed Yuri Kovalchuk listed under Russia-related sanctions, with a record update on December 16 and a link to AO ABR Management.[1] **Why it matters:** The update confirms his continuing exposure to U.S. blocking measures and secondary-sanctions risk; the listing does not, by itself, establish a new designation.\n\n- **EU agreed a 22nd Russia sanctions package:** On December 11, EU member states agreed measures including visa restrictions for Russian combatants and limits on Russian state representation in sport and culture; the package still required formal adoption as of December 15.[3][4] **Why it matters:** The measures add pressure on Russia and constrain some forms of official representation, but the available reports do not identify Kovalchuk or his family as direct targets.\n\n- **EU adopted further measures over information interference:** On December 14, the EU Council adopted additional sanctions responding to Russian information manipulation and interference, alongside political agreement on the broader package.[6] **Why it matters:** The action signals continued European pressure on Russian influence operations, a relevant policy environment for figures associated with Russia’s media and political elite; the source does not name Kovalchuk or his family.\n\nThe available reporting does not establish a separate, directly attributable development involving Kovalchuk’s family during this period."
+    },
+    {
+      "name": "Ray Dalio",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "- **Dalio warned that U.S. debt could weaken the dollar.** In remarks published December 16, he said heavily indebted governments are more likely to devalue their currencies than default as debt-service burdens rise.[1] **Why it matters:** The warning reinforces his public argument that mounting U.S. debt could erode confidence in the dollar and the existing monetary order.\n- **Bridgewater’s China flagship fund recorded a third consecutive monthly loss.** Investor reporting said the fund’s November decline put it on course for a potential first annual loss and prompted questions about the strategy’s assumptions.[7] **Why it matters:** The setback could weigh on confidence in Dalio’s China investment framework amid U.S.–China strategic and economic tensions."
+    },
+    {
+      "name": "William Ruto",
+      "domain": "Head Of State, Kenya",
+      "raw_news": "- **Pushed for Africa’s role in global economic decisions at the G20 (Dec. 14):** Ruto called for Africa to help shape global prosperity and pressed for investment and fairer financing for the continent.[1][8] **Why it matters:** The appeal positioned Kenya as a voice for African and Global South priorities in a major-power forum.\n- **Sought backing for cheaper Global South financing:** At the G20, Ruto argued that guarantees from developed economies could help African countries secure lower-cost funding for energy, infrastructure and jobs.[8][10] **Why it matters:** The proposal advances his push to change how global finance prices risk in developing economies.\n- **Worked to align Africa’s G20 agenda:** Ruto met African Union Commission chair Mahmoud Ali Youssouf on Dec. 14 to coordinate positions on debt, trade, energy and growth ahead of the summit.[3] **Why it matters:** A common African position could strengthen the continent’s leverage in global economic negotiations.\n- **Signed a deal with the United States on the G20 sidelines:** Kenya concluded an agreement in Miami while Ruto called for more trade, investment and partnerships, and less reliance on aid and debt.[8] **Why it matters:** The move links Kenya’s calls for broader Global South reform with efforts to deepen bilateral economic ties."
+    },
+    {
+      "name": "Margarita Louis-Dreyfus & family",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "Two significant developments involving Louis Dreyfus Company (LDC), chaired by Margarita Louis-Dreyfus, fell within or were reported during the requested week. The available results do not establish three to five distinct qualifying events.\n\n- **ADB financing for Asian smallholders:** On December 14, the Asian Development Bank signed a $100 million loan to LDC to support coffee and cotton procurement, processing, and exports involving smallholder farmers in India, Indonesia, Pakistan, and Vietnam; the project is expected to benefit 46,000 farmers.[6] **Why it matters:** The deal strengthens LDC’s role in agricultural supply chains across four Asian markets and connects the company’s commercial network with development financing.\n\n- **$60 million African farmer program:** LDC and the Zayed for Good Foundation announced a $60 million partnership to support smallholder farmers in Africa, unveiled alongside the 2026 UN Water Conference in Abu Dhabi; Louis-Dreyfus spoke publicly in support of the program.[1] **Why it matters:** The partnership expands LDC’s development and supply-chain engagement in Africa and reinforces its influence in discussions about agricultural resilience.\n\nA separate December 4 report about LDC’s CEO and finance chief leaving was updated during the week, but the reported departures themselves predated the requested period.[3]"
+    },
+    {
+      "name": "Anthony Bamford & family",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "- **JCB faces parliamentary scrutiny over alleged Russia-linked equipment:** On December 16, lawmakers sought company records on sanctions compliance and internal decisions ahead of a January hearing with JCB’s chief executive; allegations concern JCB equipment reaching Russia and being used in its war effort against Ukraine.[4] The scrutiny puts the Bamford-owned company’s sanctions controls—and the family’s political and reputational standing—under pressure.\n- **UK government dropped JCB from a defence-contract launch event:** The move followed allegations about JCB machinery being used by Russia in its war against Ukraine; JCB said it complies with UK sanctions and does not sell to Russia.[10][9] It signals a possible cost to JCB’s access to government-facing opportunities while the allegations are examined.\n- **JCB’s Russia-related controversy intensified:** The company’s chief executive was called to answer MPs’ questions after reports alleged that a Russian distributor continued to receive JCB products; JCB said it had not sold to Russia since sanctions were introduced.[3][9] The dispute puts the family business’s international controls and public credibility at the centre of political scrutiny.\n- **JCB opened a major showroom in Riyadh:** Anthony Bamford and his son George attended the December 10 opening alongside Saudi partner Abunayyan.[5] The event highlights the family’s effort to build JCB’s commercial presence in a strategically important Gulf market."
+    },
+    {
+      "name": "Leo XIV",
+      "domain": "Head Of State, Vatican City",
+      "raw_news": "- **Leo XIV called for a ban on lethal autonomous weapons and binding, verifiable international rules on AI.** The appeal sought to strengthen the Vatican’s role in shaping global debate on military technology and AI governance.[8]\n- **He announced seven new cardinals, to be created on February 22, including New York Archbishop Ronald A. Hicks.** The appointments give Leo an early opportunity to shape the College of Cardinals, which elects future popes and advises the pontiff.[1][4]\n- **He prayed for victims of an explosion in Belgrade and severe flooding in Latin America.** The statement put the Vatican’s voice behind communities affected by crises across Europe and Latin America.[1]\n- **He received a UNIDROIT delegation marking the organization’s centenary.** The audience signaled Vatican engagement with an international body focused on harmonizing private law.[3]"
+    },
+    {
+      "name": "Laurene Powell Jobs & family",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "Only one qualifying development surfaced for Dec. 9–16; the other major stories found were announced before that window.\n\n- **Skydance board appointment:** Laurene Powell Jobs joined Skydance’s board after acquiring a reported $250 million stake in the entertainment company.[1] The investment gives her a formal governance role and a substantial position in a major media business.\n- **No other confirmed hard news in the period:** Reports about her plan to direct $3.4 billion toward climate work and Lisa Jackson’s appointment to lead the Waverley Street Foundation date to Dec. 7–8, outside the requested window.[2][3] Those plans could expand her philanthropic influence, but they are not new events from Dec. 9–16."
+    },
+    {
+      "name": "Thomas Frist, Jr. & family",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "No qualifying hard-news developments involving Thomas Frist Jr. or his family surfaced for Dec. 9–16, 2026. The available results mainly report wealth estimates and HCA ownership; they do not establish a new policy decision, business initiative, diplomatic event, or other significant action during that period.[1][2][3]"
+    },
+    {
+      "name": "Alexander Karp",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "- At the Dec. 16 DealBook Summit, Alexander Karp defended Palantir’s ethics and political alignments and voiced support for President Trump’s immigration and national-security policies.[10] **Why it matters:** The remarks put Karp’s influence in the debate over Palantir’s government role and the relationship between technology firms and the administration directly in view.\n- On Dec. 10, Karp argued against a single dominant AI model, saying it would be disastrous for the United States; Palantir also announced an expanded partnership with Thinking Machines to let businesses train models on its platform.[8] **Why it matters:** The position and deal advance Karp’s case for a more distributed AI ecosystem and Palantir’s role in it.\n- At Palantir’s AIPCon on Dec. 10, Karp urged companies to train open-weight models on their own data and retain control of the resulting systems.[5] **Why it matters:** That pitch frames enterprise control of AI as a strategic alternative to dependence on a few model providers.\n- On Dec. 13, Karp posted a holiday video praising a “sovereign movement” and saying he hoped to broaden it with partners in the new year.[1] **Why it matters:** The message reinforces his effort to connect Palantir’s business strategy with national and institutional sovereignty."
+    },
+    {
+      "name": "Nikolai Patrushev",
+      "domain": "Russia / Former Security Council Secretary and career intelligence operative",
+      "raw_news": "- **Thailand proposed a Russian-backed grain and container terminal at Laem Chabang.** Patrushev said Bangkok had proposed Russian investment in the port project on December 14.[1] **Why it matters:** The proposal could expand Russia’s commercial maritime access and logistics ties in Southeast Asia.\n\n- **Patrushev warned that Western countries were trying to isolate Kaliningrad and constrain Russian shipping in the Baltic Sea.** He made the remarks on December 9 amid Russian complaints about transit and maritime restrictions.[2] **Why it matters:** The statement reinforces his role in framing Baltic shipping disputes as a strategic confrontation with the West.\n\n- **Patrushev discussed naval cooperation with Thailand, including maritime security and border protection.** He said Thailand was interested in developing cooperation after meeting the Thai Navy’s chief of staff on December 10.[8] **Why it matters:** A security-oriented maritime agenda would broaden his Thailand mission beyond trade and logistics.\n\n- **Patrushev invited Thailand’s prime minister to a 2027 BRICS maritime transport meeting.** The invitation came during talks in Bangkok on December 9.[4] **Why it matters:** It positions Patrushev as a promoter of Russia’s maritime engagement through BRICS and bilateral ties with Thailand."
+    },
+    {
+      "name": "Edir Macedo & family",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "No major hard-news developments involving Edir Macedo or his family surfaced for Dec. 9–16, 2026. The available reports in that period concern wealth rankings and routine church activity, not policy, diplomacy, military action, or significant economic decisions.\n\n- **Family wealth ranking:** A ranking published Dec. 13 placed Macedo and family at about $1.8 billion, with no change in position noted.[3] This documents their continuing financial standing, but does not indicate a new shift in influence.\n- **Church activity:** The Universal Church reportedly served a holiday meal to about 230 people in Porto Alegre on Dec. 15.[2] This is a local charitable activity, not a significant policy or political development.\n- **Coverage gap:** The available results do not substantiate 3–5 qualifying hard-news events tied to Macedo or his family during the requested week."
+    },
+    {
+      "name": "Miriam Adelson & family",
+      "domain": "Billionaire (Forbes Global)",
+      "raw_news": "- **White House access:** At a December 9 Hanukkah reception, President Trump praised Miriam Adelson for supporting his presidential campaigns, and Adelson made a political comparison to Winston Churchill’s wartime leadership.[1][8] **Why it matters:** The public exchange underscored her continued access to Trump and visibility as a major political donor.\n- **Trump ballroom donations:** A December 15 report said the Adelson Family Foundation pledged $25 million toward Trump’s ballroom project; Senator Richard Blumenthal was questioning companies and donors about contributions.[3] **Why it matters:** The reported pledge highlights the family’s substantial financial support for a presidential project now attracting congressional scrutiny.\n- **Menachem Begin Prize:** Adelson received the 2026 Menachem Begin Prize in Jerusalem on December 8, recognized for philanthropy and contributions to Israel and the Jewish people.[2] **Why it matters:** The award reinforces her public standing in Israel and her philanthropic influence there.\n\nThe results available for this period did not establish additional qualifying hard-news events."
+    }
+  ],
+  "ps_assemblies_fired": {
+    "PS-04": [
+      "CA-177",
+      "CA-197",
+      "CA-112",
+      "CA-019",
+      "CA-252"
+    ],
+    "PS-05": [
+      "CA-062",
+      "CA-129",
+      "CA-187"
+    ],
+    "PS-02": [
+      "CA-256",
+      "CA-071",
+      "CA-169"
+    ],
+    "PS-09": [
+      "CA-107",
+      "CA-078",
+      "CA-200"
+    ]
+  },
+  "assemblies_spontaneous": [
+    "CA-178",
+    "CA-280"
+  ],
+  "neurons_conscious": [
+    "Satya Nadella",
+    "Ursula von der Leyen",
+    "Aneel Bhusri",
+    "Masayoshi Son",
+    "Martin Lau",
+    "Khaldoon Khalifa Al Mubarak",
+    "Cai Qi",
+    "Shen Haixiong",
+    "Sheryl Sandberg",
+    "Sergey Brin"
+  ],
+  "neurons_spontaneous": [
+    "Tô Lâm",
+    "Hamad bin Jassim bin Jaber Al Thani",
+    "William Ackman",
+    "Sheikh Abdulaziz bin Abdullah Al ash-Sheikh",
+    "Germán Larrea Mota Velasco & family",
+    "Volodymyr Zelenskyy",
+    "Yuri Kovalchuk & family",
+    "Ray Dalio",
+    "William Ruto",
+    "Margarita Louis-Dreyfus & family",
+    "Anthony Bamford & family",
+    "Leo XIV",
+    "Laurene Powell Jobs & family",
+    "Thomas Frist, Jr. & family",
+    "Alexander Karp",
+    "Nikolai Patrushev",
+    "Edir Macedo & family",
+    "Miriam Adelson & family"
+  ],
+  "neurons_skipped": [
+    "Xi Jinping",
+    "Donald Trump",
+    "Vladimir Putin",
+    "Li Qiang",
+    "Ali Khamenei",
+    "Salman bin Abdulaziz Al Saud",
+    "Scott Bessent",
+    "Mark Rutte",
+    "Kazuo Ueda",
+    "Mohammed Bin Zayed Al Nahyan",
+    "Jerome Powell",
+    "Tahnoun bin Zayed Al Nahyan",
+    "Zhang Youxia",
+    "Mohan Bhagwat",
+    "Mark Zuckerberg",
+    "Amancio Ortega",
+    "Pan Gongsheng",
+    "Johann Rupert & family",
+    "Elon Musk",
+    "Subrahmanyam Jaishankar",
+    "Claudia Sheinbaum",
+    "Christopher Cavoli",
+    "Marco Rubio",
+    "Wang Yi",
+    "C.C. Wei",
+    "Pete Hegseth",
+    "Sundar Pichai",
+    "Igor Sechin",
+    "Pony Ma (Ma Huateng)",
+    "Christophe Fouquet",
+    "Ren Zhengfei",
+    "Yoweri Museveni",
+    "Robin Zeng",
+    "Hibatullah Akhundzada",
+    "Alexander Lukashenko",
+    "Pope Francis (Jorge Mario Bergoglio)",
+    "Ivan Glasenberg",
+    "Larry Fink",
+    "Luiz Inácio Lula da Silva",
+    "Tamim bin Hamad Al",
+    "Valery Gerasimov",
+    "Recep Tayyip Erdoğan",
+    "Abigail Johnson",
+    "Jay Y. Lee",
+    "Stanley Druckenmiller",
+    "Rupert Murdoch & family",
+    "Ayatollah Ali Khamenei",
+    "Prabowo Subianto",
+    "Kim Jong-un",
+    "Mathias Cormann",
+    "Ajay Banga",
+    "Christine Lagarde",
+    "Shavkat Mirziyoyev",
+    "Charles Koch & family",
+    "Yuri Kovalchuk",
+    "Kristalina Georgieva",
+    "Henry Kravis",
+    "António Guterres",
+    "Andrei Belousov",
+    "Bill Gates",
+    "Lisa Su",
+    "Tim Cook",
+    "Sergei Lavrov",
+    "Droupadi Murmu",
+    "Jensen Huang",
+    "Bernard Arnault & family",
+    "Sam Altman",
+    "Ilham Aliyev",
+    "Gautam Adani",
+    "Abdel Fattah el-Sisi",
+    "Cristiano Amon",
+    "Mustafa Suleyman",
+    "Demis Hassabis",
+    "Joseph Tsai",
+    "Jeff Bezos",
+    "Frank-Walter Steinmeier",
+    "Larry Ellison",
+    "Frederik X of Denmark",
+    "Rupert Johnson, Jr.",
+    "Cyrus Poonawalla",
+    "Vladimir Bogdanov",
+    "Richard Liu",
+    "Klaus-Michael Kuehne",
+    "Thomas Pritzker",
+    "Tadashi Yanai & family",
+    "Bongbong Marcos",
+    "William Alexander of the Netherlands",
+    "Félix Tshisekedi",
+    "Eric Yuan & family",
+    "Ken Griffin",
+    "Kumar Birla",
+    "Rafaela Aponte-Diamant",
+    "Bola Ahmed Tinubu",
+    "Alisher Usmanov",
+    "Jose Roberto Marinho",
+    "Alessandra Galloni",
+    "Wang Chuanfu",
+    "Jim Walton & family",
+    "Olivier Bouygues",
+    "Patrick Collison",
+    "Hakainde Hichilema",
+    "Francoise Bettencourt Meyers & family",
+    "Elvira Nabiullina",
+    "Warren Buffett",
+    "João Lourenço",
+    "Ma Huateng",
+    "Jamie Dimon",
+    "Andrew Bailey",
+    "Leonid Mikhelson & family",
+    "Zhang Yiming",
+    "Larry Page",
+    "Morris Chang",
+    "Mukesh Ambani",
+    "Marc Andreessen",
+    "Paul Singer",
+    "David Rubenstein",
+    "Li Ka-shing",
+    "Len Blavatnik",
+    "Vincent Bolloré & family",
+    "Ilya Sutskever",
+    "Ismail Omar Guelleh",
+    "Sunil Mittal",
+    "Taye Atske Selassie",
+    "Petr Pavel",
+    "Luis Abinader",
+    "Edward Johnson, IV.",
+    "Marc Benioff",
+    "Savitri Jindal & family",
+    "David Bonderman",
+    "Stephen Feinberg",
+    "Safra Catz",
+    "Grand Ayatollah Ali al-Sistani",
+    "Robin Li",
+    "Eric Schmidt",
+    "Tedros Adhanom Ghebreyesus",
+    "Russell M. Nelson",
+    "Mohammed VI of Morocco",
+    "Charles III",
+    "Gennady Timchenko",
+    "Lai Ching-te",
+    "Pavel Durov",
+    "Melinda French Gates",
+    "Charles Schwab",
+    "Jorge Paulo Lemann & family",
+    "Serdar Berdimuhamedow",
+    "Michael Dell",
+    "Euisun Chung",
+    "George Roberts",
+    "Salva Kiir Mayardit",
+    "Leon Black",
+    "Theo Albrecht, Jr. & family",
+    "François Pinault & family",
+    "Rodolphe Saadé",
+    "Jonathan Gray",
+    "Vladimir Lisin",
+    "Karl Albrecht Jr. & family",
+    "MacKenzie Scott",
+    "Michael Froman",
+    "Stephen Schwarzman",
+    "Daniela Amodei",
+    "Terry Gou",
+    "Fred Smith",
+    "Shah Karim al-Husayni (Aga Khan IV)",
+    "John Malone",
+    "Evan Spiegel",
+    "Dhanin Chearavanont",
+    "Hamad II of Bahrain",
+    "Hasso Plattner & family",
+    "Alassane Ouattara",
+    "Cindy McCain",
+    "Dieter Schwarz",
+    "Gianluigi Aponte",
+    "Abdullah II of Jordan",
+    "Donald Horton & family",
+    "Paul Kagame",
+    "Vajiralongkorn",
+    "Paul Tudor Jones, II.",
+    "Stefano Pessina",
+    "Arkady Rotenberg",
+    "Abdelmadjid Tebboune",
+    "Emmerson Mnangagwa",
+    "Rob Walton & family",
+    "Hassanal Bolkiah I of Brunei",
+    "Asif Ali Zardari",
+    "Aziz Akhannouch & family",
+    "Sergio Mattarella",
+    "Brian Roberts",
+    "Michael Bloomberg",
+    "Naruhito",
+    "Samia Suluhu Hassan",
+    "Ngozi Okonjo-Iweala",
+    "Grand Imam Ahmed el-Tayeb",
+    "Javier Milei",
+    "Vladimir Potanin",
+    "Iris Fontbona & family",
+    "Esmail Qaani",
+    "Emmanuel Macron",
+    "Haitham bin Tarik Al Said",
+    "Carlos Slim Helu & family",
+    "Bidzina Ivanishvili & family",
+    "Patriarch Kirill (Vladimir Gundyayev)",
+    "Gustavo Petro",
+    "Daniel Noboa",
+    "Charlene de Carvalho-Heineken & family",
+    "Gabriel Boric",
+    "Julia Koch & family",
+    "Ricardo Salinas Pliego & family",
+    "Dario Amodei",
+    "Alain Wertheimer",
+    "Oleg Deripaska",
+    "Pierre Omidyar",
+    "Gina Rinehart",
+    "Andrew Forrest & family",
+    "Hiroshi Mikitani",
+    "Onkar Kanwar",
+    "Isaias Afwerki",
+    "Anthony Wood",
+    "Patrick Drahi",
+    "Antonio Del Valle Ruiz & family",
+    "Susanne Klatten",
+    "Travis Kalanick",
+    "Reed Hastings",
+    "Marijke Mars",
+    "Kim Kardashian",
+    "Gong Hongjia & family",
+    "Jayshree Ullal",
+    "Miuccia Prada",
+    "Antony Ressler",
+    "Andrei Guryev & family",
+    "Ronald Lauder",
+    "Howard Marks",
+    "Mochtar Riady & family",
+    "Micky Arison",
+    "Reinhold Wuerth & family",
+    "Wang Jianlin",
+    "Bassirou Diomaye Faye",
+    "William Ding",
+    "Nandan Nilekani",
+    "Mark Suzman",
+    "Fang Hongbo",
+    "Lim Kok Thay",
+    "Wang Xing",
+    "Alfredo Harp Helu & family",
+    "Adi Godrej",
+    "John Doerr",
+    "Liu Hanyuan",
+    "William Lauder",
+    "Nassef Sawiris",
+    "Steve Ballmer",
+    "Cyril Ramaphosa",
+    "Riley Bechtel & family",
+    "Brice Clotaire Oligui Nguema",
+    "Kais Saied",
+    "Phil Knight & family",
+    "John Mars",
+    "Yuri Milner",
+    "Karol Nawrocki",
+    "Prajogo Pangestu",
+    "Daniel Ortega",
+    "Thaksin Shinawatra",
+    "Uday Kotak",
+    "Xiang Guangda",
+    "Andrej Babis",
+    "Lei Jun",
+    "Faisal Bin Qassim Al Thani",
+    "Jeff T. Green",
+    "Charles Liang",
+    "Jiang Rensheng & family",
+    "Liu Yongxing",
+    "Hansjoerg Wyss",
+    "Aliko Dangote",
+    "Changpeng Zhao"
+  ],
+  "spontaneous_cap": 18
+}
