@@ -1,0 +1,502 @@
+{
+  "scope": "us",
+  "week_start": "2026-12-16",
+  "week_end": "2026-12-23",
+  "ps_news_items": [
+    {
+      "id": "DPS-01",
+      "name": "Executive Power Consolidation",
+      "summary": "A major Supreme Court ruling appears to have strengthened presidential control over independent agencies, allowing the president to remove agency leaders and exercise effective control over their powers—an important shift toward centralized executive authority.[8] A settlement in the DOGE layoff litigation ended the challenged layoff order but requires advance public notice of large reductions, gives some former employees hiring preference, and opens planning documents to disclosure, imposing new transparency constraints on workforce cuts.[10] The week therefore brought a significant power-expanding court decision alongside a narrower check on executive-driven downsizing.  \n\n7",
+      "activation_score": 7
+    },
+    {
+      "id": "DPS-02",
+      "name": "AI Dominance Race",
+      "summary": "The clearest development was a White House shift toward enforcing existing laws—and asking agencies to consider whether rules need modernization—instead of immediately creating a new AI regulatory framework, leaving the administration’s approach flexible as political pressure for guardrails grows.[1][2] The week’s reporting also pointed to deepening infrastructure ties: Nvidia’s proposed investment of up to $100 billion in OpenAI would pair financing with chip supply, while Microsoft and Nvidia investments in Anthropic were linked to major cloud-compute commitments.[7] Together, these moves underscore how federal policy and access to capital, chips, and cloud capacity are shaping the race; the available reporting showed no comparable new frontier-model launch this week.[1][7]\n\n6",
+      "activation_score": 6
+    },
+    {
+      "id": "DPS-03",
+      "name": "Judicial Pipeline & Doctrinal Shift",
+      "summary": "The week’s clearest development was a late-session confirmation push: the Senate confirmed multiple Trump judicial nominees, including Fifth Circuit judge Gregory Todd Butler and district judges in several states, as Republicans raced to act before Democrats take control next month.[1][7] The Senate Judiciary Committee said it had advanced 184 of Trump’s nominees during the 119th Congress, including 14 circuit and 65 district judges, underscoring the scale of the pipeline effort.[2] No major Supreme Court or federal appellate ruling surfaced in the available results for this period. **Momentum: 7/10.**\n\n7",
+      "activation_score": 7
+    },
+    {
+      "id": "DPS-04",
+      "name": "Fiscal-Monetary Stress Cycle",
+      "summary": "Treasury’s main signal this week was continued heavy short-term funding: it auctioned $90 billion in six-week bills on Dec. 22 and $75 billion in 17-week bills on Dec. 23, while the 20-year bond reopening raised $13 billion at a 5.44% yield with a 2.80 bid-to-cover ratio.[1][2][4] That long-term borrowing cost underscores fiscal sensitivity to elevated yields, though the auction’s bid-to-cover suggests demand was solid rather than a clear funding-market shock.[1] The Federal Reserve’s listed activity was a Dec. 16 speech on monetary-policy cross-currents; the December FOMC decision and projections had already been released on Dec. 9, so the available results show no major new Fed move or public Fed–Treasury clash during this window.[3][7]\n\n5",
+      "activation_score": 5
+    },
+    {
+      "id": "DPS-05",
+      "name": "Capital Allocation & Private Power",
+      "summary": "Private capital showed strong momentum in strategic industries: former Madison Dearborn executives raised $687 million for a debut national-security and government-technology fund, while J.F. Lehman closed an oversubscribed $4 billion fund targeting defense, aerospace, maritime, and infrastructure[2][4]. Power and energy financing also attracted substantial commitments, with Harbert closing a $1 billion power fund and Apollo/CPP’s proposed C$14 billion Capital Power take-private appearing among the week’s major deals[1][10]. Meanwhile, Banner Ridge hit the $1.26 billion hard cap for an opportunistic-credit fund, and Synergy Capital raised $827 million for private credit, planning to deploy more than half in India[2][5]. **Activity rating: 7/10.**\n\n7",
+      "activation_score": 7
+    },
+    {
+      "id": "DPS-06",
+      "name": "Big Tech Regulatory Arbitrage",
+      "summary": "Google agreed to a record $1 billion FTC settlement over alleged children’s privacy violations, with parents and schools able to disable AI features in Search—an unusually large penalty paired with product-level limits.[4] Four states sued major U.S. and Chinese AI developers, seeking independent safety oversight and restrictions on releasing high-risk systems, widening the state-level push into AI liability.[9] New York also enacted laws requiring AI developers to disclose training-data information and identify AI-generated images.[1] Together, these moves show enforcement shifting from broad debate toward costly settlements, operational constraints, and competing state rules.\n\n7",
+      "activation_score": 7
+    },
+    {
+      "id": "DPS-07",
+      "name": "Defense-Industrial Expansion",
+      "summary": "The week brought meaningful momentum in defense technology and export controls. The Pentagon selected Anduril, Palantir, and SpaceX for a $100 million prototype challenge to develop software for one operator to command mixed fleets of unmanned vehicles across land, sea, and air.[4] Congress also sent the Export Controls Modernization Act to the president after unanimous Senate and House votes; it would tighten advanced-chip export limits and add tracking requirements to deter diversion.[1][6] Separately, State issued a rule updating controls on certain space technologies, while another interim rule aims to reduce licensing burdens and speed reexports and retransfers of U.S.-origin defense items to allies.[2][3]\n\n6",
+      "activation_score": 6
+    },
+    {
+      "id": "DPS-08",
+      "name": "Information Environment Contestation",
+      "summary": "The clearest development was billionaire Len Blavatnik’s agreement to acquire Comcast chairman Brian Roberts’s stake in Versant, giving him one-third of the voting power at the owner of CNBC and MS NOW; the transaction is expected to close in early 2027, with no operational role specified for Blavatnik.[1][4] The deal shifts influence over a major cable-news portfolio toward a new billionaire investor, though it does not itself signal a change in editorial policy.[2][6] The available reporting shows no similarly significant U.S. platform-policy or algorithm changes during this period.\n\n4",
+      "activation_score": 4
+    },
+    {
+      "id": "DPS-09",
+      "name": "Energy Transition & Security",
+      "summary": "The week’s clearest signal was that surging data-center demand is outpacing grid planning: PJM’s latest capacity auction fell short of its target, prompting warnings about reliability and calls for faster generation approvals and market reforms.[3][7] In Texas, officials said they need more time to determine how many proposed data centers will actually be built and whether planned generation and transmission can serve them reliably.[2] The broader response is reshaping investment and planning across gas, nuclear, renewables, storage, and transmission—but the immediate constraint is connecting dependable supply fast enough to meet demand.[1]\n\n7",
+      "activation_score": 7
+    },
+    {
+      "id": "DPS-10",
+      "name": "Coalition Machinery & Electoral Infrastructure",
+      "summary": "Two developments stand out: a pro-AI super PAC network spent nearly $42 million on federal campaign ads in the midterm cycle, split between Republican- and Democratic-aligned arms, while reporting also traced support for several Democratic Senate super PACs to a dark-money nonprofit backed by corporate funds.[7][5] Together, they highlight how outside spending networks can scale across party lines and obscure some funding sources. The week’s reporting does not establish a comparable new party-control, voter-targeting, or ballot-access shift. **Activity: 6/10 — moderate, with notable outside-spending and donor-network activity.**\n\n6",
+      "activation_score": 6
+    }
+  ],
+  "assembly_news_items": [
+    {
+      "id": "CA-049",
+      "name": "The Heritage Foundation",
+      "ps_memberships": [
+        "DPS-01",
+        "DPS-10"
+      ],
+      "raw_news": "Heritage President Kevin Roberts said the group has begun developing “Project 2029,” a new *Mandate for Leadership* blueprint for the next presidential administration, extending its effort to shape the federal agenda beyond Project 2025.[5][9][10] He also urged Republicans to unite around a “kitchen-table majority” and signaled plans to challenge Senate GOP leadership over the party’s priorities.[2][5] At a National Press Club appearance, Roberts argued Republicans lost ground on everyday economic issues and rejected the claim that Project 2025 caused the midterm setback.[8]"
+    },
+    {
+      "id": "CA-027",
+      "name": "Federal Bureau of Investigation",
+      "ps_memberships": [
+        "DPS-01"
+      ],
+      "raw_news": "The clearest power-dynamics story was FBI Director Kash Patel’s order for bureau staff to rapidly process hundreds of congressional information requests, including older requests; the effort involves releasing and redacting records that Republican lawmakers say could show past misuse of the FBI and other investigative powers.[6] The available reporting does not establish a new FBI policy or organizational change during Dec. 16–23; the other prominent developments in the results were investigations and criminal cases, rather than executive-power moves."
+    },
+    {
+      "id": "CA-001",
+      "name": "Trump White House",
+      "ps_memberships": [
+        "DPS-01"
+      ],
+      "raw_news": "On December 23, the White House announced an executive order requiring states to repay improperly issued SNAP benefits when negligence or fraud is involved, shifting more financial responsibility to state governments[2]. Trump also opposed a recently passed chips export-control bill; reporting said he could try to block it by allowing Congress to adjourn before it reaches him[5]. Separately, the administration agreed to sell the government-owned Red Cross headquarters to Trump’s presidential library for $25 million, with Trump describing the planned use as an expansion of the White House[7]."
+    },
+    {
+      "id": "CA-006",
+      "name": "Department of Health and Human Services",
+      "ps_memberships": [
+        "DPS-01"
+      ],
+      "raw_news": "HHS issued guidance implementing a federal policy that prohibits funding for certain high-risk life-sciences research and sets oversight requirements; NIH application instructions take effect for submissions due January 20, 2027.[1] The department also published a final policy giving pharmacies enforcement discretion for compounding certain peptide ingredients, changing how those substances are treated under federal enforcement.[7] HHS is expected to enter 2027 without a Senate-confirmed general counsel or FDA commissioner, leaving both posts under acting leadership as the incoming Senate is expected to be less receptive to the administration’s nominees.[2]"
+    },
+    {
+      "id": "CA-018",
+      "name": "Department of Government Efficiency (DOGE)",
+      "ps_memberships": [
+        "DPS-01"
+      ],
+      "raw_news": "A major settlement over DOGE-era workforce reductions was approved by a federal judge, requiring agencies to rescind related layoff and reorganization plans and give affected former employees hiring preference.[2][5] The agreement also requires public disclosure of 2025 layoff and reorganization plans by Jan. 14, 2027, and withdrawal of pending layoff notices affecting 10 or more workers.[10] These limits constrain the administration’s ability to carry out mass workforce cuts under the DOGE reorganization effort."
+    },
+    {
+      "id": "CA-010",
+      "name": "Supreme Court of the United States",
+      "ps_memberships": [
+        "DPS-03"
+      ],
+      "raw_news": "The U.S. Supreme Court agreed to hear the Trump administration’s appeal of E. Jean Carroll’s defamation judgment against Donald Trump, putting the federal government’s effort to substitute itself for Trump in the case before the justices.[4][7] It also added a challenge to New Jersey’s ban on large-capacity firearm magazines, a major Second Amendment case alongside its pending review of assault-weapon restrictions.[4][7] Separately, the Court vacated a lower-court ruling that found Alabama’s congressional map racially discriminatory, sending that dispute back for further proceedings.[6]"
+    },
+    {
+      "id": "CA-073",
+      "name": "US District Court for the Northern District of Texas",
+      "ps_memberships": [
+        "DPS-03"
+      ],
+      "raw_news": "The clearest institutional development was the swearing-in of Courtney Leigh Coker as a Northern District of Texas judge on December 9, reported by the court on December 14; the available report does not describe a change in the court’s power structure beyond adding a judge.[1] Within the requested December 16–23 window, Judge Matthew Kacsmaryk adopted guilty-plea recommendations in two criminal cases on December 18, routine case-specific actions rather than a major doctrinal shift.[4][5] The available results show no nationally consequential ruling or other significant power-dynamic move by the court during that week."
+    },
+    {
+      "id": "CA-034",
+      "name": "Senate Republican Conference",
+      "ps_memberships": [
+        "DPS-03",
+        "DPS-10"
+      ],
+      "raw_news": "Senate Republicans completed a final judicial-confirmation push before Democrats take control: on Dec. 20, they confirmed appeals-court nominee Todd Butler, 51–47, capping their drive to fill vacancies before the majority changes hands.[2] The same day, the Senate approved a package of 103 executive nominees, including 19 nominees advanced by the Judiciary Committee, by a 50–47 vote.[1] The actions marked the close of the conference’s near-term judicial confirmation opportunity, with reporting describing a potentially prolonged pause on confirming a Republican president’s court picks once Democrats assume control.[5]"
+    },
+    {
+      "id": "CA-028",
+      "name": "Berkshire Hathaway",
+      "ps_memberships": [
+        "DPS-05"
+      ],
+      "raw_news": "Berkshire Hathaway bought roughly 3.8 million Delta Air Lines shares between December 16 and 18 for about $308 million, raising its stake to 69.6 million shares, or 10.6% of Delta. The purchase moved Berkshire above the 10% ownership threshold and made Delta its second-largest stock buy of 2026.[3][4][7]"
+    },
+    {
+      "id": "CA-135",
+      "name": "Appaloosa Management",
+      "ps_memberships": [
+        "DPS-05"
+      ],
+      "raw_news": "Appaloosa’s latest reported moves were a sharp increase in AI-chip exposure: its Q3 filing showed a new Applied Materials stake and larger positions in ASML and Lam Research, worth about $438 million combined[1]. It also raised its Nvidia stake by 31% to 2 million shares and increased Micron by 28%; Micron accounted for nearly 18% of the fund’s reported U.S. stock holdings[3][5]. At a Dec. 15 event, David Tepper warned that AI investment may be running ahead of demand and said he was in a “do-nothing” mood as an investor, signaling caution even as the filing showed those chip-related purchases[5]."
+    },
+    {
+      "id": "CA-122",
+      "name": "TPG Inc.",
+      "ps_memberships": [
+        "DPS-05"
+      ],
+      "raw_news": "TPG led a $4 billion strategic funding round for Databricks at a $236 billion valuation, alongside co-leads Clearlake, JPMorgan Asset Management and T. Rowe Price, strengthening its position in a major technology investment.[2] TPG Mortgage Investment Trust, managed by a TPG affiliate, completed its acquisition of Cherry Hill Mortgage Investment Corporation on December 21; Cherry Hill’s listed securities stopped trading, and the combined company retained MITT’s management team.[1] TPG’s compensation committee also approved long-term incentive awards for CEO Jon Winkelried and Chairman James Coulter, granted December 17.[3]"
+    },
+    {
+      "id": "CA-101",
+      "name": "Microsoft",
+      "ps_memberships": [
+        "DPS-02",
+        "DPS-06"
+      ],
+      "raw_news": "Microsoft and Amazon joined President Trump’s voluntary AI safety accord on Dec. 17, committing to independent audits and checks that their models work as intended and do not access systems in unintended ways.[6] On Dec. 22, Microsoft joined other major AI companies in advocating U.S. rules that include mandatory safety testing of the most advanced models before release.[5] CEO Satya Nadella warned that AI-enabled cyberattacks could impose a “permanent tax” on businesses as they strengthen defenses.[4]"
+    },
+    {
+      "id": "CA-005",
+      "name": "Alphabet / Google",
+      "ps_memberships": [
+        "DPS-02",
+        "DPS-06"
+      ],
+      "raw_news": "Alphabet’s major development was a proposed $1 billion FTC settlement over children’s privacy: Google would let parents and K–12 schools disable Gemini and AI features in Search, while adopting a decade-long privacy compliance program.[1][2][5] The agreement gives schools a choice of traditional web search without AI Overviews, AI Mode, or Lens, a significant limit on Google’s effort to embed AI across its products for young users.[1][7] Separately, a Maryland parent sued Google, DeepMind, and Alphabet, seeking court-ordered changes to Gemini’s design and safety testing over alleged harm to her daughter.[6]"
+    },
+    {
+      "id": "CA-099",
+      "name": "Google Cloud",
+      "ps_memberships": [
+        "DPS-02",
+        "DPS-06"
+      ],
+      "raw_news": "Google Cloud’s clearest strategic move in the period was expanding its AI infrastructure and governance stack: it announced support for GKE clusters of up to 5,000 nodes, large-scale agent-training tools, and controls for agent identity and tool access.[1] It also advanced its European sovereignty posture, with Thales taking operational custody of isolated Google Cloud data centers in Germany.[1] On December 23, Google Cloud announced new Dataflow capabilities, including streaming high availability in preview, targeting more resilient AI and analytics pipelines.[2]"
+    },
+    {
+      "id": "CA-148",
+      "name": "World Jewish Congress",
+      "ps_memberships": [],
+      "raw_news": "World Jewish Congress President Ronald Lauder said Israeli Prime Minister Gadi Eisenkot was considering a Saudi proposal linking normalization with Israel to the creation of a Palestinian state, and urged him to take the offer seriously.[3][6] Lauder also argued that Palestinian statehood could become possible after several years of effort and investment, positioning the WJC president publicly behind renewed regional diplomacy.[8][10]\n\nThe federation also called for a regional security alliance, Palestinian elections, and an end to the influence of Israeli extremists, according to coverage of Lauder’s interview.[8] Separately, WJC issued a response to Australia’s Royal Commission final report on antisemitism and social cohesion; the available report summary does not specify the substance of its position.[2]",
+      "spontaneous": true
+    },
+    {
+      "id": "CA-166",
+      "name": "Yield Giving",
+      "ps_memberships": [],
+      "raw_news": "Yield Giving’s clearest power-shifting move in the past week was a $1 billion donation to Feeding America, with funding reaching Atlanta-area food banks and bringing Yield Giving’s total support for the organization to $16 million over two rounds.[2][9] The organization also made a $20 million unrestricted gift to Say Yes programs in Buffalo and Niagara Falls, which will expand scholarships and increase student opportunity grants.[3] Other reported gifts included an undisclosed donation to SkillsUSA intended to strengthen its long-term stability and a $4 million grant to Pittsburgh arts nonprofit Shiftworks.[5][6]",
+      "spontaneous": true
+    }
+  ],
+  "news_items": [
+    {
+      "name": "Susie Wiles",
+      "domain": "Senior Republican strategist and White House Chief of Staff",
+      "raw_news": "- **Congressional scrutiny of her daughters:** Rep. Jamie Raskin sent document-preservation letters to Susie Wiles’ daughters as Democrats prepared corruption-related inquiries into administration-linked figures.[6][9] **Why it matters:** The move puts Wiles’ family and her former White House role under congressional scrutiny, though it does not establish wrongdoing.\n- **Reported effort to steer a Venezuelan gold deal:** Reporting said Wiles’ office pushed a U.S. company toward a deal giving a UAE firm majority ownership of a Venezuelan gold project, before Secretary of State Marco Rubio halted the White House effort over conflict-of-interest concerns.[5] **Why it matters:** The account raises questions about how her former office handled a major foreign-linked business proposal and potential conflicts.\n- **Potential memoir:** Wiles explored a possible memoir and held early discussions with publishers, but said she had not decided to write one.[1] **Why it matters:** A memoir could give her a public platform to shape accounts of the Trump administration after leaving the chief-of-staff post.\n\nThe available reporting for the period centers on these developments; it does not show a new policy decision or electoral-infrastructure move by Wiles."
+    },
+    {
+      "name": "Pam Bondi",
+      "domain": "US Attorney General",
+      "raw_news": "The available reporting does not show 3–5 significant Pam Bondi developments during Dec. 16–23, 2026. The clearest relevant update is that federal prosecutors’ efforts to dismiss the Minnesota protest cases she had publicized were reported as covering all 16 defendants; courts had already agreed to dismiss 15, with one still pending as of the earlier report.[2]\n\n**Why it matters:** The cases’ collapse undercuts a high-profile enforcement effort Bondi promoted, but the available reports do not establish a new change to her influence or position during this week; they identify her as a former attorney general.[1][2]"
+    },
+    {
+      "name": "Elon Musk",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **SpaceX completed Starship’s first full “double catch.”** On Dec. 22, the launch tower caught the returning Starship after its booster had been caught the previous day, a milestone toward reusable rockets and more frequent launches.[1] It strengthens Musk’s position in launch services and could support future lunar missions and expansion of Starlink.[1]\n\n- **Musk and SpaceX began contributing shares to U.S. children’s Trump Accounts.** The donations were announced Dec. 21; a filing said Musk gave 10 million SpaceX shares, valued at about $1.5 billion at the cited closing price, as part of the effort.[3][9] The high-profile transfer links Musk’s company and personal wealth to a major federal initiative, increasing his visibility in national policy and politics.[3]"
+    },
+    {
+      "name": "Kevin Roberts",
+      "domain": "President, The Heritage Foundation",
+      "raw_news": "- **Heritage began developing a “Project 2029” blueprint** for the next presidential administration, an effort Kevin Roberts said is already underway.[2] **Why it matters:** It positions Heritage to shape a future administration’s priorities and provides a new vehicle for policy influence after Project 2025’s political backlash.[2][3]\n- **Roberts criticized Senate Republicans for not delivering on the GOP agenda**, and Majority Leader John Thune publicly called Roberts “ill-informed” and “irrelevant” in response.[1][4] **Why it matters:** The public clash exposes a rift between Heritage and Senate leadership, potentially limiting Roberts’s leverage with lawmakers.[1][4]\n- **At a National Press Club event, Roberts faulted congressional Republicans for failing to address affordability**, while arguing that Project 2025 did not cause the party’s election losses.[3] **Why it matters:** His remarks signal an effort to redirect the conservative agenda toward household-cost concerns and defend Heritage’s policy influence after electoral setbacks.[3]\n- **Roberts urged Republicans to make affordability central to their 2028 agenda**, describing the goal as building a “kitchen table” majority.[6] **Why it matters:** The proposal would broaden Heritage’s coalition strategy beyond its established policy base by prioritizing voters’ everyday economic concerns.[6]"
+    },
+    {
+      "name": "Tom Cotton",
+      "domain": "Senate (AR, Republican)",
+      "raw_news": "- Cotton and two Republican senators asked Attorney General Todd Blanche to investigate whether California’s tax on private immigration-detention operators obstructs federal enforcement, citing possible constitutional conflicts. This puts Cotton in a visible role pressing a federal-state legal confrontation over immigration policy.[1]\n- Cotton called for Congress to override President Trump’s veto of the Epstein Files Transparency Act II, which had passed the Senate unanimously and the House 419–4. His break with the president on a high-profile transparency measure highlights an effort to assert independence while appealing to broad bipartisan support.[2]\n- Cotton blocked Senator Rick Scott’s bid to pass permanent daylight saving time by unanimous consent, arguing the Senate should focus on year-end priorities. The move demonstrated his ability to use Senate procedure to redirect the agenda, though it drew criticism for derailing Scott’s bill.[4][5]\n- The Senate passed Cotton and Senator Elissa Slotkin’s Farm and Food Cybersecurity Act as part of the Farm Bill. The bipartisan measure gives Cotton a concrete legislative win on supply-chain security and a cross-party partnership.[8]\n- The Senate confirmed Cody Hiland to the Eighth Circuit, whom Cotton supported. The confirmation adds to the conservative judicial pipeline in which Cotton has a stake, though the available report does not detail his role beyond backing the nominee.[9]"
+    },
+    {
+      "name": "John Thune",
+      "domain": "Senate (SD, Republican)",
+      "raw_news": "Three significant developments involving John Thune surfaced for Dec. 16–23:\n\n- **The Senate confirmed multiple Trump judicial nominees.** On Dec. 16, it confirmed Philip Axt, Samuel Adkisson, and William Grayson Lambert to federal district courts; the confirmations came as Republicans raced to approve nominees before Democrats took control of the chamber next month.[1][6] **Why it matters:** The votes show Thune using the closing days of Republican control to advance the administration’s judicial pipeline.\n- **The Senate passed a five-year farm bill that includes year-round E15 sales.** Thune said the bipartisan measure had passed on Dec. 18, highlighting the fuel provision and the bill’s importance to farmers and ranchers.[4][5] **Why it matters:** Delivering a major agricultural priority gives Thune a tangible result for his South Dakota constituency and demonstrates his role in Senate coalition-building.\n- **The Senate approved a six-month extension of a foreign-surveillance law as leaders tried to clear remaining business.** Thune was also working to move a stalled defense authorization bill before the new Congress convened.[8] **Why it matters:** The end-of-session push put his leadership capacity—and the limits of the majority’s ability to assemble votes—on display.\n- **Thune praised Senate Republicans’ work advancing President Trump’s agenda.** In a statement reported Dec. 22, he said he was proud to have led the Senate’s efforts, while the report noted Republicans had helped override Trump’s veto of an Epstein-files bill.[10] **Why it matters:** The statement underscores Thune’s effort to keep his conference aligned with Trump while navigating a high-profile break with the president."
+    },
+    {
+      "name": "David Tepper",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Appaloosa’s semiconductor bets grew:** In its third-quarter portfolio, Appaloosa opened a stake in Applied Materials and increased holdings in ASML and Lam Research, bringing its reported exposure to those three chip-equipment makers to about $438 million.[5] **Why it matters:** The moves show Tepper’s fund committing more capital to companies tied to AI-chip manufacturing.\n- **Tepper outlined an Uptown Charlotte entertainment district:** He described plans for a mix of sports and live music intended to draw more weekend visitors.[2] **Why it matters:** The project could extend his influence beyond owning the Panthers and Charlotte FC into Charlotte’s development and visitor economy.\n- **Tepper’s foundation announced $30 million in grants:** It awarded 30 one-time $1 million grants to nonprofits, including organizations addressing food insecurity, disaster readiness, and Jewish community needs.[4][6] **Why it matters:** The grants expand the foundation’s role and influence across a broad set of civic and nonprofit organizations.\n- **Tepper urged businesses to embrace AI:** At a Charlotte business forum, he said his companies should become proficient in AI and emphasized hiring people with curiosity; he also said the Panthers use AI in their front office.[1][3] **Why it matters:** The remarks signal his intention to steer both his investment and sports organizations toward greater AI adoption.\n- **Tepper warned about AI investment risks:** At the same forum, he drew a comparison with the 1929 investment boom while discussing AI capacity and valuations.[7] **Why it matters:** His public caution adds a prominent investor’s perspective to debate over whether AI-related spending and prices are running ahead of fundamentals."
+    },
+    {
+      "name": "Ray Dalio",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Warned of debt-driven currency devaluation:** Dalio said heavily indebted governments such as the U.S. are more likely to devalue their currencies than default, risking inflation as a consequence.[1] The warning reinforces his influence as a prominent voice on sovereign debt and may shape how investors assess currency and inflation risks.\n- **Urged deficit reduction to avert a U.S. debt crisis:** Dalio warned that the U.S. has about three years to sharply reduce its fiscal deficit, proposing a target of 3% of GDP.[7] His intervention puts added public pressure on fiscal policymakers and bond-market debate.\n- **Commented on wealth, money, and bubbles:** Dalio said bubbles can burst when holders need to sell assets to raise cash, especially after borrowing to buy them.[3] The statement extends his reach into investor thinking about leverage and market fragility.\n- **Bridgewater increased its Western Digital stake:** A report said the fund founded by Dalio raised its position by 24% to 214,026 shares in the September quarter.[8] The reported move offers a notable snapshot of Bridgewater’s capital allocation, though it does not establish Dalio’s personal investment decision."
+    },
+    {
+      "name": "Larry Page",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Google agreed to a $1 billion FTC settlement** that would let parents and schools opt out of AI features in Search for students.[2] **Why it matters:** The deal puts limits on how Google can deploy AI in education and signals regulatory pressure on its AI rollout.\n- **Mark Zuckerberg overtook Page for third place on Forbes’ real-time wealth ranking**, after Meta shares rose; Page fell to fourth.[7] **Why it matters:** The ranking shift reflects a change in the market valuations underpinning Page’s relative financial standing.\n- **Elon Musk publicly recounted a past clash with Page over AI’s future**, saying it helped push him toward co-founding OpenAI.[1] **Why it matters:** The account spotlights Page’s role in early debates over AI’s direction, though it is Musk’s retrospective characterization rather than a new move by Page."
+    },
+    {
+      "name": "Satya Nadella",
+      "domain": "Chairman & CEO, Microsoft",
+      "raw_news": "- **Nadella challenged leading AI labs over cyber risks and costs.** In a Dec. 21 post, he argued that rapidly advancing models make vulnerabilities easier to find and attacks faster, and urged earlier, more affordable access to advanced AI for defenders.[1][3] **Why it matters:** The intervention positions Microsoft’s CEO as a prominent voice shaping debate over AI safety, industry responsibility, and who should pay for cyber defense.[3][6]\n- **He warned that AI-driven threats could create a “permanent tax” on businesses.** Nadella said organizations may face rising costs just to maintain existing security as new models expand attackers’ capabilities.[1][6] **Why it matters:** The warning ties the AI race to concrete economic and security burdens, strengthening pressure on AI developers to prioritize defensive tools.[1][2]"
+    },
+    {
+      "name": "Judy Faulkner",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "No major hard-news event involving Judy Faulkner surfaced for December 16–23, 2026. The available reports point to earlier developments, so there aren’t 3–5 qualifying recent items to report.\n\nFor context, Forbes’ December 7 profile ranked her 50th on its 2026 list of the world’s most powerful women and estimated her net worth at $9.6 billion as of December 22[1][2]. A reported plan to expand the employee group that will vote her Epic shares after her death was announced December 2, outside the requested period[4]."
+    },
+    {
+      "name": "Stanley Druckenmiller",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **SpaceX stake:** Duquesne Family Office disclosed a new 202,125-share SpaceX position, about 0.6% of its $4.4 billion portfolio, after previously selling Nvidia shares.[1] This gives Druckenmiller a reported financial stake in a prominent AI and space company.\n- **Seagate increase:** Druckenmiller increased his Seagate position by 180%, making it a 7.1% portfolio holding, according to reporting on the firm’s third-quarter holdings.[2] The move concentrates more of his capital in data-storage infrastructure tied to AI demand.\n- **New Somnigroup holding:** Duquesne held 993,600 Somnigroup International shares, valued at about $62 million at quarter-end, in a position reported as newly opened.[9] The investment adds a sizable consumer-sector holding to the portfolio.\n- **Western Digital stake:** Duquesne opened a Western Digital position in the third quarter, according to reports published during the week.[7] It further signals exposure to data-storage companies, though the cited report also noted the stock fell after a rival’s demand warning."
+    },
+    {
+      "name": "Ronald Lauder",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "Only one significant hard-news development surfaced for December 16–23:\n\n- **Lauder urged Israel’s new prime minister, Gadi Eisenkot, to pursue Saudi normalization linked to Palestinian statehood.** In a December 20 interview, Lauder said he believed Eisenkot was already considering the Saudi proposal and called for renewed Israeli-Palestinian relations and a regional security alliance.[1][2]\n  \n  **Why it matters:** As World Jewish Congress president, Lauder’s intervention puts a prominent Jewish leader’s influence behind a potential diplomatic framework involving Israel, Saudi Arabia, and Palestinian statehood.[1][2]"
+    },
+    {
+      "name": "Alexandria Ocasio-Cortez",
+      "domain": "House (NY, Democrat)",
+      "raw_news": "Only three significant hard-news developments surfaced for Dec. 16–23:\n\n- **New York Gov. Kathy Hochul endorsed Ocasio-Cortez’s 2028 Senate campaign on Dec. 21.** The backing gives Ocasio-Cortez support from a prominent statewide Democrat and could strengthen her coalition in the contest to succeed Chuck Schumer.[4][5]\n- **Ocasio-Cortez and Sen. Ed Markey released a discussion draft on Dec. 21 aimed at keeping harmful medical devices off the market.** The move gives her a role in shaping a federal regulatory proposal, though it is a draft rather than enacted policy.[1]\n- **On Dec. 16, Ocasio-Cortez and Rep. Riley Moore introduced a bill to bar prediction-market bets on clinical trials, drug approvals and other FDA actions.** The bipartisan sponsorship broadens her legislative reach, while the bill’s prospects and impact remain uncertain.[1]"
+    },
+    {
+      "name": "Jeff Bezos",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **AI startup rejects politically connected investment:** Prometheus disowned a reported $14 million stake purchased through an investment vehicle linked to Dominari Securities, which has ties to President Trump’s sons.[10] **Why it matters:** The move distances Bezos’s AI venture from a politically sensitive investor as it seeks to establish its standing in the AI race.\n\n- **Investor suit targets Amazon and Bezos-era stock sales:** A shareholder sued Amazon in Delaware, seeking records to investigate whether the company’s alleged Prime-cancellation “dark patterns” inflated its stock price and enabled Bezos to sell nearly $37 billion in shares; the allegations concern conduct tied to a prior $2.5 billion FTC settlement.[3] **Why it matters:** The case could put Amazon’s consumer practices and Bezos’s past stock sales under renewed legal and investor scrutiny.\n\n- **Bezos-backed AI parenting app reported:** Job listings and trademark filings indicate a planned AI parenting-coach app associated with Bezos’s nursery business, potentially including screening for learning disabilities.[1] **Why it matters:** If launched, it would extend his influence into consumer AI and child-development services, though the report describes a plan rather than a released product."
+    },
+    {
+      "name": "Jeff Yass",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "Only one significant hard-news item surfaced within December 16–23:\n\n- **The CFTC’s copper-trading probe into Susquehanna was disclosed as closed.** A document showed the regulator had identified the firm, owned by Jeff Yass, as the largest buyer of copper futures and options around a 2025 tariff announcement, but closed the investigation in February 2026 after finding no wrongdoing.[1]\n- **Why it matters:** The disclosure put scrutiny on Yass’s trading firm in a politically sensitive market, while the regulator’s no-misconduct finding leaves Susquehanna’s position intact.[1]\n\nA Senate inquiry into possible White House ballroom donations and favorable treatment was updated on December 17, but it began before the requested seven-day window, so it is excluded.[2]"
+    },
+    {
+      "name": "Antony Ressler",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Ares-affiliated capital-raising filings:** Four public filings dated Dec. 17 list Antony Ressler as an executive officer for two Ares Sports, Media & Entertainment Finance funds.[4] The filings indicate activity in Ares’s sports and entertainment finance platform, though the available information does not specify amounts or terms.\n- **No other clearly qualifying hard news surfaced for Dec. 16–23.** A reported Ares portfolio story was published Dec. 15, outside the requested window, despite being updated later.[1]"
+    },
+    {
+      "name": "Larry Ellison",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Oracle’s AI buildout drew renewed scrutiny over debt and execution risk.** A Dec. 22 report put the company’s AI investment at $263 billion and highlighted the financing and delivery challenges facing its data-center expansion.[4] **Why it matters:** Ellison’s plan to make Oracle a major AI infrastructure provider could strengthen its position against hyperscalers, but it also ties his influence and wealth more tightly to a costly, high-stakes bet.\n\n- **Federal regulators approved a pipeline tied to Oracle’s AI expansion.** The approval came Dec. 17, and Oracle shares rose 6.75% that day, according to reporting on the company’s infrastructure push.[2] **Why it matters:** The project supports Oracle’s ability to build out computing capacity, while underscoring how regulatory decisions can shape the pace and scale of its AI ambitions.\n\n- **A congressional hearing put Ellison’s federal health-data contract under scrutiny.** Lawmakers questioned him about Oracle’s troubled effort to overhaul veterans’ medical-record systems, with reporting also noting unresolved questions about the contract.[1][5] **Why it matters:** The episode raises accountability and oversight risks for Oracle’s government business and puts Ellison’s political and corporate influence under sharper examination.\n\n- **Reports said Oracle’s revised chip-access rules affected contracts involving China.** New U.S. rules require a license for certain remote access to advanced chips, and Oracle’s finance chief said contracts had been removed after the Commerce Department’s rules changed.[7] **Why it matters:** Export controls constrain Oracle’s ability to serve some customers and show how geopolitical regulation can limit its AI infrastructure market."
+    },
+    {
+      "name": "Gavin Newsom",
+      "domain": "Governor of California",
+      "raw_news": "Only two developments in the available reporting clearly fit the requested timeframe and focus:\n\n- **Newsom said he expects to decide on his political future in the next few months.** The California governor, frequently discussed as a possible 2028 presidential candidate, made the statement on Dec. 22.[3] **Why it matters:** A decision would clarify whether he plans to turn his political network and fundraising operation toward a national campaign.\n- **Newsom appointed Roberta Corso to a Calaveras County supervisor seat after the winning candidate had died.** The appointment followed the November election, in which the deceased candidate won the seat.[9] **Why it matters:** It shows the governor exercising appointment power to resolve a local representation gap, though the available report does not indicate broader electoral consequences."
+    },
+    {
+      "name": "MacKenzie Scott",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- Scott’s **$1 billion unrestricted gift to Feeding America** is being distributed across its nationwide food-bank network, making it her largest publicly disclosed donation and a major infusion of resources into hunger relief.[4][7]\n- South Carolina’s Penn Center received **$4.5 million** from Scott, while the Lowcountry Food Bank received **$4.75 million** through the Feeding America gift.[3] The grants strengthen her influence in both preserving Gullah Geechee history and supporting regional food security.\n- Three Massachusetts food banks were allocated **$13.75 million** from the Feeding America contribution: $6.25 million for Greater Boston, $4 million for Western Massachusetts, and $3.5 million for Worcester County.[5] The allocations show how her national gift translates into substantial local support.\n- Scott gave **$12.5 million to Narrative 4**, supporting youth storytelling and civic programs.[2] The grant extends her philanthropic reach into organizations focused on youth engagement and community connection."
+    },
+    {
+      "name": "Stephen Feinberg",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Senate scrutiny of Pentagon investments:** Incoming Senate Armed Services Committee chair Jack Reed announced a January 28 hearing on Pentagon business practices and called Deputy Secretary Stephen Feinberg to testify about the department’s investments in private companies.[1][6] **Why it matters:** The hearing puts congressional oversight directly on a major part of Feinberg’s Pentagon portfolio.\n\n- **Questions over legal authority for equity deals:** A CNN investigation reported that the Pentagon had used nearly $7 billion for stakes or options in at least 17 companies, while lawmakers and legal experts questioned whether the laws cited by the department authorize those investments.[1] **Why it matters:** A legal challenge or tighter oversight could constrain Feinberg’s push to use public capital to shape defense and industrial capacity."
+    },
+    {
+      "name": "Jonathan Gray",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "Only one substantive development surfaced in the requested week: on December 17, Blackstone released a holiday video highlighting its sports-investment push, with President Jonathan Gray featured alongside CEO Stephen Schwarzman.[5][6]\n\n- **Blackstone’s video spotlighted its sports ambitions.** Gray’s role in promoting the firm’s “Alternatives League” video put its sports-investment strategy in the public eye, but the coverage describes a promotional release—not a new deal or policy decision—so it offers limited evidence of a change in his influence or position.[5][6]"
+    },
+    {
+      "name": "Alexander Karp",
+      "domain": "Billionaire (Forbes 400)",
+      "raw_news": "- **Palantir joined a $100 million Pentagon challenge:** The Defense Department selected Palantir, Anduril, and SpaceX as winners of its Autonomous Vehicle Orchestrator prize challenge on December 23.[3] This adds a significant defense-technology competition win to Karp’s company’s position in military AI and autonomous systems.\n\n- **NATO’s AI-targeting trial exposed trust and data-quality concerns:** A NATO experiment in Latvia tested targeting platforms from Palantir and other vendors using deliberately unreliable intelligence and imagery, according to a December 23 report.[1] The results could shape confidence in AI-assisted military targeting—and the scrutiny Palantir faces as it seeks a larger defense role.\n\n- **Karp described shorter customer contracts and growth without major hiring:** In remarks reported December 21, he said Palantir’s contracts are getting shorter and that the company plans to grow without adding a large workforce.[2] The comments signal his strategy for scaling the AI business while maintaining a lean organization, though the report offers limited detail on contract changes."
+    }
+  ],
+  "ps_assemblies_fired": {
+    "DPS-01": [
+      "CA-049",
+      "CA-027",
+      "CA-001",
+      "CA-006",
+      "CA-018"
+    ],
+    "DPS-03": [
+      "CA-010",
+      "CA-073",
+      "CA-034"
+    ],
+    "DPS-05": [
+      "CA-028",
+      "CA-135",
+      "CA-122"
+    ],
+    "DPS-06": [
+      "CA-101",
+      "CA-005",
+      "CA-099"
+    ]
+  },
+  "assemblies_spontaneous": [
+    "CA-148",
+    "CA-166"
+  ],
+  "neurons_conscious": [
+    "Susie Wiles",
+    "Pam Bondi",
+    "Elon Musk",
+    "Kevin Roberts",
+    "Tom Cotton",
+    "John Thune",
+    "David Tepper",
+    "Ray Dalio",
+    "Larry Page",
+    "Satya Nadella"
+  ],
+  "neurons_spontaneous": [
+    "Judy Faulkner",
+    "Stanley Druckenmiller",
+    "Ronald Lauder",
+    "Alexandria Ocasio-Cortez",
+    "Jeff Bezos",
+    "Jeff Yass",
+    "Antony Ressler",
+    "Larry Ellison",
+    "Gavin Newsom",
+    "MacKenzie Scott",
+    "Stephen Feinberg",
+    "Jonathan Gray",
+    "Alexander Karp"
+  ],
+  "neurons_skipped": [
+    "Mark Zuckerberg",
+    "Jerome H. Powell",
+    "Clarence Thomas",
+    "Donald Trump",
+    "Brett M. Kavanaugh",
+    "Neil M. Gorsuch",
+    "Tim Cook",
+    "Scott Bessent",
+    "Andy Jassy",
+    "Sundar Pichai",
+    "Robert F. Kennedy Jr.",
+    "Stephen Schwarzman",
+    "Leonard Leo",
+    "Pete Hegseth",
+    "Sonia Sotomayor",
+    "Sam Altman",
+    "Peter Thiel",
+    "Marc Rowan",
+    "Russell M. Nelson",
+    "Miriam Adelson & family",
+    "Michael Bloomberg",
+    "Jensen Huang",
+    "Kash Patel",
+    "Amy Coney Barrett",
+    "Charles Koch & family",
+    "Ketanji Brown Jackson",
+    "Ken Griffin",
+    "Sean Hannity",
+    "Samuel A. Alito Jr.",
+    "Thomas Kurian",
+    "Mustafa Suleyman",
+    "Terrence Pegula",
+    "John G. Roberts Jr.",
+    "Ken Langone",
+    "Rob Walton & family",
+    "Richard Uihlein",
+    "Laurene Powell Jobs",
+    "Susan M. Collins",
+    "Stephen Ross",
+    "Abigail Johnson",
+    "Jerry Jones & family",
+    "Bob Parsons",
+    "Jim Walton & family",
+    "David Geffen",
+    "Bill Gates",
+    "Eric Schmidt",
+    "Chuck Grassley",
+    "David Rubenstein",
+    "Fred Smith",
+    "Alice Walton",
+    "Brian Armstrong",
+    "Paul Tudor Jones, II.",
+    "J.B. Pritzker",
+    "Elena Kagan",
+    "Lukas Walton",
+    "Pierre Omidyar",
+    "Michael Rubin",
+    "Henry Kravis",
+    "Marijke Mars",
+    "Julia Koch & family",
+    "John Malone",
+    "Kelcy Warren",
+    "Leon Black",
+    "Paul Singer",
+    "Lynda Resnick",
+    "Philip Anschutz",
+    "George Roberts",
+    "Brian Chesky",
+    "Jeremy Jacobs, Sr. & family",
+    "Brian Ballard",
+    "Ann Walton Kroenke",
+    "Charles E. Schumer",
+    "Charles Schwab",
+    "Michael Dell",
+    "Steve Scalise",
+    "Joe Rogan",
+    "Ted Cruz",
+    "Mitchell Rales",
+    "Ron DeSantis",
+    "Melinda French Gates",
+    "Marc Benioff",
+    "Suzanne Clark",
+    "Mitch McConnell",
+    "David Bonderman",
+    "Warren Buffett",
+    "Rupert Murdoch & family",
+    "Josh Harris",
+    "Greg Abbott",
+    "Mike Lee",
+    "Sergey Brin",
+    "Steve Cohen",
+    "Phil Knight & family",
+    "Carl Icahn",
+    "Thomas Peterffy",
+    "William Ackman",
+    "Victoria Mars",
+    "Patty Murray",
+    "John Mars",
+    "Hakeem S. Jeffries",
+    "Matthew J. Kacsmaryk",
+    "Rick Scott",
+    "Cynthia M. Lummis",
+    "Carrie Severino",
+    "Christopher Murphy",
+    "Charlie Kirk",
+    "Richard J. Durbin",
+    "George Soros",
+    "Thomas Frist, Jr. & family",
+    "Bret Taylor",
+    "Stewart Resnick",
+    "Edward Johnson, IV.",
+    "Thomas Pritzker",
+    "Palmer Luckey",
+    "Lynn Schusterman & family",
+    "Josh Hawley",
+    "Alex Karp",
+    "Lisa Su",
+    "Len Blavatnik",
+    "Demis Hassabis",
+    "Lindsey Graham",
+    "Elise M. Stefanik",
+    "Mark Walter",
+    "Dario Amodei",
+    "Daniela Amodei",
+    "Christy Walton",
+    "Donald Newhouse",
+    "Ernest Garcia, III"
+  ],
+  "spontaneous_cap": 13
+}
